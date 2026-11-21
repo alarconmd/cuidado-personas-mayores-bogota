@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.playwright-mcp/
+research/fuentes/
+research/captura_manifest.json
+research/enlaces_resultado.json
+research/*.png
+.DS_Store
+Thumbs.db
+~$*

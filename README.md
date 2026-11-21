@@ -1,0 +1,78 @@
+# Cuidado mayor, reglas claras
+
+Informe normativo, estructural, comercial y operativo para un centro social de cuidado de personas mayores en **Bogotá D.C., Colombia**, con cuidadores, dirección técnica de enfermería y red sanitaria externa.
+
+## Entregables
+
+- **Explorador interactivo:** https://alarconmd.github.io/cuidado-personas-mayores-bogota/
+- **Informe de lectura:** https://alarconmd.github.io/cuidado-personas-mayores-bogota/documento.html
+- **Informe PDF:** `Informe_Cuidado_Personas_Mayores_Bogota_21NOV2026.pdf`
+- **Fuente editable:** `INFORME_NORMATIVO.md`
+- **Matrices:** `matriz_actividades.csv`, `ruta_cumplimiento.csv` y `fuentes.csv`
+- **Repositorio:** https://github.com/alarconmd/cuidado-personas-mayores-bogota
+
+**Corte normativo:** 21 de noviembre de 2026.
+
+## Conclusión central
+
+El escenario recomendado es **centro social autorizado bajo la Ley 1315 + enfermera directora de calidad no clínica + prestadores sanitarios externos verificados**. No ser IPS no elimina la autorización de instalación y funcionamiento, el POT, sanidad, Bomberos, obligaciones laborales, consumidor, datos ni demás capas.
+
+La enfermera puede dirigir y supervisar el cuidado social. Diagnóstico, tratamiento, procedimientos, administración de medicamentos, rehabilitación y telemonitoreo clínico se asignan a prestadores habilitados. La Resolución 1644 de 2026 permite analizar un punto de enlace para telemedicina externa; no habilita al centro para improvisar consultas por mensajería.
+
+## Funciones del sitio
+
+Once vistas, cuatro presets, configuración en vivo, bloqueadores y condiciones, briefing copiable, 30 actividades, 19 controles con paso a paso, 16 fases del cliente, ocho etapas de apertura, análisis POT/estructura, 11 modelos técnicos, 12 indicadores, informe íntegro y 70 fuentes enlazadas.
+
+El sitio no calcula un porcentaje de cumplimiento ni declara viabilidad. No usa analítica, cookies de seguimiento, fuentes externas de JavaScript/CSS ni servicios de terceros para renderizar. Solo guarda localmente la preferencia de tema.
+
+## Uso local
+
+No requiere instalación para visualizar:
+
+```bash
+python -m http.server 8877
+```
+
+Abrir `http://127.0.0.1:8877/`. También puede abrirse `index.html` directamente; el servidor facilita descargas y rutas relativas.
+
+## Regenerar
+
+El generador usa solo la biblioteca estándar de Python:
+
+```bash
+python research/generar.py
+python research/validar.py
+node --check research/aplicacion.js
+```
+
+Edite los JSON de `data/` y los capítulos Markdown de `reporte/`; no edite únicamente el HTML generado. `generar.py` reconstruye el informe, el explorador, la versión de lectura y los CSV desde la misma fuente.
+
+Para actualizar la evidencia documental local se requieren `requests`, `beautifulsoup4` y `pypdf`:
+
+```bash
+python research/capturar_fuentes.py
+```
+
+Los textos completos se guardan en `research/fuentes/`, excluidos de Git. El manifiesto local conserva URL, estado, bytes y SHA-256. El repositorio publica citas y enlaces, no copias masivas de compilaciones jurídicas.
+
+## Cambios 2026 incorporados
+
+- **Resolución Conjunta 1989:** derogó el procedimiento conjunto SDS-SDIS de 2013; no eliminó la autorización nacional de la Ley 1315. El informe explica la limitación del canal distrital localizado.
+- **Resolución 2080:** revocó la 1732 de 2026, que no fue publicada en Diario Oficial; continúa la Resolución 3100 y sus modificaciones.
+- **Resolución 1644:** derogó la 2654 de 2019 y actualizó telesalud, telemedicina, teleorientación, nodos y puntos de enlace.
+- **POT y curadurías:** se usa el texto compilado del Decreto 555, artículos 233 y 243, y el Decreto 1538 de **2005** para accesibilidad. Desde 2023 los conceptos de uso del suelo se radican en curadurías; se advierte la instrucción presencial publicada por Curaduría 1 en mayo de 2026.
+
+## Estructura
+
+- `data/`: contenido estructurado, una sola fuente para sitio y anexos.
+- `reporte/`: análisis narrativo por capítulos.
+- `research/plantilla.html`, `estilos.css`, `aplicacion.js`: fuentes del explorador.
+- `research/generar.py`: compilación.
+- `research/validar.py`: referencias, conteos, marcadores y archivos.
+- `research/capturar_fuentes.py`: evidencia local opcional.
+- `index.html`: explorador autocontenido generado.
+- `documento.html`: informe de lectura e impresión.
+
+## Advertencia
+
+Investigación técnico-documental, no concepto jurídico, autorización, certificado de cumplimiento ni concepto de uso del suelo. No se proporcionó un predio real, capacidad, licencia o perfil clínico. La operación exige validación predial, expediente completo, respuesta de autoridades y profesionales competentes. En particular, el canal posterior a la Resolución Conjunta 1989 debe confirmarse con la Secretaría Distrital de Salud; un radicado no equivale a autorización.

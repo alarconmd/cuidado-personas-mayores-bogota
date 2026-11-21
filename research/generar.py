@@ -1,0 +1,109 @@
+"""Genera informe Markdown/HTML, explorador autocontenido y CSV desde una sola fuente."""
+from __future__ import annotations
+import csv, html, json, re, unicodedata
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+RESEARCH = ROOT / "research"
+
+
+def load(prefix: str) -> list:
+    items = []
+    paths = [DATA / prefix] if prefix.endswith(".json") else sorted(DATA.glob(f"{prefix}*.json"))
+    for path in paths:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        items.extend(payload if isinstance(payload, list) else [payload])
+    return items
+
+
+def slug(text: str) -> str:
+    plain = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", plain.lower()).strip("-")[:80]
+
+
+def inline(text: str) -> str:
+    value = html.escape(text)
+    value = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", r'<a href="\2" target="_blank" rel="noopener">\1</a>', value)
+    value = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", value)
+    value = re.sub(r"`([^`]+)`", r"<code>\1</code>", value)
+    value = re.sub(r"\[([NRM]\d{2})\]", r'<a class="cite" href="#fuente-\1" data-source="\1" aria-label="Abrir fuente \1">[\1]</a>', value)
+    return value
+
+
+def md_to_html(markdown: str) -> str:
+    out, paragraph, items, mode = [], [], [], None
+    def flush_paragraph():
+        nonlocal paragraph
+        if paragraph:
+            out.append(f"<p>{inline(' '.join(paragraph))}</p>"); paragraph = []
+    def flush_list():
+        nonlocal mode, items
+        if items:
+            out.append(f"<{mode}>" + "".join(f"<li>{inline(x)}</li>" for x in items) + f"</{mode}>")
+        mode, items = None, []
+    for raw in markdown.splitlines():
+        line = raw.strip()
+        if not line:
+            flush_paragraph(); flush_list(); continue
+        heading = re.match(r"^(#{1,4})\s+(.+)$", line)
+        if heading:
+            flush_paragraph(); flush_list()
+            level, title = len(heading.group(1)), heading.group(2)
+            out.append(f'<h{level} id="{slug(title)}">{inline(title)}</h{level}>'); continue
+        bullet, number = re.match(r"^[-*]\s+(.+)$", line), re.match(r"^\d+\.\s+(.+)$", line)
+        if bullet or number:
+            flush_paragraph()
+            wanted = "ul" if bullet else "ol"
+            if mode and mode != wanted: flush_list()
+            mode = wanted; items.append((bullet or number).group(1)); continue
+        if line.startswith(">"):
+            flush_paragraph(); flush_list(); out.append(f"<blockquote>{inline(line[1:].strip())}</blockquote>"); continue
+        flush_list(); paragraph.append(line)
+    flush_paragraph(); flush_list()
+    return "\n".join(out)
+
+def appendix_md(ctx: dict) -> str:
+    parts = ["# Anexo A. Matriz de actividades y frontera sanitaria\n"]
+    for x in ctx["activities"]:
+        parts += [f'## {x["id"]} — {x["nombre"]}\n', f'**Clasificación:** {x["nivel"]}. **Categoría:** {x["categoria"]}.', x["resumen"], f'**Límite:** {x["limite"]}', f'**Diseño recomendado:** {x["diseno"]}', f'**Fuentes:** {" ".join("[" + i + "]" for i in x["fuentes"])}\n']
+    parts.append("# Anexo B. Trámites, permisos y controles\n")
+    for x in ctx["permits"]:
+        parts += [f'## {x["id"]} — {x["nombre"]}\n', f'**Estado:** {x["estado"]}. **Autoridad:** {x["autoridad"]}.', f'**Cuándo aplica:** {x["cuando"]}', "**Paso a paso:**"]
+        parts += [f"{i}. {step}" for i, step in enumerate(x["pasos"], 1)]
+        parts += [f'**Evidencia:** {x["evidencia"]}', f'**Página oficial:** [Abrir trámite o fuente]({x["pagina"]})', f'**Fuentes:** {" ".join("[" + i + "]" for i in x["fuentes"])}']
+        if x.get("nota"): parts.append(f'**Nota:** {x["nota"]}')
+        parts.append("")
+    parts.append("# Anexo C. Viaje del cliente\n")
+    for x in ctx["journey"]:
+        parts += [f'## {x["fase"]}\n', f'**Promesa:** {x["promesa"]}', f'**Acciones:** {x["acciones"]}', f'**Obligaciones:** {x["obligaciones"]}', f'**Evidencias:** {x["artefactos"]}', f'**Alertas:** {x["alertas"]}\n']
+    parts.append("# Anexo D. Indicadores de calidad\n")
+    for x in ctx["quality"]:
+        parts += [f'## {x["id"]} — {x["nombre"]}\n', f'**Fórmula:** {x["formula"]}', f'**Lectura:** {x["lectura"]}', f'**Tipo:** {x["tipo"]}\n']
+    parts.append("# Anexo E. Fuentes normativas, trámites y modelos\n")
+    for x in ctx["sources"]:
+        parts += [f'## {x["id"]} — {x["titulo"]}\n', f'**Emisor/año:** {x["emisor"]}, {x["anio"]}. **Tipo:** {x["tipo"]}.', x["alcance"], f'**Vigencia/lectura:** {x["vigencia"]}', f'**URL oficial:** [{x["url"]}]({x["url"]})\n']
+    return "\n\n".join(parts)
+
+
+def main() -> None:
+    ctx = {"meta": json.loads((DATA / "meta.json").read_text(encoding="utf-8")), "activities": load("actividades_"), "permits": load("permisos_"), "journey": load("viaje_"), "route": load("ruta.json"), "quality": load("calidad.json"), "presets": load("escenarios.json"), "sources": load("fuentes_") + load("referentes_")}
+    narrative = "\n\n".join(p.read_text(encoding="utf-8") for p in sorted((ROOT / "reporte").glob("*.md")))
+    full_md = narrative + "\n\n" + appendix_md(ctx)
+    (ROOT / "INFORME_NORMATIVO.md").write_text(full_md, encoding="utf-8")
+    report_html = md_to_html(full_md)
+    data_json = json.dumps(ctx, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    page = (RESEARCH / "plantilla.html").read_text(encoding="utf-8")
+    page = page.replace("/*__ESTILOS__*/", (RESEARCH / "estilos.css").read_text(encoding="utf-8")).replace("/*__DATOS__*/", data_json).replace("/*__INFORME__*/", report_html).replace("/*__APLICACION__*/", (RESEARCH / "aplicacion.js").read_text(encoding="utf-8"))
+    (ROOT / "index.html").write_text(page, encoding="utf-8")
+    doc_css = (RESEARCH / "documento.css").read_text(encoding="utf-8")
+    doc = f'<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Informe normativo — Cuidado mayor Bogotá</title><style>{doc_css}</style></head><body><main>{report_html}</main></body></html>'
+    (ROOT / "documento.html").write_text(doc, encoding="utf-8")
+    exports = [("matriz_actividades.csv", ctx["activities"], ["id", "nombre", "categoria", "nivel", "resumen", "limite", "diseno"]), ("ruta_cumplimiento.csv", ctx["permits"], ["id", "nombre", "estado", "autoridad", "cuando", "evidencia", "pagina"]), ("fuentes.csv", ctx["sources"], ["id", "titulo", "emisor", "anio", "tipo", "vigencia", "url"])]
+    for name, rows, fields in exports:
+        with (ROOT / name).open("w", encoding="utf-8-sig", newline="") as handle:
+            writer = csv.DictWriter(handle, fieldnames=fields, extrasaction="ignore"); writer.writeheader(); writer.writerows(rows)
+    print(f"Generados: {len(full_md):,} caracteres; {len(page):,} sitio; {len(ctx['sources'])} fuentes")
+
+
+if __name__ == "__main__": main()
