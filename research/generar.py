@@ -36,7 +36,7 @@ def inline(text: str) -> str:
 
 
 def md_to_html(markdown: str) -> str:
-    out, paragraph, items, mode = [], [], [], None
+    out, paragraph, items, mode, table = [], [], [], None, []
     def flush_paragraph():
         nonlocal paragraph
         if paragraph:
@@ -46,8 +46,21 @@ def md_to_html(markdown: str) -> str:
         if items:
             out.append(f"<{mode}>" + "".join(f"<li>{inline(x)}</li>" for x in items) + f"</{mode}>")
         mode, items = None, []
+    def flush_table():
+        nonlocal table
+        if table:
+            head="".join(f"<th scope=\"col\">{inline(x)}</th>" for x in table[0])
+            body="".join("<tr>"+"".join(f"<td>{inline(x)}</td>" for x in row)+"</tr>" for row in table[1:])
+            out.append(f'<div class="table-scroll"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>')
+        table=[]
     for raw in markdown.splitlines():
         line = raw.strip()
+        if line.startswith("|") and line.endswith("|"):
+            flush_paragraph(); flush_list()
+            cells=[x.strip() for x in line[1:-1].split("|")]
+            if not all(re.fullmatch(r":?-{3,}:?",x) for x in cells): table.append(cells)
+            continue
+        flush_table()
         if not line:
             flush_paragraph(); flush_list(); continue
         heading = re.match(r"^(#{1,4})\s+(.+)$", line)
@@ -66,7 +79,7 @@ def md_to_html(markdown: str) -> str:
         if line.startswith(">"):
             flush_paragraph(); flush_list(); out.append(f"<blockquote>{inline(line[1:].strip())}</blockquote>"); continue
         flush_list(); paragraph.append(line)
-    flush_paragraph(); flush_list()
+    flush_paragraph(); flush_list(); flush_table()
     return "\n".join(out)
 
 def appendix_md(ctx: dict) -> str:
@@ -99,21 +112,21 @@ def appendix_md(ctx: dict) -> str:
 
 
 def main() -> None:
-    ctx = {"meta": json.loads((DATA / "meta.json").read_text(encoding="utf-8")), "activities": load("actividades_"), "permits": load("permisos_"), "journey": load("viaje_"), "route": load("ruta.json"), "quality": load("calidad.json"), "presets": load("escenarios.json"), "dimensions": by_id(load("dimensiones_")), "costs": by_id(load("costos_")), "sources": by_id(load("fuentes_") + load("referentes_"))}
+    ctx = {"meta": json.loads((DATA / "meta.json").read_text(encoding="utf-8")), "activities": load("actividades_"), "permits": load("permisos_"), "journey": load("viaje_"), "route": load("ruta.json") + load("ruta_"), "quality": load("calidad.json") + load("calidad_"), "presets": load("escenarios.json"), "dimensions": by_id(load("dimensiones_")), "costs": by_id(load("costos_")), "sources": by_id(load("fuentes_") + load("referentes_")), "differentiators": by_id(load("diferenciacion.json")), "privacy": by_id(load("perfiles_privacidad.json")), "modules": by_id(load("modulos_trazabilidad_")), "digitalJourney": sorted(load("recorrido_digital_"),key=lambda x:x["orden"]), "demoEvents": load("eventos_demo.json")}
     narrative = "\n\n".join(p.read_text(encoding="utf-8") for p in sorted((ROOT / "reporte").glob("*.md")))
     full_md = narrative + "\n\n" + appendix_md(ctx)
     (ROOT / "INFORME_NORMATIVO.md").write_text(full_md, encoding="utf-8")
     report_html = md_to_html(full_md)
     data_json = json.dumps(ctx, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     page = (RESEARCH / "plantilla.html").read_text(encoding="utf-8")
-    app = (RESEARCH / "aplicacion.js").read_text(encoding="utf-8").replace("/*__ARQUITECTURA__*/", (RESEARCH / "arquitectura.js").read_text(encoding="utf-8"))
-    styles = (RESEARCH / "estilos.css").read_text(encoding="utf-8") + "\n" + (RESEARCH / "arquitectura.css").read_text(encoding="utf-8")
+    app = (RESEARCH / "aplicacion.js").read_text(encoding="utf-8").replace("/*__ARQUITECTURA__*/", (RESEARCH / "arquitectura.js").read_text(encoding="utf-8")).replace("/*__TRAZABILIDAD__*/", (RESEARCH / "trazabilidad.js").read_text(encoding="utf-8"))
+    styles = (RESEARCH / "estilos.css").read_text(encoding="utf-8") + "\n" + (RESEARCH / "arquitectura.css").read_text(encoding="utf-8") + "\n" + (RESEARCH / "trazabilidad.css").read_text(encoding="utf-8")
     page = page.replace("/*__ESTILOS__*/", styles).replace("/*__DATOS__*/", data_json).replace("/*__INFORME__*/", report_html).replace("/*__APLICACION__*/", app)
     (ROOT / "index.html").write_text(page, encoding="utf-8")
     doc_css = (RESEARCH / "documento.css").read_text(encoding="utf-8")
     doc = f'<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Informe normativo — Cuidado mayor Bogotá</title><link rel="icon" href="data:,"><style>{doc_css}</style></head><body><main>{report_html}</main></body></html>'
     (ROOT / "documento.html").write_text(doc, encoding="utf-8")
-    exports = [("matriz_actividades.csv", ctx["activities"], ["id", "nombre", "categoria", "nivel", "resumen", "limite", "diseno"]), ("ruta_cumplimiento.csv", ctx["permits"], ["id", "nombre", "estado", "autoridad", "cuando", "evidencia", "pagina"]), ("fuentes.csv", ctx["sources"], ["id", "titulo", "emisor", "anio", "tipo", "vigencia", "url"]), ("matriz_dimensiones.csv", ctx["dimensions"], ["id", "categoria", "elemento", "estatus", "valor", "requisito", "referencia", "aplica", "verificacion"]), ("presupuesto_adecuacion.csv", ctx["costs"], ["id", "capitulo", "partida", "unidad", "base", "factor", "condicion", "nota"])]
+    exports = [("matriz_actividades.csv", ctx["activities"], ["id", "nombre", "categoria", "nivel", "resumen", "limite", "diseno"]), ("ruta_cumplimiento.csv", ctx["permits"], ["id", "nombre", "estado", "autoridad", "cuando", "evidencia", "pagina"]), ("fuentes.csv", ctx["sources"], ["id", "titulo", "emisor", "anio", "tipo", "vigencia", "url"]), ("matriz_dimensiones.csv", ctx["dimensions"], ["id", "categoria", "elemento", "estatus", "valor", "requisito", "referencia", "aplica", "verificacion"]), ("presupuesto_adecuacion.csv", ctx["costs"], ["id", "capitulo", "partida", "unidad", "base", "factor", "condicion", "nota"]), ("viaje_trazabilidad.csv", ctx["digitalJourney"], ["orden", "id", "titulo", "persona", "familia", "operacion", "evidencia", "decision", "responsable"]), ("modulos_trazabilidad.csv", ctx["modules"], ["id", "nombre", "nivel", "funcion", "tecnologia", "datos", "limite", "verificacion"]), ("perfiles_privacidad.csv", ctx["privacy"], ["id", "nombre", "descripcion", "recoge", "familia", "condiciones", "alternativa"])]
     for name, rows, fields in exports:
         with (ROOT / name).open("w", encoding="utf-8-sig", newline="") as handle:
             writer = csv.DictWriter(handle, fieldnames=fields, extrasaction="ignore"); writer.writeheader(); writer.writerows(rows)

@@ -6,12 +6,13 @@ Informe normativo, estructural, comercial y operativo para un centro social de c
 
 - **Explorador interactivo:** https://alarconmd.github.io/cuidado-personas-mayores-bogota/
 - **Informe de lectura:** https://alarconmd.github.io/cuidado-personas-mayores-bogota/documento.html
-- **Informe PDF — 125 páginas:** `Informe_Cuidado_Personas_Mayores_Bogota_21NOV2026.pdf`
+- **Informe PDF — 148 páginas:** `Informe_Cuidado_Personas_Mayores_Bogota_21NOV2026.pdf`
 - **Fuente editable:** `INFORME_NORMATIVO.md`
 - **Módulo arquitectónico:** https://alarconmd.github.io/cuidado-personas-mayores-bogota/#dimensiones
-- **Matrices:** `matriz_actividades.csv`, `ruta_cumplimiento.csv`, `fuentes.csv`, `matriz_dimensiones.csv` y `presupuesto_adecuacion.csv`
+- **Diferenciación y viaje digital:** https://alarconmd.github.io/cuidado-personas-mayores-bogota/#trazabilidad
+- **Matrices:** `matriz_actividades.csv`, `ruta_cumplimiento.csv`, `fuentes.csv`, `matriz_dimensiones.csv`, `presupuesto_adecuacion.csv`, `viaje_trazabilidad.csv`, `modulos_trazabilidad.csv` y `perfiles_privacidad.csv`
 - **Repositorio:** https://github.com/alarconmd/cuidado-personas-mayores-bogota
-- **Verificación técnica:** `VALIDACION_ARQUITECTURA.md` y `VERIFICACION_ENLACES.md`
+- **Verificación técnica:** `VALIDACION_ARQUITECTURA.md`, `VALIDACION_TRAZABILIDAD.md` y `VERIFICACION_ENLACES.md`
 
 **Corte normativo:** 21 de noviembre de 2026.
 
@@ -23,9 +24,11 @@ La enfermera puede dirigir y supervisar el cuidado social. Diagnóstico, tratami
 
 ## Funciones del sitio
 
-Doce vistas, cuatro presets, configuración en vivo, bloqueadores y condiciones, briefing copiable, 30 actividades, 20 controles con paso a paso, 16 fases del cliente, ocho etapas de apertura, análisis POT/estructura, 11 modelos técnicos, 12 indicadores, informe íntegro y 77 fuentes enlazadas.
+Trece vistas, cuatro presets, configuración en vivo, bloqueadores y condiciones, briefing copiable, 45 actividades, 24 controles con paso a paso, 16 fases originales más 14 momentos digitales, nueve etapas de apertura —incluida la puerta de piloto H09—, análisis POT/estructura, 11 modelos técnicos, 24 indicadores, informe íntegro y 78 fuentes enlazadas.
 
-La vista **Dimensiones y costeo** incorpora 67 controles con cota, estatus jurídico/técnico, numeral, aplicación y método de verificación. Cubre acceso, pasillos, rampas y mediacañas, escaleras, ascensores, puertas, baños, duchas, barras, llamados y programa. Su calculadora contiene 53 partidas, parámetros y cantidades editables, precios COP ingresados por el usuario, imprevistos opcionales y exportación CSV. No incluye precios de mercado ficticios ni declara cumplimiento.
+La vista **Trazabilidad y familia** formula la diferenciación “cuidado verificable con privacidad elegida”, seis ventajas con prueba, 12 módulos T01–T12, cuatro perfiles PV01–PV04 y una simulación de 12 eventos sintéticos con vistas familiar/operación, filtros y exportación. Incluye límites de RFID, RTLS, caídas, nutrición, medicamentos y salud externa; no almacena ni transmite datos personales.
+
+La vista **Dimensiones y costeo** incorpora 67 controles con cota, estatus jurídico/técnico, numeral, aplicación y método de verificación. Cubre acceso, pasillos, rampas y mediacañas, escaleras, ascensores, puertas, baños, duchas, barras, llamados y programa. Su calculadora contiene 65 partidas —incluidas 12 digitales—, parámetros y cantidades editables, precios COP ingresados por el usuario, imprevistos opcionales y exportación CSV. No incluye precios de mercado ficticios ni declara cumplimiento.
 
 El sitio no calcula un porcentaje de cumplimiento ni declara viabilidad. No usa analítica, cookies de seguimiento, fuentes externas de JavaScript/CSS ni servicios de terceros para renderizar. Solo guarda localmente la preferencia de tema.
 
@@ -47,6 +50,8 @@ El generador usa solo la biblioteca estándar de Python:
 python research/generar.py
 python research/validar.py
 node --check research/aplicacion.js
+node --check research/arquitectura.js
+node --check research/trazabilidad.js
 ```
 
 Edite los JSON de `data/` y los capítulos Markdown de `reporte/`; no edite únicamente el HTML generado. `generar.py` reconstruye el informe, el explorador, la versión de lectura y los CSV desde la misma fuente.
@@ -72,6 +77,7 @@ Los textos completos se guardan en `research/fuentes/`, excluidos de Git. El man
 - `reporte/`: análisis narrativo por capítulos.
 - `research/plantilla.html`, `estilos.css`, `aplicacion.js`: fuentes del explorador.
 - `research/arquitectura.js`, `arquitectura.css`: matriz dimensional y calculadora, integradas al HTML autocontenido por el generador.
+- `research/trazabilidad.js`, `trazabilidad.css`: diferenciación, viaje digital, perfiles de privacidad y dashboard sintético.
 - `research/generar.py`: compilación.
 - `research/validar.py`: referencias, conteos, marcadores y archivos.
 - `research/capturar_fuentes.py`: evidencia local opcional.

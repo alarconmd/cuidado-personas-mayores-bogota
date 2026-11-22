@@ -2,7 +2,7 @@
 
 ### Qué puede calcularse hoy y qué no
 
-Sin dirección, levantamiento, capacidad, número de pisos y perfiles de dependencia no es responsable emitir un presupuesto total en pesos. El sitio incorpora una calculadora de **53 partidas** con cantidades preliminares editables y precios unitarios en cero. No utiliza precios ficticios ni presenta el resultado como cotización. El usuario ingresa parámetros, revisa cantidades, carga cotizaciones en COP y exporta el presupuesto CSV.
+Sin dirección, levantamiento, capacidad, número de pisos y perfiles de dependencia no es responsable emitir un presupuesto total en pesos. El sitio incorpora una calculadora de **65 partidas** con cantidades preliminares editables y precios unitarios en cero. No utiliza precios ficticios ni presenta el resultado como cotización. El usuario ingresa parámetros, revisa cantidades, carga cotizaciones en COP y exporta el presupuesto CSV. Las partidas C54–C65 activan trazabilidad digital; sensores y wearables comienzan en cero hasta justificar necesidad, perfil de privacidad y responsable sanitario cuando aplique.
 
 Las cantidades iniciales son solo una hipótesis de trabajo, no un predio tipo autorizado. El área no se multiplica indiscriminadamente por todas las partidas: demolición, pisos, diseños y redes pueden tener alcances diferentes. Las unidades “global” requieren desagregación del proveedor. Toda cantidad manual prevalece hasta que se restablezca la calculadora.
 

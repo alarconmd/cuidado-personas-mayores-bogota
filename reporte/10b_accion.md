@@ -8,7 +8,8 @@
 - Solicitar a la curaduría urbana el concepto de uso del suelo para cada predio, con usos y mezcla explícitos.
 - Preseleccionar directora técnica y arquitecto/ingenieros; elaborar presupuesto de planta por dependencia.
 - Emitir matriz de producto, anuncio, contrato, datos y precio para revisión jurídica/contable.
-- Iniciar diligencia de dos IPS por cada servicio crítico y transporte de emergencia.
+- Aprobar declaración de diferenciación V01–V06, perfiles PV01–PV04 y arquitectura T01–T12; mapear datos, dispositivos, responsables, terceros, alternativa manual y presupuesto C54–C65.
+- Iniciar diligencia de dos IPS por cada servicio crítico y transporte de emergencia; incluir custodia/administración, signos, pruebas, nutrición clínica y telemonitoreo con alcance escrito.
 
 **Puerta:** ningún anuncio de apertura, anticipo ni obra irreversible.
 
@@ -44,6 +45,9 @@
 6. ¿Qué condiciones se exigen a teleorientación propia y a un punto de enlace de una IPS externa?
 7. ¿Qué aplica a la autorización de acompañamiento social a domicilio sin sede asistencial?
 8. ¿Qué formato vigente reemplaza listas históricas y cómo se articula concepto sanitario con autorización?
+9. ¿Qué alcance escrito admite para recepción/custodia de medicamentos y autoadministración apoyada sin servicio propio, y cómo acredita la administración por IPS externa?
+10. ¿Qué condiciones exige a toma programada de signos, telemonitoreo y evaluación domiciliaria/extramural en la sede social?
+11. ¿Es jurídicamente viable instalar hospitalización domiciliaria por un tercero en este centro, bajo qué servicio/modalidad, con qué novedades y requisitos prediales?
 
 ## 16.5 Preguntas escritas para curaduría y equipo técnico
 

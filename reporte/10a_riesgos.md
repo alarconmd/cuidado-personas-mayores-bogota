@@ -20,6 +20,10 @@
 
 **Administración o preparación por cuidadores.** Control: prohibición escrita, custodia, autoadministración limitada validada e IPS responsable para el resto.
 
+**Saldo digital o foto presentados como prueba absoluta.** Control: conciliación física, última fecha, diferencias abiertas, método de consumo y lenguaje comercial limitado. [N48]
+
+**Pruebas mensuales indiscriminadas u hospitalización sin permiso.** Control: indicación/consentimiento, prestador REPS, historia clínica y puerta B13 con concepto SDS antes de instalar o anunciar.
+
 **Auxiliar usado como IPS autónoma.** Control: ReTHUS, dirección profesional, funciones sociales, supervisión y derivación obligatoria.
 
 **Telemonitoreo por mensajería.** Control: IPS con modalidad REPS, nodo/punto de enlace, consentimiento e historia clínica; WhatsApp solo para logística no clínica.
@@ -33,6 +37,12 @@
 **Familia decide sin autoridad.** Control: verificación de apoyos y alcance, voluntad documentada y revisión jurídica de conflictos.
 
 **Filtración de datos sensibles.** Control: minimización, canales seguros, roles, contratos de encargados, retención y respuesta a incidentes.
+
+**Monitoreo encubierto o consentimiento familiar sustituto.** Control: perfiles PV01–PV04, voluntad/apoyos, alternativa no digital, acceso granular, revisión y revocación. [N06] [N32]
+
+**RFID usado como prueba absoluta o vigilancia laboral.** Control: resultado y auditoría, correcciones aditivas, información al trabajador, minimización y prohibición de decisiones automáticas sin revisión. [N35]
+
+**Falsa caída, falla de red/batería o alerta sin respuesta.** Control: pruebas controladas, acuse y verificación humana, contingencia manual, mantenimiento y 123/IPS; no garantizar detección.
 
 **Anticipos sin cupo o autorización.** Control: no captar hasta viabilidad; condiciones y devoluciones escritas, contabilidad separada.
 

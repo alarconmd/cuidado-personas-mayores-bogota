@@ -21,19 +21,21 @@
 9. **La venta también está regulada.** Publicidad, precios, contratos de adhesión, ventas a distancia, anticipos, retracto cuando aplique, reversión de pagos, PQR y libro foliado de reclamos hacen parte del cumplimiento. El centro no puede disponer de las mesadas pensionales de los residentes.
 10. **La familia no reemplaza automáticamente a la persona mayor.** Contratos, datos, visitas y decisiones deben respetar capacidad legal, voluntad, preferencias y apoyos. Los datos de salud son sensibles incluso en manos de un operador social.
 11. **La adecuación física ya tiene matriz dimensional y de costeo.** Se verificaron cotas de acceso, pasillos, rampas, escaleras, puertas, sanitarios, duchas, barras y llamados. Son especialmente críticos el pasillo público de 1,20 m, el cruce frecuente de dos sillas de 1,50 m, la puerta sanitaria de 0,90 m libre, el giro de baño Ø1,50 m, la ducha de 0,85 × 1,20 m y la alarma entre 0,85–1,10 m NPT. Las áreas modulares de 4,84/6,24 m² son hipótesis de presupuesto, no mínimos legales. [N41] [N46]
+12. **La diferenciación es cuidado verificable con privacidad elegida.** La propuesta integra RFID/RTLS, caídas, nutrición, custodia farmacéutica, evaluación externa y dashboard familiar en 14 momentos digitales. La lectura RFID no prueba por sí sola un cuidado; la foto no prueba ingesta; el saldo no prueba existencia física. Signos, administración, telemonitoreo, pruebas y hospitalización requieren responsables sanitarios y condiciones específicas. La tecnología es discreta, nunca encubierta, con alternativa no digital y revocación. [N06] [N22] [N32] [N48]
+
 
 ## Advertencia y forma de uso
 
 Este documento es una investigación técnico-documental para diseño y preparación. No es concepto jurídico, autorización, certificado de cumplimiento ni concepto predial. Las conclusiones marcadas como “condicionadas” requieren respuesta escrita de la autoridad o revisión jurídica del caso. Antes de abrir deben existir autorizaciones y evidencias efectivas; marcar una casilla en el sitio no las genera.
 
-El informe se complementa con anexos de actividades, permisos, viaje del cliente, calidad, fuentes, **67 controles dimensionales y 53 partidas de costeo arquitectónico**. En el explorador, el configurador permite modificar el escenario y genera un briefing para validación profesional; la vista “Dimensiones y costeo” permite filtrar cotas, abrir fuentes, medir requisitos, ajustar cantidades y cargar precios reales. Ninguna función produce una decisión automática de viabilidad o cumplimiento.
+El informe se complementa con anexos de actividades, permisos, viaje del cliente, calidad, fuentes, **67 controles dimensionales y 65 partidas de costeo arquitectónico y digital**. La versión 1.2 incorpora diferenciación, trazabilidad RFID/RTLS, nutrición, medicamentos, privacidad y una simulación familiar con datos sintéticos. En el explorador, el configurador permite modificar el escenario y genera un briefing para validación profesional; ninguna función produce una decisión automática de viabilidad o cumplimiento.
 
 
 # 1. Alcance, método y lectura de vigencia
 
 ## 1.1 Pregunta descompuesta
 
-La investigación se organizó en ocho preguntas verificables:
+La investigación se organizó en diez preguntas verificables:
 
 - Qué categoría jurídica corresponde a hospedaje, centro de día, atención transitoria y acompañamiento a domicilio.
 - Qué autorización, registro, concepto o licencia exige cada capa: sociedad, predio, actividad social, sanidad, salud, trabajo, datos, consumidor, ambiente y servicios complementarios.
@@ -43,6 +45,8 @@ La investigación se organizó en ocho preguntas verificables:
 - Qué modelos distritales sirven como referencia modular y qué partes son solamente contractuales para operadores del Distrito.
 - Qué evidencias demuestran operación segura y de calidad, más allá de la obtención inicial de documentos.
 - Qué normas cambiaron en 2026 y qué afirmaciones de guías anteriores quedaron desactualizadas.
+- Cómo probar diferenciación mediante RFID/RTLS, sensores, nutrición, custodia farmacéutica y dashboard sin confundir registro técnico con ejecución, ingesta, existencia física o diagnóstico.
+- Cómo conservar voluntad, apoyos, privacidad, acceso familiar limitado, alternativa no digital, revocación y continuidad durante fallas y salida.
 
 ## 1.2 Jerarquía de evidencia
 
@@ -74,7 +78,9 @@ Cada fuente tiene identificador N, R o M en el sitio. La captura local conserva 
 
 No se suministró una dirección, CHIP, matrícula inmobiliaria, área, tratamiento, licencia de construcción, capacidad o perfil clínico real. Por ello, el informe no determina que un inmueble sea viable, no calcula aforo, no fija ratio universal de cuidadores y no selecciona códigos CIIU o servicios REPS definitivos. Esas decisiones requieren datos y, en su caso, arquitecto, ingeniero, contador, profesional sanitario y abogado.
 
-Tampoco se obtuvo un acto administrativo particular de SDS que responda el alcance de autoadministración apoyada, auxiliares en centro social o canal posterior a la Resolución 1989. El informe adopta una línea conservadora y formula estas preguntas como entregables de radicación, no como silencios que autorizan operar.
+Tampoco se obtuvo un acto administrativo particular de SDS que responda el alcance de autoadministración apoyada, custodia/administración externa, signos, monitorización, hospitalización domiciliaria, auxiliares en centro social o canal posterior a la Resolución 1989. El informe adopta una línea conservadora y formula estas preguntas como entregables de radicación, no como silencios que autorizan operar.
+
+No se seleccionó fabricante, dispositivo médico, plataforma, nube, IPS o proveedor de alimentos; no se realizó piloto clínico, prueba metrológica o estudio de exactitud con residentes. La demostración del sitio usa datos sintéticos, no transmite ni guarda datos personales y no prueba desempeño técnico real. Toda latencia, disponibilidad, sensibilidad, cobertura, retención, precio y frecuencia asistencial debe validarse antes de contratación o publicidad.
 
 La calidad “máxima posible” no se reduce a normas. El informe añade autonomía, participación, competencias observadas, continuidad, seguridad, evidencia y mejora. No presenta certificaciones ISO o acreditación como sustitutos de requisitos legales.
 
@@ -313,7 +319,7 @@ El artículo 5 exige dependencias diferenciadas, iluminadas y sin barreras, adem
 - Cuarto cerrado y ventilado de aseo, poceta, lavandería y separación de ropa sucia y limpia, incluida tercerización.
 - Almacenamiento hermético transitorio de residuos y condiciones de higiene y sostenibilidad.
 
-Las dimensiones detalladas se verifican con el Decreto 1538 de 2005, normas técnicas y proyecto aprobado. Las secciones 7.5 a 7.8 y los anexos F/G incorporan 67 controles dimensionales, especificación de baños y llamados, costeo por 53 partidas y protocolo de visita. Ninguna cota aislada reemplaza la ruta accesible, la camilla, la evacuación o la medición de obra terminada.
+Las dimensiones detalladas se verifican con el Decreto 1538 de 2005, normas técnicas y proyecto aprobado. Las secciones 7.5 a 7.8 y los anexos F/G incorporan 67 controles dimensionales, especificación de baños y llamados, costeo por 65 partidas —incluida trazabilidad digital— y protocolo de visita. Ninguna cota aislada reemplaza la ruta accesible, la camilla, la evacuación o la medición de obra terminada.
 
 ## 7.2 Evacuación de personas con movilidad y cognición diversa
 
@@ -484,7 +490,7 @@ Antes de replicar un baño, el arquitecto y el equipo de cuidado deben ejecutar 
 
 ### Qué puede calcularse hoy y qué no
 
-Sin dirección, levantamiento, capacidad, número de pisos y perfiles de dependencia no es responsable emitir un presupuesto total en pesos. El sitio incorpora una calculadora de **53 partidas** con cantidades preliminares editables y precios unitarios en cero. No utiliza precios ficticios ni presenta el resultado como cotización. El usuario ingresa parámetros, revisa cantidades, carga cotizaciones en COP y exporta el presupuesto CSV.
+Sin dirección, levantamiento, capacidad, número de pisos y perfiles de dependencia no es responsable emitir un presupuesto total en pesos. El sitio incorpora una calculadora de **65 partidas** con cantidades preliminares editables y precios unitarios en cero. No utiliza precios ficticios ni presenta el resultado como cotización. El usuario ingresa parámetros, revisa cantidades, carga cotizaciones en COP y exporta el presupuesto CSV. Las partidas C54–C65 activan trazabilidad digital; sensores y wearables comienzan en cero hasta justificar necesidad, perfil de privacidad y responsable sanitario cuando aplique.
 
 Las cantidades iniciales son solo una hipótesis de trabajo, no un predio tipo autorizado. El área no se multiplica indiscriminadamente por todas las partidas: demolición, pisos, diseños y redes pueden tener alcances diferentes. Las unidades “global” requieren desagregación del proveedor. Toda cantidad manual prevalece hasta que se restablezca la calculadora.
 
@@ -679,6 +685,61 @@ Una mayor dependencia activa revisión de seguridad y alcance, no expulsión aut
 En fallecimiento se activa prestador/autoridad, no se declara fuera de competencia, se protege intimidad y pertenencias, se informa por canal autorizado y se liquida con soportes. Se cierran accesos y campañas, se conservan registros conforme a retención y se ofrece orientación de duelo sin convertirla en psicoterapia si no hay prestador.
 
 
+## 10.6 Declaración de diferenciación y ventaja competitiva
+
+### Declaración rectora
+
+> **Cuidado verificable con privacidad elegida.** En cada jornada, la persona mayor y quienes ella autorice pueden conocer qué cuidados estaban planeados, quién los ejecutó, cuándo ocurrieron, qué resultado se observó y cuál es el siguiente paso. El seguimiento se configura por módulo; la tecnología es discreta pero nunca encubierta. Las actividades sanitarias son realizadas por prestadores competentes y habilitados, con sus propios registros y responsabilidades.
+
+Esta declaración sustituye la idea de “observar todo” por una promesa más valiosa: **hacer visible la calidad sin hacer invisible a la persona**. La ventaja competitiva no se basa en afirmar que otros centros no cuidan, sino en una arquitectura demostrable de evidencia, participación, coordinación y mejora. No se hacen afirmaciones comparativas sobre competidores sin un estudio de mercado que las sustente. [N31]
+
+### Seis ventajas que deben poder probarse
+
+1. **Confianza verificable:** la familia recibe eventos con responsable, hora y resultado; el centro audita contra observación y no solo contra lecturas.
+2. **Autonomía como característica comercial:** perfiles de privacidad, apoyos, alternativa no digital y revocación son parte del producto, no una letra pequeña.
+3. **Nutrición comprensible:** se distingue plan, ingrediente/lote, producción, porción servida, consumo y sobrante; la experiencia gastronómica se mide junto con la seguridad.
+4. **Custodia sin opacidad:** medicamentos muestran lote, vencimiento, saldo con fecha de corte, conciliación, diferencias y responsable externo de administración.
+5. **Coordinación integral:** recomendaciones externas emocionales, físicas, ocupacionales, cognitivas y nutricionales se convierten en acciones concertadas, no en documentos archivados.
+6. **Crecimiento seguro:** cada módulo adicional tiene una puerta de legalidad, tecnología, personal y emergencia antes de activarse.
+
+La matriz V01–V06 del sitio contiene declaración, ventaja, prueba y límite. La prueba es lo que diferencia una propuesta real de un eslogan. [N03] [N06] [N32]
+
+### Qué puede afirmarse comercialmente
+
+- “Registro de cuidados con responsable, hora, resultado y observaciones”, cuando el flujo y la auditoría estén activos.
+- “Perfiles de monitoreo configurables y revocables”, si realmente existe una alternativa equivalente y el cambio se ejecuta.
+- “Reporte diario de eventos y novedades con fecha de corte”, incluyendo omisiones y pendientes.
+- “Trazabilidad de ingredientes, lotes y porciones conforme al alcance contratado”, especificando el método de consumo y sus límites.
+- “Administración de medicamentos por [prestador] sujeta a contrato y habilitación”, sin apropiarse del servicio.
+- “Alertas de posible caída sujetas a cobertura, batería y verificación humana”, con protocolo y desempeño conocido.
+
+### Qué no debe afirmarse
+
+- “Vigilancia invisible”, “la familia lo sabe todo”, “exactitud 100 %”, “cero caídas”, “detección garantizada”, “alimentación perfecta” o “custodia infalible”.
+- “Monitorización clínica incluida” sin prestador, servicio, modalidad, consentimiento e historia clínica.
+- “Hospitalización domiciliaria lista” por tener circuitos, accesibilidad y conectividad.
+- “Ingesta nutricional exacta” basada en una foto, o “existencia exacta de medicamentos” basada en un saldo no conciliado.
+- “Los mejores proveedores” sin criterios, evaluación y evidencia comparativa.
+
+Toda afirmación pasa por la matriz anuncio–prueba–operación–responsable–vigencia. Si cambia el proveedor, dispositivo, alcance o cobertura, la prueba y el anuncio se revisan antes de continuar la campaña. [N31]
+
+### Valor para cada actor
+
+**Persona mayor:** menos repetición de información, cuidado coherente con preferencias, posibilidad de elegir y corregir, alertas atendidas y participación en metas. La tecnología no debe infantilizar ni convertir cada movimiento en una falta.
+
+**Familia autorizada:** información útil y comprensible, no un flujo abrumador de coordenadas; sabe qué ocurrió, qué falta, quién responde y cuándo se actualizó. Tiene un canal de preguntas y entiende que el dashboard no es emergencia.
+
+**Equipo de cuidado:** tareas claras, menos duplicidad documental, entrega de turno estructurada, supervisión por riesgo y aprendizaje. La trazabilidad no se utiliza como vigilancia laboral oculta o sanción automática.
+
+**Operador:** evidencia de procesos, mejores incidentes, conciliación de costos, control de proveedores, demostración de valor y posibilidad de cobrar módulos reales sin ocultar exclusiones.
+
+### Diseño comercial modular
+
+El paquete base puede incluir expediente social, plan diario, registro de cuidados, nutrición documentada y reporte. Ubicación, caídas y fotografía se configuran por necesidad y voluntad. Custodia farmacéutica se condiciona al protocolo; administración, signos, monitorización, pruebas y hospitalización se ofrecen a través del prestador correspondiente.
+
+La cotización separa instalación, dispositivo, licencia/conectividad, soporte, consumibles, recambios, servicio sanitario y costo de salida. El descuento no puede condicionar una autorización de datos más amplia ni eliminar la alternativa no digital. La persona debe entender qué cambia en cuidado y precio si reduce el monitoreo.
+
+
 # 11. Operación diaria y evidencias de calidad
 
 ## 11.1 Del protocolo a la conducta observable
@@ -763,6 +824,45 @@ La revisión normativa trimestral verifica texto compilado, cambios SDS/SDP/MinS
 ISO 9001, 45001, 27001 o programas de excelencia pueden ordenar procesos si se implementan con evidencia, pero no son licencias ni acreditación sanitaria. La acreditación en salud tiene un régimen específico y no se reclama para un centro social. El sello más creíble para la familia es la combinación de autorización visible, personal verificable, contratos claros, incidentes gestionados y resultados sociales medidos.
 
 
+## 12.5 Sistema de trazabilidad y viaje digital
+
+### Arquitectura de una prueba de cuidado
+
+Cada evento debe contener como mínimo: residente seudonimizado, plan/tarea, ejecutor y rol, credencial, lugar general, fecha/hora sincronizada, inicio/cierre cuando sean pertinentes, resultado, observación, evidencia complementaria, pendiente, autor de corrección y versión. El dato clínico se registra en el sistema del prestador; el centro recibe solo lo necesario y autorizado. [N29] [N32]
+
+El identificador RFID/NFC responde “esta etiqueta fue leída aquí y a esta hora”. Para acercarse a “este cuidado ocurrió” se necesita autenticación del ejecutor, tarea observada o evidencia complementaria, resultado y auditoría. Una credencial compartida, un lector abierto o una marcación retrospectiva debilitan la prueba. Los errores se corrigen con entradas aditivas; no se borra la historia para mejorar indicadores.
+
+### RFID no es automáticamente ubicación en tiempo real
+
+Una manilla pasiva funciona por proximidad a lectores y ofrece eventos puntuales. La ubicación continua o por zonas requiere una solución RTLS/activa u otra arquitectura, cobertura de sensores, anclajes, latencia, batería, calibración y exactitud demostradas. El contrato debe especificar si el dato es “última lectura”, “zona aproximada” o “coordenada continua”; no utilizar “tiempo real” sin definir frecuencia y demora.
+
+Para reducir intrusión se prefiere zona y evento de riesgo sobre trayectoria exacta. La vista operativa puede necesitar una ubicación restringida; la vista familiar recibe por defecto alerta, acuse y cierre, no un mapa permanente. El perfil PV02 documenta espacios y horarios; baños, duchas y espacios íntimos excluyen imagen y cualquier captura incompatible con dignidad. [N06] [N32]
+
+### Del plan diario al resultado
+
+El día comienza con una conciliación de plan social, turnos, dependencia, alimentación, dispositivos, citas externas y riesgos. Cada acción tiene responsable y alternativa. Durante la jornada se registra el evento al momento, no una copia general al final. En la entrega se concilian tareas ejecutadas, omitidas, rechazadas, reprogramadas y pendientes.
+
+El cierre diario muestra: planeado, realizado, no realizado y por qué, resultado, observación de la persona, alertas, nutrición, medicamentos dentro del alcance, terceros, próximos pasos y hora de corte. El residente puede complementar o controvertir una observación. No se utiliza lenguaje clínico para describir una actividad recreativa ni se elimina una omisión del reporte.
+
+La revisión semanal analiza patrones de participación, aceptación, carga del cuidador, falsos eventos, consumo, disponibilidad y preferencias. La revisión mensual incorpora al prestador externo cuando exista evaluación sanitaria. El plan diario, semanal y mensual conserva versiones, motivación, aceptación y responsables. [N03] [N06]
+
+### Dashboard familiar como producto de comunicación
+
+El tablero no debe reproducir toda la base de datos. Presenta tarjetas de “hoy”, “nutrición”, “cuidados”, “alertas”, “custodia autorizada”, “recomendaciones” y “próximos pasos”. Cada cifra muestra fuente, hora de actualización y calidad: medido, estimado, reportado por tercero o pendiente.
+
+El inventario de medicamentos muestra saldo de libro, última conciliación física y discrepancias; no una etiqueta absoluta de “existencia garantizada”. La nutrición separa lo servido de lo consumido. Los sensores muestran “posible evento” hasta verificación. Las variables clínicas no se transforman en semáforos diagnósticos definidos por el operador social.
+
+La accesibilidad incluye lectura clara, contraste, letra ampliable, navegación por teclado, formatos alternativos, canal humano y posibilidad de recibir resumen sin depender de una aplicación. La cuenta es individual, con autenticación reforzada, registro de acceso, revocación y baja al terminar. [N31] [N32]
+
+### Prueba de valor, no solo prueba técnica
+
+El piloto debe responder si la tecnología mejora continuidad, reduce omisiones, aumenta comprensión o permite atender antes; y también si produce ansiedad, trabajo duplicado, alertas innecesarias o sensación de vigilancia. Se mide la experiencia de la persona por separado de la satisfacción familiar.
+
+No se utiliza el número de lecturas como productividad sin contexto. El personal recibe información sobre finalidad, acceso y retención, y las decisiones disciplinarias requieren revisión humana y debido proceso. Los datos de trabajadores, visitantes y otros residentes no se exponen en el reporte familiar por la promesa de conocer “cada persona que interactúa”. [N35]
+
+El Anexo I desarrolla los 14 momentos B01–B14: descubrimiento, elección, contrato, línea base, vinculación, plan, evento, alerta, nutrición, medicamento, cierre, revisión mensual, alta complejidad y salida digital. La simulación del sitio usa únicamente datos sintéticos y no constituye un sistema en operación.
+
+
 # 13. Datos, privacidad, capacidad y protección
 
 ## 13.1 El operador social también trata datos sensibles
@@ -800,6 +900,52 @@ El contrato con nube, CRM, mensajería o IPS define responsable/encargado, final
 La historia clínica pertenece al ámbito sanitario y se rige por sus normas de custodia y reserva. El expediente social no se denomina historia clínica ni se usa para eludir esas reglas; el intercambio con IPS se limita a autorización y necesidad.
 
 
+## 13.6 Monitoreo RFID, sensores y voluntad
+
+### Discreto no significa encubierto
+
+La Ley 1996 presume capacidad legal y exige apoyos y ajustes para expresar voluntad. Edad, demencia aparente, discapacidad, parentesco o condición de pagador no transfieren automáticamente al familiar la decisión sobre seguimiento. Se verifica representación solo cuando jurídicamente corresponda, con alcance y salvaguardas; el apoyo facilita, no sustituye, la voluntad. [N06]
+
+La autorización debe ser comprensible y separada por módulo. Se explican finalidad, dato, frecuencia, espacio, horario, destinatario, retención, riesgos, falsos eventos, batería, proveedores, transferencias, alternativa y forma de revocar. La Ley 1581 exige para datos sensibles autorización previa y explícita salvo excepciones legales; ubicación asociada a salud, continencia, nutrición, diagnóstico y medicamentos requiere especial cautela. [N32] [N33]
+
+El residente puede elegir no usar manilla o desactivar ubicación y conservar el cuidado base mediante un procedimiento manual seguro. Una emergencia se atiende por deber y protocolo aplicable, sin utilizarla como argumento permanente para ampliar todo el tratamiento de datos. Los cambios se registran y se revisan cuando cambia la condición, el dispositivo o el círculo familiar.
+
+### Perfiles de privacidad ofrecidos
+
+- **PV01 Esencial:** eventos de cuidado en puntos de lectura, sin ubicación continua ni monitorización clínica; alternativa sin dispositivo corporal.
+- **PV02 Discreto:** ubicación por zonas y posibles caídas en espacios/horarios acordados; familia recibe alerta y cierre, no mapa permanente.
+- **PV03 Clínico externo:** signos/variables bajo prestador habilitado, consentimiento clínico y de datos, REPS, ReTHUS, historia clínica y contingencia.
+- **PV04 Personalizado:** decisiones separadas por cuidado, ubicación, caídas, fotos, medicamentos y salud, con revisión y revocación.
+
+Estos perfiles no son paquetes de menor o mayor dignidad. Un nivel tecnológico superior no implica mejor cuidado; se elige por necesidad, proporcionalidad, aceptación y capacidad real de respuesta. La configuración se revisa con la persona y no solo con la familia.
+
+### Minimización y acceso por roles
+
+Se define quién ve qué: cuidador accede a tareas asignadas; supervisor social a calidad; cocina a alérgenos/textura sin diagnóstico innecesario; farmacia/IPS a su proceso; tecnología a soporte seudonimizado cuando sea posible; familia al alcance autorizado. Ningún rol ve datos de otros residentes por conveniencia.
+
+“Cada persona que interactúa” se limita a responsables relevantes del cuidado. No se publican identidades de otros residentes, visitantes o trabajadores sin necesidad y base. Para el personal se documenta finalidad, información, proporcionalidad, seguridad, revisión humana y canal de objeción; no se instala disciplina automatizada por cantidad de lecturas. [N35]
+
+### Fotografía y espacios íntimos
+
+La fotografía nutricional se dirige al plato, no a la persona, con encuadre que evite rostro, cuerpo, otros residentes, documentos, pantallas y habitación. Se minimizan metadatos, se define retención y se verifica borrado. La imagen no prueba ingesta ni peso y no se exige como condición universal. [N32]
+
+No se instalan cámaras en baños, duchas, vestidores ni espacios de intimidad. Los sensores sin imagen también requieren necesidad y proporcionalidad; el hecho de no grabar video no elimina el tratamiento de datos. Dormitorios y zonas de descanso exigen análisis específico, no una regla de cobertura total.
+
+### Seguridad y ciclo de vida
+
+Controles mínimos recomendados: inventario de activos, identidad única, MFA, mínimo privilegio, cifrado en tránsito/reposo según arquitectura, segmentación de IoT, contraseñas no predeterminadas, parches, sincronización horaria, logs, copia y restauración, respaldo manual, gestión de vulnerabilidades, recambio y baja segura.
+
+Los contratos con tecnología/nube/IPS definen responsable y encargado, finalidad, subencargados, transferencias/transmisiones, seguridad, incidentes, auditoría, retención, retorno y eliminación. La evaluación de impacto y privacidad desde el diseño se adopta como práctica de gestión de alto riesgo, sin afirmar que todo centro tiene una aprobación previa de SIC.
+
+Se define retención por categoría y obligación, sin copiar plazos de otra jurisdicción. La historia clínica permanece bajo custodia sanitaria; al salir se revocan cuentas y dispositivos, se entrega información a quien tenga derecho y se conserva o elimina cada registro según base y calendario. No se promete borrar lo que legalmente deba conservarse. [N29] [N33]
+
+### Incidentes y continuidad
+
+Se prueban acceso indebido, manilla perdida, cuenta compartida, reloj sin batería, red caída, hora incorrecta, duplicados, falsa caída, alerta no recibida y proveedor no disponible. El protocolo manual mantiene cuidado y registra recuperación sin duplicar eventos.
+
+La evaluación de notificación a titulares, SIC, autoridad sanitaria o terceros se realiza conforme al régimen aplicable, sin importar automáticamente plazos del GDPR. El dashboard contiene aviso permanente de que no es un canal de emergencia y muestra contactos del protocolo contratado.
+
+
 # 14. Red sanitaria externa y alternativa de habilitación
 
 ## 14.1 Debida diligencia de cada prestador
@@ -835,6 +981,58 @@ En telesalud se utiliza la Resolución 1644 de 2026 y no la 2654 de 2019, deroga
 Mantener fuera del alcance inicial la habilitación propia, pero diseñar desde ahora la interoperabilidad: punto de enlace, contratos con red, expediente social separado, consentimientos, protocolos de derivación y espacios que puedan recibir prestadores. Así se agrega valor clínico legítimo sin asumir los costos y riesgos de montar una IPS antes de validar demanda y operación social.
 
 
+## 14.6 Nutrición personalizada, gastronomía y genealogía
+
+### Del proveedor al consumo real
+
+La propuesta construye una cadena: proveedor → ingrediente → marca → lote → vencimiento → receta y versión → lote de producción → porción individual → consumo/sobrante → observación → revisión. Esta amplitud es un estándar interno de calidad, no una obligación legal universal de trazar cada gramo hasta el residente. Su propósito es seguridad, alérgenos, coherencia con el plan, mejora gastronómica y respuesta a retiros. [N03] [N17]
+
+La ficha del ingrediente incluye nombre normalizado, proveedor, marca, presentación, lote, vencimiento, almacenamiento, alérgenos y cambios de sustitución. La receta contiene gramajes de sal, azúcar, especias, líquidos y demás componentes cuando sean relevantes, pero también rendimiento, mermas, cocción, porción y método. Sin rendimiento no puede dividirse correctamente el total de cocina entre platos.
+
+La báscula se verifica y el sistema registra unidad, fecha, responsable y tolerancia del proceso. Las cifras “exactas” deben limitarse a lo realmente medido. La cantidad de nutrientes depende además de composición, variedad, preparación, pérdidas y consumo. El informe no promete exactitud absoluta de sodio, calorías u otros nutrientes solo porque la receta sea digital.
+
+### Planeado, servido, consumido y desperdiciado
+
+El tablero nutricional separa cuatro columnas: lo ordenado/planificado, lo servido en gramos o mililitros, lo consumido con método “medido” o “estimado”, y lo sobrante/descartado. Una fotografía puede complementar presentación y porción, pero no reemplaza báscula ni observación; una imagen del plato lleno no demuestra que la persona comió.
+
+Para líquidos se integran todas las fuentes relevantes del plan, no solo agua del vaso. Para sal se distingue sal añadida de sodio total y de sales presentes en ingredientes procesados. Las restricciones, textura, disfagia, alergias y metas se verifican antes de preparar. Un cuidador registra aceptación, síntomas u omisión y escala; no cambia por sí mismo una dieta clínica. [N21]
+
+La persona conserva derecho a elegir y rechazar. Una baja ingesta no se resuelve ocultando el dato o forzando alimentación: se registra, se explora preferencia y se consulta al responsable. El ajuste diario operativo puede cambiar presentación, horario o propuesta dentro del plan; el cambio de restricción o meta clínica corresponde al profesional/prestador competente.
+
+### Sazón y experiencia como resultados medibles
+
+La calidad no se reduce a cumplir gramos. Se evalúan sabor, temperatura, textura, aroma, presentación, variedad, preferencias culturales, tiempos de comida, compañía y autonomía. Una dieta restringida merece desarrollo gastronómico equivalente, no una versión residual del menú general.
+
+El “mejor proveedor” se define mediante criterios: inocuidad, especificación, consistencia, trazabilidad, frescura, capacidad de respuesta, sostenibilidad si se valora, precio total y desempeño. Se conservan evaluaciones y se controla cualquier cambio de marca/lote que altere alérgenos o receta. La publicidad evita superioridad no demostrada. [N31]
+
+La fotografía es opcional, sin rostro por defecto y con retención definida. La familia recibe ficha y consumo en lenguaje claro; las recetas completas, lotes y certificados se hacen accesibles según necesidad sin inundar el tablero. El simulacro debe permitir ir de un ingrediente/lote a platos afectados y de una comida a ingredientes utilizados, con acción de retiro y comunicación.
+
+
+## 14.7 Medicamentos, signos y coordinación sanitaria
+
+### De la custodia a la administración externa
+
+La recepción registra persona, producto, forma/concentración cuando aplique, cantidad, lote, vencimiento, estado, prescripción, responsable, fecha/hora, condiciones y discrepancias. El almacenamiento controla acceso, segregación, FEFO, temperatura y reglas especiales cuando correspondan. Los movimientos incluyen entrega, administración externa, devolución, retiro y disposición autorizada. [N48]
+
+El dashboard presenta “saldo de libro”, “última conciliación”, “diferencias abiertas” y “próximo vencimiento”, no una garantía permanente de existencia. Se concilian apertura, entradas, salidas y cierre con conteo físico; toda diferencia genera investigación y acción, sin ajustar el sistema para ocultarla.
+
+La administración vincula prescripción, identidad, medicamento, dosis/vía/hora, alergias, responsable sanitario, resultado y evento adverso en la historia clínica correspondiente. El centro no se habilita por disponer de manilla o enfermera supervisora. Antes de aceptar custodia o administración se obtiene respuesta escrita de SDS sobre el alcance exacto y se verifica REPS/ReTHUS del prestador. [N21] [N22] [N25]
+
+La Resolución 1403 de 2007 y su manual orientan procesos de recepción, almacenamiento, registros, dispensación y retiro según su campo de aplicación. Se emplean para diseñar interfaces y verificar responsables, no para presentar al centro social como farmacia autorizada ni para trasladar la prescripción al cuidador.
+
+### Signos vitales y monitorización continua
+
+Dos tomas diarias para todos se tratan como **intención comercial pendiente de protocolo sanitario**, no como estándar legal universal ni actividad automáticamente incluida. El prestador define indicación, frecuencia, condiciones, dispositivo, responsable, umbrales y actuación. Preferencia familiar puede iniciar una valoración, pero no ordenar por sí sola vigilancia clínica invasiva o innecesaria.
+
+La Resolución 1644 de 2026 incluye telemonitoreo en telemedicina y exige prestador habilitado; teleorientación no sustituye esta modalidad. Un reloj de consumo no se presenta como diagnóstico. Se revisan registro/destino INVIMA cuando aplique, calidad de señal, mantenimiento, batería, red, interoperabilidad y registro clínico. [N22] [N24] [N29]
+
+### Evaluación externa y hospitalización domiciliaria
+
+La revisión mensual externa puede reconocer cambios y ajustar recomendaciones; las pruebas diagnósticas se ordenan por indicación y consentimiento, no como batería mensual indiscriminada. Se verifica REPS para sede/servicio/complejidad/modalidad, ReTHUS, historia clínica, custodia de muestras, entrega de resultados y contrarreferencia. [N08] [N22]
+
+Preparar energía, accesibilidad, camilla, conectividad y espacio es una reserva de adaptabilidad. No demuestra que la hospitalización domiciliaria sea posible ni autorizada. Antes de ofertarla se requiere concepto escrito de SDS, prestador con servicio/modalidad, evaluación de Ley 1315, farmacia, infecciones, residuos, oxígeno si aplica, cobertura 24/7, traslado, seguros, licencias técnicas y salida. Mientras no exista esa puerta cerrada, el producto se describe únicamente como **infraestructura preparada para evaluación**, nunca como hospitalización disponible. [N03] [N12] [N13]
+
+
 # 15. Registro de riesgos y controles prioritarios
 
 ## 15.1 Riesgos que pueden impedir apertura
@@ -857,6 +1055,10 @@ Mantener fuera del alcance inicial la habilitación propia, pero diseñar desde 
 
 **Administración o preparación por cuidadores.** Control: prohibición escrita, custodia, autoadministración limitada validada e IPS responsable para el resto.
 
+**Saldo digital o foto presentados como prueba absoluta.** Control: conciliación física, última fecha, diferencias abiertas, método de consumo y lenguaje comercial limitado. [N48]
+
+**Pruebas mensuales indiscriminadas u hospitalización sin permiso.** Control: indicación/consentimiento, prestador REPS, historia clínica y puerta B13 con concepto SDS antes de instalar o anunciar.
+
 **Auxiliar usado como IPS autónoma.** Control: ReTHUS, dirección profesional, funciones sociales, supervisión y derivación obligatoria.
 
 **Telemonitoreo por mensajería.** Control: IPS con modalidad REPS, nodo/punto de enlace, consentimiento e historia clínica; WhatsApp solo para logística no clínica.
@@ -870,6 +1072,12 @@ Mantener fuera del alcance inicial la habilitación propia, pero diseñar desde 
 **Familia decide sin autoridad.** Control: verificación de apoyos y alcance, voluntad documentada y revisión jurídica de conflictos.
 
 **Filtración de datos sensibles.** Control: minimización, canales seguros, roles, contratos de encargados, retención y respuesta a incidentes.
+
+**Monitoreo encubierto o consentimiento familiar sustituto.** Control: perfiles PV01–PV04, voluntad/apoyos, alternativa no digital, acceso granular, revisión y revocación. [N06] [N32]
+
+**RFID usado como prueba absoluta o vigilancia laboral.** Control: resultado y auditoría, correcciones aditivas, información al trabajador, minimización y prohibición de decisiones automáticas sin revisión. [N35]
+
+**Falsa caída, falla de red/batería o alerta sin respuesta.** Control: pruebas controladas, acuse y verificación humana, contingencia manual, mantenimiento y 123/IPS; no garantizar detección.
 
 **Anticipos sin cupo o autorización.** Control: no captar hasta viabilidad; condiciones y devoluciones escritas, contabilidad separada.
 
@@ -896,7 +1104,8 @@ Mantener fuera del alcance inicial la habilitación propia, pero diseñar desde 
 - Solicitar a la curaduría urbana el concepto de uso del suelo para cada predio, con usos y mezcla explícitos.
 - Preseleccionar directora técnica y arquitecto/ingenieros; elaborar presupuesto de planta por dependencia.
 - Emitir matriz de producto, anuncio, contrato, datos y precio para revisión jurídica/contable.
-- Iniciar diligencia de dos IPS por cada servicio crítico y transporte de emergencia.
+- Aprobar declaración de diferenciación V01–V06, perfiles PV01–PV04 y arquitectura T01–T12; mapear datos, dispositivos, responsables, terceros, alternativa manual y presupuesto C54–C65.
+- Iniciar diligencia de dos IPS por cada servicio crítico y transporte de emergencia; incluir custodia/administración, signos, pruebas, nutrición clínica y telemonitoreo con alcance escrito.
 
 **Puerta:** ningún anuncio de apertura, anticipo ni obra irreversible.
 
@@ -932,6 +1141,9 @@ Mantener fuera del alcance inicial la habilitación propia, pero diseñar desde 
 6. ¿Qué condiciones se exigen a teleorientación propia y a un punto de enlace de una IPS externa?
 7. ¿Qué aplica a la autorización de acompañamiento social a domicilio sin sede asistencial?
 8. ¿Qué formato vigente reemplaza listas históricas y cómo se articula concepto sanitario con autorización?
+9. ¿Qué alcance escrito admite para recepción/custodia de medicamentos y autoadministración apoyada sin servicio propio, y cómo acredita la administración por IPS externa?
+10. ¿Qué condiciones exige a toma programada de signos, telemonitoreo y evaluación domiciliaria/extramural en la sede social?
+11. ¿Es jurídicamente viable instalar hospitalización domiciliaria por un tercero en este centro, bajo qué servicio/modalidad, con qué novedades y requisitos prediales?
 
 ## 16.5 Preguntas escritas para curaduría y equipo técnico
 
@@ -953,6 +1165,8 @@ El escenario social con enfermería supervisora es jurídicamente diseñable, pe
 El uso residencial o dotacional debe decidirse predio por predio. La autorización Ley 1315 es central y sigue vigente pese a la derogatoria del antiguo procedimiento conjunto. El expediente debe ser coherente con inmueble, portafolio, planta y publicidad. Los demás permisos se activan por actividad; no existe una licencia única ni una declaración general de “cumplimiento total”.
 
 La red externa no es un anexo cosmético. Debe funcionar antes del primer usuario y cubrir medicamentos, procedimientos, rehabilitación, salud mental, nutrición clínica, telemedicina y emergencias según necesidades. La teleorientación ofrece un valor intermedio, pero tiene límites expresos y requiere diseño responsable.
+
+La diferenciación propuesta es **cuidado verificable con privacidad elegida**. RFID demuestra lecturas, no automáticamente cuidados; RTLS exige arquitectura distinta; sensores generan alertas verificables, no certeza clínica. La familia recibe información autorizada y conciliada, mientras la persona conserva voluntad, alternativa y revocación. La hospitalización domiciliaria permanece cerrada hasta acreditar prestador, servicio, modalidad, infraestructura y concepto aplicable. [N06] [N22] [N32]
 
 ## 17.2 Entregables mínimos que debe exigir el equipo propietario
 
@@ -978,9 +1192,58 @@ El manifiesto de fuentes del sitio contiene enlaces directos. Una fuente no acce
 
 ## 17.4 Alcance de los anexos
 
-El **Anexo A** clasifica 30 actividades y su frontera. El **Anexo B** detalla 19 trámites/controles con pasos y evidencias. El **Anexo C** desarrolla 16 fases del cliente. El **Anexo D** define 12 indicadores. El **Anexo E** reúne normas, trámites y modelos. Estos anexos forman parte del informe y alimentan el explorador interactivo.
+El **Anexo A** clasifica 45 actividades y su frontera. El **Anexo B** detalla 24 trámites/controles con pasos y evidencias. El **Anexo C** desarrolla 16 fases del cliente. El **Anexo D** define 24 indicadores. El **Anexo E** reúne normas, trámites y modelos; los **Anexos F y G** dimensiones y costeo; el **Anexo H** el plan de arquitectura; y el **Anexo I** el viaje digital. Estos anexos forman parte del informe y alimentan el explorador interactivo.
 
 > La aprobación más importante no es la del sitio web ni la de un consultor: es la autoridad competente sobre el proyecto real, sumada a la capacidad diaria del equipo para cuidar con dignidad, seguridad y evidencia.
+
+
+## Anexo I · Viaje integral del cliente y trazabilidad
+
+B01–B05 preparan la relación; B06–B11 ejecutan y cierran la jornada; B12–B13 ajustan y gestionan complejidad; B14 protege la salida. Se combina con J01–J16 y P21–P24; no reemplaza la ruta asistencial ni el contrato sanitario.
+
+|ID|Momento|Persona mayor|Familia autorizada|Evidencia de cierre|Decisión de no avanzar|
+|---|---|---|---|---|---|
+|B01|Descubrimiento|Escucha apoyo, no vigilancia.|Demo sintética y límites.|Promesa–prueba–responsable–precio.|No prometer exactitud, cero caídas o salud sin habilitación.|
+|B02|Privacidad|Decide por módulos con apoyos.|Acceso limitado por autorización.|Perfil PV, aviso y autorizaciones separadas.|Sin voluntad/base válida, alternativa no digital.|
+|B03|Contrato|Comprende módulos y salida.|Precio, límites y canal de emergencia.|Contrato, RACI, SLA real y anexos.|No trasladar responsabilidades ni ocultar terceros.|
+|B04|Línea base|Participa en metas sin diagnóstico del cuidador.|Aporta antecedentes autorizados.|Valoración social, conceptos externos y plan.|No aceptar dependencia contraria a art. 3 ni pruebas indiscriminadas.|
+|B05|Vinculación|Prueba comodidad y retiro.|Verifica cuenta y accesibilidad.|Dispositivo, roles, cobertura, alternativa y aceptación.|No activar todos los datos ni usar datos reales de prueba.|
+|B06|Plan diario|Elige actividades y puede ajustar.|Recibe agenda autorizada.|Plan, turnos, dispositivos, menú y contingencia.|No agendar clínica solo por preferencia.|
+|B07|Evento de cuidado|Recibe cuidado privado y respetuoso.|Ve rol, hora, resultado y observación relevante.|ID, autor, timestamp, resultado y corrección aditiva.|Una lectura RFID sola no basta como prueba.|
+|B08|Posible caída|Verificación humana y respuesta.|Alerta/cierre si están autorizados.|Acuse, llegada, actuación, 123/IPS y cierre.|No esperar al familiar ni prometer detección total.|
+|B09|Nutrición|Comida segura, sabrosa y elegible.|Plan, ficha, porción, consumo/método y sobrante.|Receta–producción–porción–consumo y alérgenos.|Foto no mide ingesta; cuidador no cambia dieta clínica.|
+|B10|Medicamento|Autonomía segura o administración por prestador.|Saldo de libro, conciliación y administración externa.|Custodia, lote, prescripción, historia clínica y diferencias.|Saldo digital no garantiza stock; cuidador no administra.|
+|B11|Cierre diario|Conoce y puede complementar resultados.|Resumen con fecha de corte y próximos pasos.|Hechos, omisiones, pendientes, accesos y acuse.|No borrar eventos desfavorables ni confundir cierre con alta.|
+|B12|Revisión mensual|Interpreta y decide con apoyos.|Comprende cambios y costos autorizados.|Informe externo, historia clínica, plan versionado y cierre.|No diagnóstico por reloj ni batería automática.|
+|B13|Alta complejidad|Conoce alternativas y transición.|Prestador, 24/7, riesgos, costos y límites.|Concepto SDS, REPS, ingeniería, contrato y emergencia.|Sin puerta jurídica/técnica no instalar ni publicitar hospitalización.|
+|B14|Salida digital|Puede revocar y recibir transición segura.|Acceso revocado y entrega a autorizado.|Baja dispositivo/cuenta, exportación y retención/eliminación.|No borrar historia clínica ni conservar acceso por conveniencia.|
+
+### Tres historias de demostración
+
+**Día autónomo, PV01:** la persona no acepta ubicación continua. Registra higiene, actividad ocupacional, nutrición y preferencias en puntos de lectura. El familiar ve resultados y una recomendación pendiente. Al retirar la manilla se activa tarjeta/registro manual sin perder el paquete base.
+
+**Riesgo de caída, PV02:** se autoriza ubicación por zonas y sensor en horario definido. Un evento resulta falso positivo. Se documenta acuse, verificación, estado, comunicación y ajuste técnico; no se publica el mapa completo. El resultado se usa para mejorar, no para afirmar que el sensor “salvó” a la persona.
+
+**Plan clínico externo, PV03:** la IPS define signos y administración de medicamentos; el centro coordina espacio, custodia y observaciones sociales dentro del alcance. El dashboard muestra el responsable externo, saldo conciliado y fecha de corte. Si se considera hospitalización domiciliaria, se abre B13 y no se activa hasta concepto, habilitación, ingeniería y emergencia.
+
+### Definición de “tiempo real” para el contrato
+
+Cada módulo especifica frecuencia de captura, latencia objetivo medida, disponibilidad, última sincronización visible, comportamiento sin red, alerta fuera de horario y responsable de respuesta. No se emplea “tiempo real” para una lectura almacenada y sincronizada horas después ni para una consulta familiar sin garantía de actualización. La disponibilidad objetivo y las métricas de respuesta se prueban en piloto; el informe no inventa porcentajes ni minutos universales.
+
+### Composición del reporte diario
+
+1. Identidad seudónima, jornada, hora de corte y estado de sincronización.
+2. Planes y cuidados: realizados, rechazados, omitidos, reprogramados, resultado y observación.
+3. Participación emocional, física, ocupacional y cognitiva en lenguaje social, sin diagnóstico.
+4. Nutrición: plan, servido, consumido con método, sobrantes, aceptación, alérgenos y próximos pasos.
+5. Medicamentos: custodia/saldo/conciliación y administración externa solo dentro del alcance autorizado.
+6. Alertas: acuse, verificación, actuación, cierre y falsos eventos.
+7. Recomendaciones externas y responsables; fecha límite o revisión acordada.
+8. Pendientes, mensaje de la persona y canal humano de contacto.
+
+### Evidencia de diferenciación al final del piloto
+
+El proyecto debe poder mostrar una muestra de eventos auditados, conciliación nutricional y farmacéutica, alertas cerradas, accesos revisados, retiro simulado por lote, contingencia sin red, cambio de voluntad, baja de dispositivo y reporte accesible. También debe mostrar mejoras o daños detectados. Si la tecnología solo aumenta registros sin mejorar decisiones o experiencia, no se escala.
 
 
 # Anexo A. Matriz de actividades y frontera sanitaria
@@ -1406,7 +1669,349 @@ Información sobre participación, alimentación, actividades, pertenencias y no
 **Fuentes:** [N02] [N06] [N32] [N33]
 
 
+## A31 — Identificación de cuidados mediante manilla RFID/NFC
+
+
+**Clasificación:** condicionado. **Categoría:** Trazabilidad.
+
+Vincular persona, punto, hora, cuidador y tarea para mejorar registros sociales y supervisión.
+
+**Límite:** RFID pasivo no da ubicación continua; la lectura no acredita por sí sola calidad, ejecución o identidad si hay credenciales compartidas.
+
+**Diseño recomendado:** ID seudónimo, credencial individual, hora sincronizada, resultado, observación, corrección aditiva, alternativa manual y pruebas de concordancia.
+
+**Fuentes:** [N03] [N32] [N35]
+
+
+## A32 — Ubicación en tiempo real por zonas con RTLS
+
+
+**Clasificación:** condicionado. **Categoría:** Trazabilidad.
+
+Localización aproximada por zonas para seguridad y coordinación, con perfiles de privacidad y horarios acordados.
+
+**Límite:** No es vigilancia oculta, mapa familiar permanente ni sustituto de planta/rondas; no restringir libertad por conveniencia.
+
+**Diseño recomendado:** Necesidad, consentimiento, minimización por zonas, acceso restringido, retención, alternativa no digital y pruebas de cobertura/latencia/batería.
+
+**Fuentes:** [N06] [N03] [N32]
+
+
+## A33 — Sensores y accesorios de detección de posible caída
+
+
+**Clasificación:** condicionado. **Categoría:** Seguridad digital.
+
+Generar alerta para verificación humana, respuesta dentro de competencias y análisis del evento.
+
+**Límite:** No garantiza detección ni descarta lesión; existen falsos positivos/negativos, baja señal y batería.
+
+**Diseño recomendado:** Protocolo acuse–verificación–123/IPS–comunicación–cierre, pruebas controladas, mantenimiento y medición de falsos eventos.
+
+**Fuentes:** [N03] [N13] [N35]
+
+
+## A34 — Dashboard familiar de cuidado y custodia
+
+
+**Clasificación:** condicionado. **Categoría:** Familia.
+
+Presentar eventos, resultados, nutrición, medicamentos y alertas autorizados, con fecha de corte y próximos pasos.
+
+**Límite:** El parentesco/pago no otorga acceso general; no es canal de emergencia ni garantía de stock físico o resultado clínico.
+
+**Diseño recomendado:** Cuenta individual, MFA, roles, autorización granular, accesibilidad, registro de acceso, revocación, exportación y baja.
+
+**Fuentes:** [N06] [N31] [N32] [N33]
+
+
+## A35 — Fotografía de platos y evidencia nutricional
+
+
+**Clasificación:** condicionado. **Categoría:** Nutrición digital.
+
+Complementar presentación, porción y observación con imagen controlada, sin fotografiar personas por defecto.
+
+**Límite:** La imagen no mide ingesta, gramos o nutrientes; puede revelar salud, terceros, habitación o ubicación.
+
+**Diseño recomendado:** Autorización separada, encuadre mínimo, metadatos limitados, retención definida, eliminación y contraste con consumo registrado.
+
+**Fuentes:** [N31] [N32] [N33]
+
+
+## A36 — Trazabilidad de ingredientes, receta, lote y gramaje
+
+
+**Clasificación:** condicionado. **Categoría:** Nutrición digital.
+
+Vincular proveedor, marca, lote, vencimiento, receta, producción, porción y persona como estándar interno de calidad.
+
+**Límite:** No se presenta como obligación legal universal ni como cálculo exacto de nutrientes ingeridos sin medir sobrantes y composición.
+
+**Diseño recomendado:** Maestro de alérgenos, recetas versionadas, rendimiento/mermas, básculas verificadas, lotes, porción y simulacro de retiro.
+
+**Fuentes:** [N02] [N03] [N17]
+
+
+## A37 — Registro de ingesta, hidratación, sal y aceptación
+
+
+**Clasificación:** condicionado. **Categoría:** Nutrición digital.
+
+Comparar plan, porción servida, consumo medido/estimado, sobrantes y síntomas observados para reporte y revisión.
+
+**Límite:** El cuidador no cambia restricciones ni interpreta clínicamente; una estimación visual debe marcarse como tal y la foto no basta.
+
+**Diseño recomendado:** Método de medición, unidad, escala, incertidumbre, aceptación, eventos y ajuste por nutricionista/prestador competente.
+
+**Fuentes:** [N02] [N03] [N17] [N21]
+
+
+## A38 — Recepción, inventario, lote y custodia de medicamentos
+
+
+**Clasificación:** condicionado. **Categoría:** Medicamentos.
+
+Registrar ingreso, identidad, cantidad, lote, vencimiento, estado, movimientos, conciliación, cuarentena y retiro según responsable competente.
+
+**Límite:** El saldo digital no garantiza existencia física; el régimen farmacéutico y el alcance del centro deben revisarse antes de asumir custodia.
+
+**Diseño recomendado:** Cadena de custodia, FEFO, acceso, temperatura cuando aplique, conteo, diferencias, devolución/retiro y enlace con farmacia/IPS.
+
+**Fuentes:** [N21] [N48] [N03]
+
+
+## A39 — Administración trazable de medicamentos por prestador externo
+
+
+**Clasificación:** salud. **Categoría:** Medicamentos.
+
+Vincular prescripción, persona, medicamento, dosis/vía/hora, responsable, resultado y evento adverso dentro del servicio sanitario.
+
+**Límite:** La manilla, el lote visible o la enfermera directora no habilitan al centro; no se presenta como tarea de cuidador.
+
+**Diseño recomendado:** IPS responsable, REPS/ReTHUS, identidad doble cuando el riesgo lo exija, historia clínica, alergias, administración y escalamiento.
+
+**Fuentes:** [N21] [N22] [N25] [N48]
+
+
+## A40 — Programa de toma de signos vitales una o más veces al día
+
+
+**Clasificación:** salud. **Categoría:** Salud digital.
+
+Medición y seguimiento bajo protocolo sanitario, dispositivo adecuado, responsable, registro y escalamiento.
+
+**Límite:** Dos tomas diarias para todos no son obligación legal identificada; la frecuencia no se decide solo por preferencia familiar ni se interpreta como actividad social.
+
+**Diseño recomendado:** Evaluación externa, consentimiento, frecuencia indicada, condiciones de medición, calibración, historia clínica y umbrales del prestador.
+
+**Fuentes:** [N21] [N22] [N24] [N25] [N29]
+
+
+## A41 — Monitorización continua de ritmo, saturación y movimiento
+
+
+**Clasificación:** salud. **Categoría:** Salud digital.
+
+Seguimiento remoto de variables autorizadas con alertas y actuación bajo prestador habilitado.
+
+**Límite:** Telemonitoreo es telemedicina; un reloj de consumo no se ofrece como diagnóstico ni reemplaza observación o emergencia.
+
+**Diseño recomendado:** IPS, REPS/modalidad, nodo/punto de enlace, INVIMA cuando aplique, calidad de señal, batería, historia clínica, auditoría y contingencia.
+
+**Fuentes:** [N22] [N24] [N29] [N32]
+
+
+## A42 — Evaluación integral externa mensual y pruebas indicadas
+
+
+**Clasificación:** salud. **Categoría:** Salud especializada.
+
+Revisión por prestador domiciliario/extramural y pruebas solo cuando estén indicadas y autorizadas, con retorno de recomendaciones.
+
+**Límite:** La mensualidad no justifica batería diagnóstica indiscriminada ni permite al centro diagnosticar emocional, cognitivo o físicamente.
+
+**Diseño recomendado:** REPS/ReTHUS, consentimiento, servicio/modalidad, historia clínica, cadena de custodia, entrega de resultados y contrarreferencia.
+
+**Fuentes:** [N08] [N21] [N22] [N29] [M08]
+
+
+## A43 — Plan personalizado emocional, físico, ocupacional, cognitivo y nutricional
+
+
+**Clasificación:** condicionado. **Categoría:** Plan integral.
+
+Convertir valoración social y recomendaciones externas en metas diarias, semanales y mensuales concertadas, con resultados y revisión.
+
+**Límite:** El algoritmo no decide ni diagnostica; la familia no impone metas y las terapias clínicas permanecen en prestadores competentes.
+
+**Diseño recomendado:** Línea base, voluntad/apoyos, responsable, frecuencia, evidencia, resultado, cambios versionados y contrarreferencia.
+
+**Fuentes:** [N03] [N06] [N08] [N22] [M08]
+
+
+## A44 — Instalación de hospitalización domiciliaria por proveedor externo
+
+
+**Clasificación:** salud. **Categoría:** Alta complejidad.
+
+Evaluación excepcional de mayor complejidad con prestador responsable, infraestructura, equipo, farmacia, emergencias y plan 24/7.
+
+**Límite:** Energía, accesibilidad o sensores no bastan; no se oferta sin concepto SDS y habilitación aplicable a prestador, servicio y modalidad.
+
+**Diseño recomendado:** Puerta jurídica/técnica, contrato, REPS, infecciones, oxígeno si aplica, residuos, traslado, seguros, datos, licencias y salida segura.
+
+**Fuentes:** [N03] [N12] [N13] [N21] [N22]
+
+
+## A45 — Trazabilidad de personal e interacciones con proporcionalidad laboral
+
+
+**Clasificación:** condicionado. **Categoría:** Trazabilidad.
+
+Identificar roles responsables de eventos sin revelar trabajadores, visitantes u otros residentes más allá de lo necesario.
+
+**Límite:** No usar datos para vigilancia encubierta, puntaje automático o disciplina sin debido proceso; “cada persona” no habilita acceso irrestricto.
+
+**Diseño recomendado:** Información laboral, finalidad, credenciales individuales, minimización, acceso por rol, revisión humana, seguridad, retención y canal de objeción.
+
+**Fuentes:** [N32] [N33] [N35] [N36]
+
+
 # Anexo B. Trámites, permisos y controles
+
+
+## P21 — Programa RFID/RTLS, sensores y dashboard con privacidad granular
+
+
+**Estado:** condicionado. **Autoridad:** Responsable del tratamiento; SIC en su régimen de vigilancia; dirección técnica y empleador.
+
+**Cuándo aplica:** Antes de instalar manillas, ubicación, sensores, fotos, dashboard o analítica. No es una licencia general previa de SIC, sino un programa obligatorio de legalidad, dignidad, seguridad y evidencia.
+
+**Paso a paso:**
+
+1. Mapear dispositivos, datos, finalidades, zonas, horarios, responsables, encargados, flujos, transferencias, retención y riesgos por separado.
+
+2. Verificar voluntad/capacidad/apoyos y representación; obtener autorizaciones previas y explícitas cuando sean sensibles, sin sustituirlas por aceptación familiar.
+
+3. Ofrecer alternativa no digital, aviso accesible, perfiles PV01–PV04, revocación y matriz de destinatarios; prohibir monitoreo encubierto y espacios íntimos.
+
+4. Evaluar necesidad/proporcionalidad, impacto en trabajadores, falsos positivos, seguridad, proveedores, subencargados y contratos.
+
+5. Probar cobertura, identidad, hora, roles, MFA, cifrado, registros, respaldo, contingencia manual, derechos y respuesta a incidentes con datos sintéticos.
+
+6. Pilotar con voluntarios y alcance limitado, medir beneficios/daños y activar solo tras aprobación de datos, dirección técnica y jurídica.
+
+7. Revisar accesos, voluntad, dispositivos, retención, incidentes y cambios; desvincular/borrar conforme a obligaciones al terminar.
+
+**Evidencia:** Mapa de datos, evaluación de riesgo, perfiles y consentimientos, contratos, pruebas, pilotaje, accesos, incidentes, mantenimiento y bajas.
+
+**Página oficial:** [Abrir trámite o fuente](https://www.sic.gov.co/tema/proteccion-de-datos-personales)
+
+**Fuentes:** [N06] [N07] [N32] [N33] [N35] [N24] [R12]
+
+**Nota:** No se fija una retención o tiempo de respuesta universal. Las cifras se justifican por finalidad, riesgo, régimen sanitario/laboral y contrato; no se importa automáticamente el plazo GDPR de otra jurisdicción.
+
+
+
+## P22 — Custodia farmacéutica, inventario y administración trazable
+
+
+**Estado:** salud. **Autoridad:** SDS/REPS, prestador y servicio farmacéutico responsables; INVIMA según producto/proceso.
+
+**Cuándo aplica:** Cuando se reciba, almacene, custodie, dispense o administre medicación como parte del servicio. La autoadministración apoyada sigue su protocolo validado; la administración por el centro exige habilitación propia o prestador responsable.
+
+**Paso a paso:**
+
+1. Definir por escrito quién prescribe, recibe, almacena, custodia, dispensa, administra, registra, informa y responde a errores; radicar consulta a SDS sobre el alcance social exacto.
+
+2. Verificar REPS/servicio/modalidad, ReTHUS, servicio farmacéutico y reglas especiales del medicamento antes de ofertar; celebrar contrato y matriz RACI.
+
+3. Implementar recepción con identidad, producto, forma/concentración cuando aplique, cantidad, lote, vencimiento, estado, prescripción, responsable, hora y condiciones.
+
+4. Controlar acceso, almacenamiento/temperatura, FEFO, movimientos, entrega, cuarentena, devolución, retiro y disposición por canal autorizado.
+
+5. Conciliar físicamente apertura/movimientos/cierre y mostrar saldo con fecha de corte, última conciliación y discrepancia; no afirmar existencia garantizada por software.
+
+6. Administrar solo mediante prestador/talento competente, con prescripción, identidad, alergias, dosis/vía/hora, historia clínica, resultado y evento adverso.
+
+7. Probar recalls por lote, omisión, sobrante, medicamento vencido, pérdida, discrepancia y corte del sistema; conservar reportes y acciones.
+
+**Evidencia:** Concepto SDS, REPS/ReTHUS, contrato/RACI, prescripción, cadena de custodia, registros farmacéuticos/clínicos, inventario, conciliación, retiros e incidentes.
+
+**Página oficial:** [Abrir trámite o fuente](https://prestadores.minsalud.gov.co/habilitacion/)
+
+**Fuentes:** [N03] [N21] [N22] [N25] [N48] [R11]
+
+**Nota:** Resolución 1403 se aplica según su artículo 2 a quienes realizan procesos farmacéuticos. No se usa para transformar al cuidador en dispensador ni para afirmar que el centro social ya puede administrar.
+
+
+
+## P23 — Signos, monitorización, evaluación externa y hospitalización domiciliaria
+
+
+**Estado:** salud. **Autoridad:** Prestador responsable, SDS/REPS y, cuando aplique, INVIMA y otras autoridades técnicas.
+
+**Cuándo aplica:** Toma programada de signos, interpretación, monitorización continua, pruebas diagnósticas, recomendaciones clínicas o instalación de hospitalización domiciliaria. No se activa por preferencia familiar sin evaluación.
+
+**Paso a paso:**
+
+1. Definir finalidad clínica, población, frecuencia, variables, umbrales, responsable, lugar, modalidad, consentimiento y alternativa presencial.
+
+2. Verificar prestador, sede/servicio/complejidad/modalidad en REPS y ReTHUS; para telemonitoreo documentar nodo/punto de enlace, historia clínica y reglas de Resolución 1644.
+
+3. Evaluar dispositivos, destino previsto, INVIMA cuando aplique, mantenimiento/calibración, calidad de señal, accesibilidad, batería, ciberseguridad y falsos eventos.
+
+4. Para evaluación mensual, definir contenido y ordenar pruebas solo por indicación; registrar historia clínica, custodia de muestras, resultados, aceptación y recomendaciones.
+
+5. Integrar cambios al plan con participación de la persona; el centro ejecuta solo acciones sociales y conserva información mínima autorizada.
+
+6. Para hospitalización, obtener concepto escrito SDS y validar prestador/servicio/modalidad, Ley 1315, inmueble, energía, oxígeno si aplica, farmacia, infecciones, residuos, 24/7, traslado, seguros y salida antes de anunciarla.
+
+7. Simular alerta, falla de red/dispositivo, deterioro, llamada 123, transferencia y continuidad; revisar incidentes y eficacia.
+
+**Evidencia:** Prescripción/protocolo, consentimiento, REPS/ReTHUS, dispositivos, historia clínica, alertas, informes, recomendaciones, conceptos y simulacros.
+
+**Página oficial:** [Abrir trámite o fuente](https://prestadores.minsalud.gov.co/habilitacion/)
+
+**Fuentes:** [N03] [N08] [N21] [N22] [N24] [N29] [N32]
+
+**Nota:** No se localizó una regla que vuelva automáticamente viable la hospitalización domiciliaria en un centro social por tener infraestructura preparada. Debe analizarse el caso y el servicio exacto con SDS.
+
+
+
+## P24 — Programa de trazabilidad nutricional, ingesta y seguridad alimentaria
+
+
+**Estado:** condicionado. **Autoridad:** Operador y SDS para sanidad; nutricionista/prestador competente para valoración y cambios clínicos.
+
+**Cuándo aplica:** Cuando se active genealogía por ingrediente/lote, gramaje individual, fotos, seguimiento de líquidos/sal o planes nutricionales personalizados. La trazabilidad ampliada es estándar interno, no una licencia sanitaria independiente.
+
+**Paso a paso:**
+
+1. Definir plan general y por persona, alergias, textura, restricciones y metas; obtener valoración/cambios del profesional o prestador competente.
+
+2. Crear maestro de proveedores, ingredientes, marcas, lotes, vencimientos, alérgenos y certificados aplicables; evaluar calidad sin publicidad de “mejor proveedor” sin criterios.
+
+3. Versionar recetas, gramajes, rendimiento, mermas y lotes de producción; usar básculas verificadas y registrar responsable/hora.
+
+4. Vincular porción servida, consumo medido o estimado, sobrantes, líquidos y aceptación; marcar método e incertidumbre y no inferir ingesta exacta por fotografía.
+
+5. Implementar foto opcional sin rostro/terceros, acceso autorizado, retención y eliminación; integrar solo datos necesarios al reporte familiar.
+
+6. Mantener sanidad, temperaturas, limpieza, agua, plagas y retiro de ingredientes/lotes; escalar rechazo, disfagia o eventos al prestador sin cambiar dieta por cuenta propia.
+
+7. Auditar receta–producción–porción–consumo, discrepancias y retiros; revisar plan diario/semanal/mensual con la persona.
+
+**Evidencia:** Planes/valoraciones, proveedores, lotes, recetas, básculas, producción, porciones, consumo/sobrantes, fotos autorizadas, sanitarios, retiros y revisiones.
+
+**Página oficial:** [Abrir trámite o fuente](https://autorregulacion.saludcapital.gov.co/registrate)
+
+**Fuentes:** [N02] [N03] [N17] [N21] [N32] [R03]
+
+**Nota:** La precisión de ingredientes depende de medición y conciliación; el contenido nutricional ingerido requiere además composición confiable, rendimiento, preparación y consumo real. No se promete exactitud 100 %.
+
 
 
 ## P20 — Diseño y autorización de vado, mediacaña o intervención del espacio público
@@ -1538,7 +2143,9 @@ Información sobre participación, alimentación, actividades, pertenencias y no
 
 4. Firmar cláusulas con encargados y evaluar nube, mensajería, GPS, cámaras y transferencias internacionales.
 
-5. Evaluar e inscribir RNBD si la entidad está obligada; reportar incidentes y atender titulares según régimen vigente.
+5. Para manillas, RTLS, caídas, fotos y dashboard ejecutar además el programa específico P21 con perfiles PV01–PV04, alternativa no digital y pruebas de acceso.
+
+6. Evaluar e inscribir RNBD si la entidad está obligada; reportar incidentes y atender titulares según régimen vigente.
 
 **Evidencia:** Inventario, políticas, autorizaciones, contratos, bitácoras, pruebas, RNBD si aplica y gestión de incidentes.
 
@@ -1959,7 +2566,7 @@ Información sobre participación, alimentación, actividades, pertenencias y no
 
 **Obligaciones:** Aplicar Leyes 1251 y 1315 desde el diseño; no aceptar necesidades clínicas que excedan recursos. Diferenciar valoración social de diagnóstico y precio social de honorarios de terceros.
 
-**Evidencias:** Documento de frontera de servicios, mapa de actividades A01-A30, matriz de admisión/exclusión, presupuesto de planta y red, contratos marco con IPS.
+**Evidencias:** Documento de frontera, actividades A01–A45, diferenciación V01–V06, módulos T01–T12, matriz de admisión/exclusión, presupuesto de planta/red/digital y contratos marco con IPS.
 
 **Alertas:** Vender primero y decidir después; aceptar alta dependencia con una sola persona nocturna; confundir enfermera directora con IPS.
 
@@ -2295,6 +2902,126 @@ Información sobre participación, alimentación, actividades, pertenencias y no
 **Lectura:** Incluye destinatarios familiares, cámaras, mensajería, retención, acceso y decisiones; no reducirlo a existencia de política.
 
 **Tipo:** Derechos y datos
+
+
+## K13 — Consentimiento y perfil vigentes
+
+
+**Fórmula:** Módulos activos con voluntad, aviso, destinatario y revisión vigentes ÷ módulos activos × 100
+
+**Lectura:** Desagregar por ubicación, caídas, fotos, medicamentos y clínica; una autorización general no basta para todos.
+
+**Tipo:** Derechos digitales
+
+
+## K14 — Eventos de cuidado completos
+
+
+**Fórmula:** Eventos con responsable, hora, acción, resultado y siguiente paso cuando aplica ÷ eventos registrados × 100
+
+**Lectura:** No medir solo cantidad de lecturas RFID; distinguir dato completo de una prueba de ejecución.
+
+**Tipo:** Trazabilidad
+
+
+## K15 — Concordancia registro–realidad
+
+
+**Fórmula:** Eventos confirmados en observación/documento/conteo ÷ eventos muestrados × 100; mostrar tamaño y errores
+
+**Lectura:** Auditoría por riesgo y turno; investigar credenciales compartidas, registros retrospectivos y tareas ficticias.
+
+**Tipo:** Verificación y confianza
+
+
+## K16 — Alertas con ciclo cerrado
+
+
+**Fórmula:** Alertas con acuse, verificación, actuación y cierre ÷ alertas activadas × 100; tiempos por etapa aparte
+
+**Lectura:** No usar promedio que oculte eventos graves; medir por severidad y establecer metas internas por riesgo, no universales.
+
+**Tipo:** Seguridad digital
+
+
+## K17 — Falsos positivos/negativos conocidos
+
+
+**Fórmula:** Eventos falsos confirmados ÷ alertas evaluadas × 100; negativos identificados por revisión separada
+
+**Lectura:** No afirmar sensibilidad sin estudio válido; analizar dispositivo, persona, zona, batería y cambios de configuración.
+
+**Tipo:** Desempeño de sensores
+
+
+## K18 — Conciliación nutricional completa
+
+
+**Fórmula:** Porciones con plan, lote, servido, consumo/método y sobrante ÷ porciones incluidas × 100
+
+**Lectura:** Separar exactitud de peso, estimación visual y foto; no convertir cobertura documental en ingesta garantizada.
+
+**Tipo:** Nutrición trazable
+
+
+## K19 — Incidentes de alérgenos y restricciones
+
+
+**Fórmula:** Eventos por 1.000 servicios, con severidad, lote/receta, causa y acción; cero reportes no prueba cero riesgo
+
+**Lectura:** Analizar contaminación cruzada, cambios de proveedor/receta, lectura de plan y respuesta; no ocultar casi incidentes.
+
+**Tipo:** Seguridad alimentaria
+
+
+## K20 — Medicamentos conciliados y diferencias cerradas
+
+
+**Fórmula:** Saldos con conteo físico, movimientos, lote y diferencias cerradas ÷ saldos esperados × 100
+
+**Lectura:** Mostrar última conciliación y diferencias abiertas; separar custodia, dispensación y administración externa.
+
+**Tipo:** Custodia farmacéutica
+
+
+## K21 — Recomendaciones externas cerradas
+
+
+**Fórmula:** Recomendaciones aceptadas, ejecutadas y verificadas o con alternativa documentada ÷ recomendaciones recibidas × 100
+
+**Lectura:** Desagregar por eje y prestador; incluir recomendaciones rechazadas informadamente sin penalizar autonomía.
+
+**Tipo:** Coordinación integral
+
+
+## K22 — Accesos al dashboard autorizados
+
+
+**Fórmula:** Accesos revisados conformes a alcance vigente ÷ accesos muestrados × 100; accesos indebidos por severidad aparte
+
+**Lectura:** Revisar revocación, cambios familiares, cuentas compartidas, exportaciones y cierre al terminar servicio.
+
+**Tipo:** Privacidad y seguridad
+
+
+## K23 — Continuidad durante falla tecnológica
+
+
+**Fórmula:** Simulacros con registro manual, alerta y recuperación completados ÷ simulacros programados × 100
+
+**Lectura:** Medir pérdida de eventos, duplicados, restauración y cuidado durante caída; disponibilidad no es sustituto de planta.
+
+**Tipo:** Resiliencia
+
+
+## K24 — Experiencia de dignidad y comprensión
+
+
+**Fórmula:** Personas que comprenden el monitoreo y perciben control ÷ participantes accesibles evaluados × 100; familia por separado
+
+**Lectura:** Incluir alternativa, revocación, incomodidad, lenguaje y soporte; no usar satisfacción familiar para sustituir la voz del residente.
+
+**Tipo:** Resultado experiencial
 
 
 # Anexo E. Fuentes normativas, trámites y modelos
@@ -2994,6 +3721,18 @@ Luz libre, altura, aproximación, umbrales, esfuerzo, cierre, herrajes, protecci
 **Vigencia/lectura:** Texto consultado en copia de consulta; NTC 5017 remite a esta norma. No está nominada en la lista del Decreto 1538 artículo 9. Cotejar original ICONTEC y aplicación con el profesional y la autoridad.
 
 **URL oficial:** [https://es.scribd.com/document/654739883/NTC-4960-Compendio-Accesibilidad-104-113](https://es.scribd.com/document/654739883/NTC-4960-Compendio-Accesibilidad-104-113)
+
+
+## N48 — Resolución 1403 de 2007 — modelo de gestión del servicio farmacéutico
+
+
+**Emisor/año:** Ministerio de la Protección Social / texto SDS Bogotá, 2007. **Tipo:** Resolución y manual.
+
+Campo de aplicación, recepción, almacenamiento, registros, dispensación, devoluciones, retiro de lotes y trazabilidad de medicamentos/dispositivos. El manual distingue las funciones farmacéuticas de la prescripción y administración.
+
+**Vigencia/lectura:** Texto oficial distrital consultado al corte; aplicar junto con Decreto 780, normas farmacéuticas, controles especiales y modificaciones vigentes. Su uso no habilita al centro social para administrar medicamentos.
+
+**URL oficial:** [https://autorregulacion.saludcapital.gov.co/leyes/Resolucion_1403_de_2007.pdf](https://autorregulacion.saludcapital.gov.co/leyes/Resolucion_1403_de_2007.pdf)
 
 
 ## R01 — Resolución Conjunta 1989 de 2026
@@ -4778,3 +5517,111 @@ Silla/camilla, transferencia, puertas, alarmas, corte eléctrico, baño asistido
 **Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
 
 Uso de llamados, equipos, rescate, limpieza compatible con acabados y mantenimiento.
+
+## C54 — Manillas/tarjetas RFID-NFC con ID seudónimo
+
+
+**Capítulo:** 7. Trazabilidad y tecnología. **Unidad:** usuario. **Condición:** digital.
+
+**Regla inicial:** base capacidad × factor 1; la cantidad se ajusta al proyecto.
+
+Incluir grabado no sensible, resistencia, recambio, higiene, comodidad y baja; RFID pasivo no provee ubicación continua.
+
+## C55 — Lectores, credenciales de personal y puntos de registro
+
+
+**Capítulo:** 7. Trazabilidad y tecnología. **Unidad:** global. **Condición:** digital.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Cantidad por cobertura y flujo; incluir instalación, hora, acceso, pruebas, credenciales individuales y lectores de contingencia.
+
+## C56 — Infraestructura RTLS por zonas
+
+
+**Capítulo:** 7. Trazabilidad y tecnología. **Unidad:** global. **Condición:** digital.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Condicionada a perfil de privacidad y prueba de cobertura; incluir etiquetas activas, anclajes, red, calibración y exactitud por zona.
+
+## C57 — Sensores de posible caída no invasivos
+
+
+**Capítulo:** 7. Trazabilidad y tecnología. **Unidad:** usuario/zona. **Condición:** digital.
+
+**Regla inicial:** base capacidad × factor 0; la cantidad se ajusta al proyecto.
+
+Cantidad cero inicial: activar por riesgo y consentimiento, no compra universal. Incluir falsos eventos, pruebas y mantenimiento.
+
+## C58 — Plataforma de cuidado, expediente social y dashboard familiar
+
+
+**Capítulo:** 7. Trazabilidad y tecnología. **Unidad:** global. **Condición:** digital.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Configuración, roles, MFA, accesibilidad, reportes, historial aditivo, fecha de corte, revocación y exportación; no datos reales en pruebas.
+
+## C59 — Ciberseguridad, respaldo, monitoreo y gestión de incidentes
+
+
+**Capítulo:** 7. Trazabilidad y tecnología. **Unidad:** global. **Condición:** digital.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Evaluación, cifrado, segmentación, parches, logs, restauración, pruebas de acceso, incidentes y formación; alcance recurrente por separado.
+
+## C60 — Integración con IPS, farmacia, nutrición y proveedores
+
+
+**Capítulo:** 7. Trazabilidad y tecnología. **Unidad:** global. **Condición:** digital.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+API/archivo seguro, contratos, catálogo, mínimos datos, conciliación, historia clínica en prestador y pruebas de interoperabilidad.
+
+## C61 — Básculas, recetas, lotes y estación de trazabilidad nutricional
+
+
+**Capítulo:** 7. Trazabilidad y tecnología. **Unidad:** global. **Condición:** digital.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Básculas verificadas, etiquetado, recetas/rendimiento, producción, porción, sobrantes, alérgenos y simulacro de retiro.
+
+## C62 — Estación de custodia farmacéutica, escaneo y conciliación
+
+
+**Capítulo:** 7. Trazabilidad y tecnología. **Unidad:** global. **Condición:** digital.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Solo con protocolo y responsables; incluye almacenamiento/seguridad aplicable, lectores, FEFO, conteos, cuarentena, retiro y reportes.
+
+## C63 — Wearables y dispositivos de medición clínica
+
+
+**Capítulo:** 7. Trazabilidad y tecnología. **Unidad:** usuario. **Condición:** digital.
+
+**Regla inicial:** base capacidad × factor 0; la cantidad se ajusta al proyecto.
+
+Cantidad cero inicial: indicación, consentimiento, IPS, REPS/modalidad, INVIMA cuando aplique, calibración, batería, soporte y contingencia.
+
+## C64 — Pilotaje, capacitación y evaluación de experiencia
+
+
+**Capítulo:** 7. Trazabilidad y tecnología. **Unidad:** global. **Condición:** digital.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Voluntarios, datos sintéticos, pruebas de tareas/alertas/fallas, privacidad, trabajadores, familias y corrección antes de escalar.
+
+## C65 — Licencias, nube, conectividad, soporte y recambios recurrentes
+
+
+**Capítulo:** 7. Trazabilidad y tecnología. **Unidad:** mes/año según contrato. **Condición:** digital.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+No mezclar CAPEX y operación; incluir SLA real, subencargados, transferencias, salida/exportación, soporte, baterías y obsolescencia.

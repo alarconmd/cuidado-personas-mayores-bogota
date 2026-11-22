@@ -2,7 +2,7 @@
 
 ## 1.1 Pregunta descompuesta
 
-La investigación se organizó en ocho preguntas verificables:
+La investigación se organizó en diez preguntas verificables:
 
 - Qué categoría jurídica corresponde a hospedaje, centro de día, atención transitoria y acompañamiento a domicilio.
 - Qué autorización, registro, concepto o licencia exige cada capa: sociedad, predio, actividad social, sanidad, salud, trabajo, datos, consumidor, ambiente y servicios complementarios.
@@ -12,6 +12,8 @@ La investigación se organizó en ocho preguntas verificables:
 - Qué modelos distritales sirven como referencia modular y qué partes son solamente contractuales para operadores del Distrito.
 - Qué evidencias demuestran operación segura y de calidad, más allá de la obtención inicial de documentos.
 - Qué normas cambiaron en 2026 y qué afirmaciones de guías anteriores quedaron desactualizadas.
+- Cómo probar diferenciación mediante RFID/RTLS, sensores, nutrición, custodia farmacéutica y dashboard sin confundir registro técnico con ejecución, ingesta, existencia física o diagnóstico.
+- Cómo conservar voluntad, apoyos, privacidad, acceso familiar limitado, alternativa no digital, revocación y continuidad durante fallas y salida.
 
 ## 1.2 Jerarquía de evidencia
 
@@ -43,6 +45,8 @@ Cada fuente tiene identificador N, R o M en el sitio. La captura local conserva 
 
 No se suministró una dirección, CHIP, matrícula inmobiliaria, área, tratamiento, licencia de construcción, capacidad o perfil clínico real. Por ello, el informe no determina que un inmueble sea viable, no calcula aforo, no fija ratio universal de cuidadores y no selecciona códigos CIIU o servicios REPS definitivos. Esas decisiones requieren datos y, en su caso, arquitecto, ingeniero, contador, profesional sanitario y abogado.
 
-Tampoco se obtuvo un acto administrativo particular de SDS que responda el alcance de autoadministración apoyada, auxiliares en centro social o canal posterior a la Resolución 1989. El informe adopta una línea conservadora y formula estas preguntas como entregables de radicación, no como silencios que autorizan operar.
+Tampoco se obtuvo un acto administrativo particular de SDS que responda el alcance de autoadministración apoyada, custodia/administración externa, signos, monitorización, hospitalización domiciliaria, auxiliares en centro social o canal posterior a la Resolución 1989. El informe adopta una línea conservadora y formula estas preguntas como entregables de radicación, no como silencios que autorizan operar.
+
+No se seleccionó fabricante, dispositivo médico, plataforma, nube, IPS o proveedor de alimentos; no se realizó piloto clínico, prueba metrológica o estudio de exactitud con residentes. La demostración del sitio usa datos sintéticos, no transmite ni guarda datos personales y no prueba desempeño técnico real. Toda latencia, disponibilidad, sensibilidad, cobertura, retención, precio y frecuencia asistencial debe validarse antes de contratación o publicidad.
 
 La calidad “máxima posible” no se reduce a normas. El informe añade autonomía, participación, competencias observadas, continuidad, seguridad, evidencia y mejora. No presenta certificaciones ISO o acreditación como sustitutos de requisitos legales.

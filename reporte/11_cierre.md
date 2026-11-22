@@ -8,6 +8,8 @@ El uso residencial o dotacional debe decidirse predio por predio. La autorizaci�
 
 La red externa no es un anexo cosmético. Debe funcionar antes del primer usuario y cubrir medicamentos, procedimientos, rehabilitación, salud mental, nutrición clínica, telemedicina y emergencias según necesidades. La teleorientación ofrece un valor intermedio, pero tiene límites expresos y requiere diseño responsable.
 
+La diferenciación propuesta es **cuidado verificable con privacidad elegida**. RFID demuestra lecturas, no automáticamente cuidados; RTLS exige arquitectura distinta; sensores generan alertas verificables, no certeza clínica. La familia recibe información autorizada y conciliada, mientras la persona conserva voluntad, alternativa y revocación. La hospitalización domiciliaria permanece cerrada hasta acreditar prestador, servicio, modalidad, infraestructura y concepto aplicable. [N06] [N22] [N32]
+
 ## 17.2 Entregables mínimos que debe exigir el equipo propietario
 
 - Acto de autorización y expediente íntegro, no solo una fotografía del radicado.
@@ -32,6 +34,6 @@ El manifiesto de fuentes del sitio contiene enlaces directos. Una fuente no acce
 
 ## 17.4 Alcance de los anexos
 
-El **Anexo A** clasifica 30 actividades y su frontera. El **Anexo B** detalla 19 trámites/controles con pasos y evidencias. El **Anexo C** desarrolla 16 fases del cliente. El **Anexo D** define 12 indicadores. El **Anexo E** reúne normas, trámites y modelos. Estos anexos forman parte del informe y alimentan el explorador interactivo.
+El **Anexo A** clasifica 45 actividades y su frontera. El **Anexo B** detalla 24 trámites/controles con pasos y evidencias. El **Anexo C** desarrolla 16 fases del cliente. El **Anexo D** define 24 indicadores. El **Anexo E** reúne normas, trámites y modelos; los **Anexos F y G** dimensiones y costeo; el **Anexo H** el plan de arquitectura; y el **Anexo I** el viaje digital. Estos anexos forman parte del informe y alimentan el explorador interactivo.
 
 > La aprobación más importante no es la del sitio web ni la de un consultor: es la autoridad competente sobre el proyecto real, sumada a la capacidad diaria del equipo para cuidar con dignidad, seguridad y evidencia.
