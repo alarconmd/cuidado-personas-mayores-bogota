@@ -20,7 +20,7 @@ El artículo 5 exige dependencias diferenciadas, iluminadas y sin barreras, adem
 - Cuarto cerrado y ventilado de aseo, poceta, lavandería y separación de ropa sucia y limpia, incluida tercerización.
 - Almacenamiento hermético transitorio de residuos y condiciones de higiene y sostenibilidad.
 
-Las dimensiones detalladas se verifican con el Decreto 1538 de 2005, normas técnicas y proyecto aprobado. Este informe no inventa anchos o pendientes universales a partir de la palabra “accesible”.
+Las dimensiones detalladas se verifican con el Decreto 1538 de 2005, normas técnicas y proyecto aprobado. Las secciones 7.5 a 7.8 y los anexos F/G incorporan 67 controles dimensionales, especificación de baños y llamados, costeo por 53 partidas y protocolo de visita. Ninguna cota aislada reemplaza la ruta accesible, la camilla, la evacuación o la medición de obra terminada.
 
 ## 7.2 Evacuación de personas con movilidad y cognición diversa
 

@@ -20,7 +20,7 @@ const toast = message => {const el = $("#toast"); el.textContent = message; el.c
 const external = (url, label = "Abrir fuente oficial") => `<a class="button ghost" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} ↗</a>`;
 
 function renderHome() {
-  $("#home-stats").innerHTML = [[DATA.sources.filter(x => x.id.startsWith("N")).length,"normas analizadas"],[DATA.activities.length,"actividades clasificadas"],[DATA.permits.length,"trámites y controles"],[DATA.journey.length,"fases del cliente"]].map(([n,label]) => `<div class="stat"><strong>${n}</strong><span>${label}</span></div>`).join("");
+  $("#home-stats").innerHTML = [[DATA.sources.filter(x => x.id.startsWith("N")).length,"normas analizadas"],[DATA.activities.length,"actividades clasificadas"],[DATA.permits.length,"trámites y controles"],[DATA.dimensions.length,"controles dimensionales"],[DATA.journey.length,"fases del cliente"]].map(([n,label]) => `<div class="stat"><strong>${n}</strong><span>${label}</span></div>`).join("");
   $("#updates-list").innerHTML = DATA.meta.actualizaciones.map(item => `<article class="update-item"><span class="update-date">${esc(item.fecha)}</span><div><h3>${esc(item.titulo)}</h3><p>${esc(item.detalle)}</p></div><button class="source-link" data-source="${item.fuente}">${item.fuente}</button></article>`).join("");
 }
 
@@ -150,7 +150,7 @@ function renderActivities() {
 function renderPermits() {
   const previousSearch = $("#permit-search")?.value || "";
   const filtered = DATA.permits.filter(x => (permitLevel === "todos" || x.estado === permitLevel) && normalized(Object.values(x).flat().join(" ")).includes(normalized(previousSearch)));
-  $("#permits-content").innerHTML = `${pageHead("07 · RUTA DE CUMPLIMIENTO","Permisos, trámites y controles","Diecinueve capas con autoridad, activación, paso a paso y evidencia. No todos son licencias; la distinción queda explícita.",`<a class="button ghost" href="ruta_cumplimiento.csv" download>Exportar CSV</a>`)}
+  $("#permits-content").innerHTML = `${pageHead("08 · RUTA DE CUMPLIMIENTO","Permisos, trámites y controles","Veinte capas con autoridad, activación, paso a paso y evidencia. No todos son licencias; la distinción queda explícita.",`<a class="button ghost" href="ruta_cumplimiento.csv" download>Exportar CSV</a>`)}
   <div class="toolbar"><input class="input grow" id="permit-search" type="search" placeholder="Buscar autoridad, permiso o evidencia…" value="${esc(previousSearch)}" aria-label="Buscar trámites"><div class="segmented">${["todos","base","condicionado","salud"].map(v => `<button data-permit-level="${v}" class="${v === permitLevel ? "active" : ""}">${v}</button>`).join("")}</div><span class="result-count">${filtered.length} / ${DATA.permits.length}</span></div>
   <div class="card-grid">${filtered.map(x => `<article class="data-card ${selectedPermit === x.id ? "highlight" : ""}" id="card-${x.id}"><div class="data-card-head"><span class="small-muted">${x.id}</span>${badge(x.estado)}</div><h3>${esc(x.nombre)}</h3><p><strong>Autoridad:</strong> ${esc(x.autoridad)}</p><p>${esc(x.cuando)}</p><details ${selectedPermit === x.id ? "open" : ""}><summary>Ver paso a paso y evidencia</summary><div class="detail-block"><strong>PASOS</strong><ol>${x.pasos.map(step => `<li>${esc(step)}</li>`).join("")}</ol></div><div class="detail-block"><strong>EVIDENCIA A CONSERVAR</strong><p>${esc(x.evidencia)}</p></div>${x.nota ? `<div class="notice"><strong>Nota:</strong> ${esc(x.nota)}</div>` : ""}<div style="margin-top:14px">${external(x.pagina,"Abrir canal o norma")}</div>${sourceButtons(x.fuentes)}</details></article>`).join("") || `<div class="empty-state">No hay controles que coincidan con los filtros.</div>`}</div>`;
 }
@@ -180,22 +180,24 @@ function renderProperty() {
   <div class="notice"><strong>Escenario configurado:</strong> ${modelNames[state.modelo]}, ${state.metros} m², área preliminar ${esc(state.area)}. Esta selección no demuestra que el uso sea permitido ni reemplaza el concepto emitido por curaduría urbana.</div>
   <div class="property-grid"><article class="use-card"><p class="eyebrow">ARTÍCULO 233 · POT</p><h2>Uso residencial</h2><p>Incluye vivienda unifamiliar, bifamiliar, multifamiliar o colectiva y <strong>soluciones habitacionales con servicios para estudiantes, adulto mayor y medicalizadas</strong>.</p><ul><li>Analizar permanencia y modelo residencial real.</li><li>Revisar área de actividad, polígonos y condiciones específicas.</li><li>“Medicalizada” no equivale a habilitación sanitaria.</li></ul>${sourceButtons(["N09","N22"])}</article><article class="use-card"><p class="eyebrow">ARTÍCULOS 233 Y 243 · POT</p><h2>Uso dotacional</h2><p>Comprende cuidado y servicios sociales públicos o privados y alberga equipamientos del Sistema del Cuidado. La tabla lo localiza en todas las áreas, con reglas y mitigación.</p><ul><li>Tipo 1: sin mitigación urbanística según tabla; MA1 y MA8.</li><li>Tipos 2 y 3: combinaciones de MU1, MU2 y MU3.</li><li>El área, mezcla y tratamiento deben quedar en el concepto.</li></ul>${sourceButtons(["N09","R07"])}</article></div><div class="notice"><strong>Canal del concepto:</strong> desde 08-08-2023 se radica en curadurías urbanas. <a href="https://curaduria1.com.co/" target="_blank" rel="noopener">Curaduría 1</a> informó el 29-05-2026 atención presencial para conceptos de uso; confirme la modalidad en la curaduría elegida. ${sourceButtons(["R19"])}</div>
   <section class="section-block"><div class="section-heading"><div><p class="eyebrow">ANTES DE ARRENDAR O COMPRAR</p><h2>Expediente de ocho verificaciones</h2></div></div><div class="panel"><ol><li>Dirección normalizada, CHIP y matrícula inmobiliaria.</li><li>Área de terreno/construcción por uso, planos y camas.</li><li>Destinación actual, licencias, reconocimientos y catastro.</li><li>Área de actividad, tratamiento, norma común y copropiedad.</li><li>Modalidad, horarios, capacidad, alimentación, terceros y transporte descritos por escrito.</li><li>Afectaciones, riesgo, suelo de protección, BIC y sectores especiales.</li><li>Tabla del artículo 243, acciones MU/MA, movilidad y accesibilidad.</li><li>Concepto emitido por curaduría urbana y cláusula de salida por inviabilidad urbanística, técnica o sanitaria.</li></ol><div class="notice"><strong>El concepto informa:</strong> no autoriza actividad económica ni obra. REPS tampoco corrige un uso del suelo incompatible.</div></div></section>
-  <section class="section-block"><div class="section-heading"><div><p class="eyebrow">LISTA TÉCNICA DERIVADA DE LEY 1315</p><h2>Seis frentes de diligencia estructural</h2></div>${sourceButtons(["N03","N14","N13","N18"])}</div>${structuralGroups.map((g,i) => `<details class="data-card" style="margin-bottom:10px" ${i === 0 ? "open" : ""}><summary>${esc(g.title)}</summary><ul>${g.items.map(x => `<li>${esc(x)}</li>`).join("")}</ul></details>`).join("")}<div class="notice"><strong>No invente dimensiones ni aforo:</strong> arquitecto e ingenieros deben aplicar normas vigentes al proyecto real. Extintores no compensan una evacuación inviable, y dos personas nocturnas es solo el mínimo legal.</div></section>`;
+  <section class="section-block"><div class="section-heading"><div><p class="eyebrow">LISTA TÉCNICA DERIVADA DE LEY 1315</p><h2>Seis frentes de diligencia estructural</h2></div>${sourceButtons(["N03","N14","N13","N18"])}</div>${structuralGroups.map((g,i) => `<details class="data-card" style="margin-bottom:10px" ${i === 0 ? "open" : ""}><summary>${esc(g.title)}</summary><ul>${g.items.map(x => `<li>${esc(x)}</li>`).join("")}</ul></details>`).join("")}<div class="notice"><strong>Dimensiones ya desagregadas:</strong> use la <a href="#dimensiones"><u>matriz de 67 controles y costeo de 53 partidas</u></a>. Las cotas no reemplazan la medición del proyecto real. Extintores no compensan una evacuación inviable, y dos personas nocturnas es solo el mínimo legal.</div></section>`;
 }
+
+/*__ARQUITECTURA__*/
 
 function renderModels() {
   const models = DATA.sources.filter(x => x.id.startsWith("M"));
-  $("#models-content").innerHTML = `${pageHead("08 · BIBLIOTECA DE DISEÑO","Modelos modulares para adaptar, no copiar","Manuales SDIS, listas SDS y política de cuidado. Son referentes técnicos: no certifican a un privado ni reemplazan autorizaciones.")}<div class="notice"><strong>Regla de uso:</strong> tome rutas, protocolos e indicadores; contrastelos con la Ley 1315 y su contrato real. No anuncie “certificación SDIS” por utilizar estos documentos.</div><div class="model-grid">${models.map(x => `<article class="model-card"><div class="model-meta"><span>${x.id} · ${esc(x.tipo)}</span><span>${esc(x.anio)}</span></div><h2>${esc(x.titulo)}</h2><p>${esc(x.alcance)}</p><div class="chips">${(x.tags || []).map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div><div style="margin-top:16px">${external(x.url,"Abrir documento")}</div></article>`).join("")}</div>`;
+  $("#models-content").innerHTML = `${pageHead("09 · BIBLIOTECA DE DISEÑO","Modelos modulares para adaptar, no copiar","Manuales SDIS, listas SDS y política de cuidado. Son referentes técnicos: no certifican a un privado ni reemplazan autorizaciones.")}<div class="notice"><strong>Regla de uso:</strong> tome rutas, protocolos e indicadores; contrastelos con la Ley 1315 y su contrato real. No anuncie “certificación SDIS” por utilizar estos documentos.</div><div class="model-grid">${models.map(x => `<article class="model-card"><div class="model-meta"><span>${x.id} · ${esc(x.tipo)}</span><span>${esc(x.anio)}</span></div><h2>${esc(x.titulo)}</h2><p>${esc(x.alcance)}</p><div class="chips">${(x.tags || []).map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div><div style="margin-top:16px">${external(x.url,"Abrir documento")}</div></article>`).join("")}</div>`;
 }
 
 function renderQuality() {
-  $("#quality-content").innerHTML = `${pageHead("09 · SISTEMA DE MEJORA","Calidad que puede demostrarse","Doce indicadores con fórmula y lectura. No contienen valores ficticios ni metas legales inventadas: el equipo define línea base y umbrales por riesgo.")}<div class="preset-grid"><div class="use-card"><h3>Derechos</h3><p>Autonomía, apoyos, ajustes y quejas sin represalia.</p></div><div class="use-card"><h3>Seguridad</h3><p>Turnos, competencias, caídas, alimentos y evacuación.</p></div><div class="use-card"><h3>Coordinación</h3><p>Derivaciones, REPS/ReTHUS y continuidad.</p></div><div class="use-card"><h3>Experiencia</h3><p>Participación, metas, PQR y comunidad.</p></div></div><div class="kpi-grid">${DATA.quality.map(x => `<article class="kpi-card"><span class="kpi-id">${x.id} · ${esc(x.tipo)}</span><h3>${esc(x.nombre)}</h3><p class="kpi-formula">${esc(x.formula)}</p><p>${esc(x.lectura)}</p></article>`).join("")}</div><div class="notice"><strong>Evite el incentivo perverso:</strong> “cero reportes” puede significar miedo a informar. Mire daño, causas, recurrencia y acciones eficaces, no solo cantidad de incidentes.</div>`;
+  $("#quality-content").innerHTML = `${pageHead("10 · SISTEMA DE MEJORA","Calidad que puede demostrarse","Doce indicadores con fórmula y lectura. No contienen valores ficticios ni metas legales inventadas: el equipo define línea base y umbrales por riesgo.")}<div class="preset-grid"><div class="use-card"><h3>Derechos</h3><p>Autonomía, apoyos, ajustes y quejas sin represalia.</p></div><div class="use-card"><h3>Seguridad</h3><p>Turnos, competencias, caídas, alimentos y evacuación.</p></div><div class="use-card"><h3>Coordinación</h3><p>Derivaciones, REPS/ReTHUS y continuidad.</p></div><div class="use-card"><h3>Experiencia</h3><p>Participación, metas, PQR y comunidad.</p></div></div><div class="kpi-grid">${DATA.quality.map(x => `<article class="kpi-card"><span class="kpi-id">${x.id} · ${esc(x.tipo)}</span><h3>${esc(x.nombre)}</h3><p class="kpi-formula">${esc(x.formula)}</p><p>${esc(x.lectura)}</p></article>`).join("")}</div><div class="notice"><strong>Evite el incentivo perverso:</strong> “cero reportes” puede significar miedo a informar. Mire daño, causas, recurrencia y acciones eficaces, no solo cantidad de incidentes.</div>`;
 }
 
 function renderSources() {
   const previousSearch = $("#source-search")?.value || "";
   const filtered = DATA.sources.filter(x => (sourceType === "todos" || x.id.startsWith(sourceType)) && normalized(Object.values(x).flat().join(" ")).includes(normalized(previousSearch)));
-  $("#sources-content").innerHTML = `${pageHead("11 · TRAZABILIDAD","Fuentes y evidencia oficial","Normas, canales y referentes con lectura de vigencia al 21 de noviembre de 2026. Abra el original antes de tomar decisiones.",`<a class="button ghost" href="fuentes.csv" download>Exportar CSV</a>`)}<div class="toolbar"><input class="input grow" id="source-search" type="search" placeholder="Buscar Ley 1315, POT, REPS, centro día…" value="${esc(previousSearch)}" aria-label="Buscar fuentes"><div class="segmented">${[["todos","Todos"],["N","Normas"],["R","Trámites"],["M","Modelos"]].map(([v,n]) => `<button data-source-type="${v}" class="${v === sourceType ? "active" : ""}">${n}</button>`).join("")}</div><span class="result-count">${filtered.length} / ${DATA.sources.length}</span></div><div class="card-grid">${filtered.map(x => `<article class="data-card ${selectedSource === x.id ? "highlight" : ""}" id="card-${x.id}"><div class="data-card-head"><span class="small-muted">${x.id} · ${esc(x.tipo)}</span><span class="small-muted">${esc(x.anio)}</span></div><h3>${esc(x.titulo)}</h3><p><strong>${esc(x.emisor)}</strong></p><p>${esc(x.alcance)}</p><div class="detail-block"><strong>VIGENCIA / LECTURA</strong><p>${esc(x.vigencia)}</p></div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><button class="button ghost" data-source="${x.id}">Ficha</button>${external(x.url,"Original ↗")}</div></article>`).join("") || `<div class="empty-state">No hay fuentes que coincidan.</div>`}</div>`;
+  $("#sources-content").innerHTML = `${pageHead("12 · TRAZABILIDAD","Fuentes y trazabilidad documental","Normas, canales, referentes y copias de consulta con lectura de vigencia. Las copias no son publicación oficial de ICONTEC: coteje edición y original antes de proyectar o construir.",`<a class="button ghost" href="fuentes.csv" download>Exportar CSV</a>`)}<div class="toolbar"><input class="input grow" id="source-search" type="search" placeholder="Buscar Ley 1315, POT, REPS, centro día…" value="${esc(previousSearch)}" aria-label="Buscar fuentes"><div class="segmented">${[["todos","Todos"],["N","Normas"],["R","Trámites"],["M","Modelos"]].map(([v,n]) => `<button data-source-type="${v}" class="${v === sourceType ? "active" : ""}">${n}</button>`).join("")}</div><span class="result-count">${filtered.length} / ${DATA.sources.length}</span></div><div class="card-grid">${filtered.map(x => `<article class="data-card ${selectedSource === x.id ? "highlight" : ""}" id="card-${x.id}"><div class="data-card-head"><span class="small-muted">${x.id} · ${esc(x.tipo)}</span><span class="small-muted">${esc(x.anio)}</span></div><h3>${esc(x.titulo)}</h3><p><strong>${esc(x.emisor)}</strong></p><p>${esc(x.alcance)}</p><div class="detail-block"><strong>VIGENCIA / LECTURA</strong><p>${esc(x.vigencia)}</p></div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><button class="button ghost" data-source="${x.id}">Ficha</button>${external(x.url,"Original ↗")}</div></article>`).join("") || `<div class="empty-state">No hay fuentes que coincidan.</div>`}</div>`;
 }
 
 const searchCorpus = [
@@ -204,13 +206,15 @@ const searchCorpus = [
   ...DATA.journey.map(x => ({title:x.fase,type:"Viaje del cliente",hash:`viaje/${x.id}`,text:Object.values(x).flat().join(" ")})),
   ...DATA.sources.map(x => ({title:`${x.id} · ${x.titulo}`,type:`Fuente · ${x.tipo}`,hash:`fuentes/${x.id}`,text:Object.values(x).flat().join(" ")})),
   ...DATA.quality.map(x => ({title:`${x.id} · ${x.nombre}`,type:"Indicador",hash:"calidad",text:Object.values(x).flat().join(" ")})),
-  ...DATA.route.map(x => ({title:`${x.id} · ${x.nombre}`,type:"Ruta de apertura",hash:"apertura",text:Object.values(x).flat().join(" ")}))
+  ...DATA.route.map(x => ({title:`${x.id} · ${x.nombre}`,type:"Ruta de apertura",hash:"apertura",text:Object.values(x).flat().join(" ")})),
+  ...DATA.dimensions.map(x => ({title:`${x.id} · ${x.elemento}`,type:`Dimensión · ${x.categoria}`,hash:`dimensiones/${x.id}`,text:Object.values(x).flat().join(" ")})),
+  ...DATA.costs.map(x => ({title:`${x.id} · ${x.partida}`,type:`Costeo · ${x.capitulo}`,hash:"dimensiones",text:Object.values(x).flat().join(" ")}))
 ];
 
 function openSearch() {
   const dialog = $("#search-dialog");
   if (!dialog.open) dialog.showModal();
-  $("#global-search").value = ""; $("#search-results").innerHTML = `<div class="empty-state">Busque en 30 actividades, 19 controles, 16 fases y todas las fuentes.</div>`;
+  $("#global-search").value = ""; $("#search-results").innerHTML = `<div class="empty-state">Busque en ${DATA.activities.length} actividades, ${DATA.permits.length} controles, ${DATA.dimensions.length} dimensiones, ${DATA.costs.length} partidas y todas las fuentes.</div>`;
   setTimeout(() => $("#global-search").focus(), 50);
 }
 
@@ -234,17 +238,18 @@ function navigate() {
   const raw = location.hash.replace(/^#/, "") || "inicio";
   if (raw.startsWith("fuente-")) {showSource(raw.replace("fuente-", "")); return;}
   const [requested, id] = raw.split("/");
-  const valid = new Set(["inicio","configurador","actividades","viaje","apertura","inmueble","permisos","modelos","calidad","informe","fuentes"]);
+  const valid = new Set(["inicio","configurador","actividades","viaje","apertura","inmueble","dimensiones","permisos","modelos","calidad","informe","fuentes"]);
   const view = valid.has(requested) ? requested : "inicio";
   if (view === "actividades" && id && DATA.activities.some(x => x.id === id)) {selectedActivity = id; activityLevel = "todos"; if ($("#activity-search")) $("#activity-search").value = ""; if ($("#activity-category")) $("#activity-category").value = "todas"; renderActivities();}
   if (view === "permisos" && id && DATA.permits.some(x => x.id === id)) {selectedPermit = id; permitLevel = "todos"; if ($("#permit-search")) $("#permit-search").value = ""; renderPermits();}
   if (view === "viaje" && id && DATA.journey.some(x => x.id === id)) {selectedJourney = id; renderJourney();}
+  if (view === "dimensiones" && id && DATA.dimensions.some(x => x.id === id)) {archCategory = "todas"; const input=$("#arch-search"); if(input) input.value=""; renderArchitecture();}
   if (view === "fuentes" && id && sourceMap.has(id)) {selectedSource = id; sourceType = "todos"; if ($("#source-search")) $("#source-search").value = ""; renderSources();}
   $$(".view").forEach(el => el.classList.toggle("active", el.id === `view-${view}`));
   $$("#main-nav a").forEach(a => a.classList.toggle("active", a.dataset.view === view));
   document.title = `${$(`#view-${view}`).dataset.title} · Cuidado mayor Bogotá`;
   setMenu(false);
-  if (id && ["actividades","permisos","fuentes"].includes(view)) setTimeout(() => $(`#card-${CSS.escape(id)}`)?.scrollIntoView({block:"center",behavior:"smooth"}), 100);
+  if (id && ["actividades","permisos","fuentes","dimensiones"].includes(view)) setTimeout(() => $(`#card-${CSS.escape(id)}`)?.scrollIntoView({block:"center",behavior:"smooth"}), 100);
   else if (!location.hash.startsWith("#fuente-")) window.scrollTo({top:0,behavior:"auto"});
 }
 
@@ -267,6 +272,9 @@ document.addEventListener("click", event => {
   if (permit) {permitLevel = permit.dataset.permitLevel; renderPermits(); return;}
   const sourceTypeButton = event.target.closest("[data-source-type]");
   if (sourceTypeButton) {sourceType = sourceTypeButton.dataset.sourceType; renderSources(); return;}
+  if (event.target.closest("#arch-apply")) {$$("[data-arch-param]").forEach(input=>{archParams[input.dataset.archParam]=input.type==="checkbox"?input.checked:archNumber(input.value);});archQty={};renderArchitecture();toast("Cantidades recalculadas; revise cada partida antes de cotizar.");return;}
+  if (event.target.closest("#arch-reset")) {archParams={...archDefaults,area:state.metros};archQty={};archPrices={};archContingency=0;renderArchitecture();toast("Hipótesis restablecida; precios borrados.");return;}
+  if (event.target.closest("#arch-export")) {exportArchBudget();return;}
   const journey = event.target.closest("[data-journey]");
   if (journey) {location.hash = `viaje/${journey.dataset.journey}`; return;}
   const go = event.target.closest("[data-go]");
@@ -292,6 +300,10 @@ document.addEventListener("input", event => {
     state[key] = target.type === "checkbox" ? target.checked : target.type === "range" ? Number(target.value) : target.value;
     activePreset = null; syncConfigControls(); updateScenario(); return;
   }
+  if (target.matches("[data-arch-qty]")) {archQty[target.dataset.archQty]=archNumber(target.value);updateArchTotals();return;}
+  if (target.matches("[data-arch-price]")) {archPrices[target.dataset.archPrice]=archNumber(target.value);updateArchTotals();return;}
+  if (target.id === "arch-contingency") {archContingency=Math.min(100,archNumber(target.value));updateArchTotals();return;}
+  if (target.id === "arch-search") {rerenderKeepingFocus(target,renderArchitecture);return;}
   if (target.id === "activity-search") {rerenderKeepingFocus(target, renderActivities); return;}
   if (target.id === "permit-search") {rerenderKeepingFocus(target, renderPermits); return;}
   if (target.id === "source-search") {rerenderKeepingFocus(target, renderSources); return;}
@@ -300,6 +312,7 @@ document.addEventListener("input", event => {
 
 document.addEventListener("change", event => {
   if (event.target.id === "activity-category") renderActivities();
+  if (event.target.id === "arch-category") {archCategory=event.target.value;renderArchitecture();}
   if (event.target.id === "journey-select") location.hash = `viaje/${event.target.value}`;
 });
 document.addEventListener("submit", event => event.preventDefault());
@@ -313,7 +326,7 @@ window.addEventListener("hashchange", navigate);
 function init() {
   try {const saved = localStorage.getItem("cuidado-theme"); if (["light","dark"].includes(saved)) document.documentElement.dataset.theme = saved;} catch (_) {}
   $("#theme-toggle").textContent = document.documentElement.dataset.theme === "dark" ? "Tema claro" : "Tema oscuro";
-  renderHome(); renderConfigurator(); renderActivities(); renderPermits(); renderJourney(); renderRoute(); renderProperty(); renderModels(); renderQuality(); renderSources();
+  renderHome(); renderConfigurator(); renderActivities(); renderPermits(); renderJourney(); renderRoute(); renderProperty(); renderArchitecture(); renderModels(); renderQuality(); renderSources();
   matchMedia("(max-width:980px)").addEventListener("change", () => setMenu(false));
   navigate();
 }

@@ -4,6 +4,7 @@ __pycache__/
 research/fuentes/
 research/captura_manifest.json
 research/enlaces_resultado.json
+research/dimensiones_indice.json
 research/*.png
 .DS_Store
 Thumbs.db

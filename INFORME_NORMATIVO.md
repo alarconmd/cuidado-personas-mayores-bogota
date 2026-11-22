@@ -20,12 +20,13 @@
 8. **La habilitación IPS no se reemplazó por la Resolución 1732.** La Resolución 2080 de 2026 la revocó porque no fue publicada en Diario Oficial y confirmó la continuidad de la Resolución 3100 de 2019 y sus modificaciones.
 9. **La venta también está regulada.** Publicidad, precios, contratos de adhesión, ventas a distancia, anticipos, retracto cuando aplique, reversión de pagos, PQR y libro foliado de reclamos hacen parte del cumplimiento. El centro no puede disponer de las mesadas pensionales de los residentes.
 10. **La familia no reemplaza automáticamente a la persona mayor.** Contratos, datos, visitas y decisiones deben respetar capacidad legal, voluntad, preferencias y apoyos. Los datos de salud son sensibles incluso en manos de un operador social.
+11. **La adecuación física ya tiene matriz dimensional y de costeo.** Se verificaron cotas de acceso, pasillos, rampas, escaleras, puertas, sanitarios, duchas, barras y llamados. Son especialmente críticos el pasillo público de 1,20 m, el cruce frecuente de dos sillas de 1,50 m, la puerta sanitaria de 0,90 m libre, el giro de baño Ø1,50 m, la ducha de 0,85 × 1,20 m y la alarma entre 0,85–1,10 m NPT. Las áreas modulares de 4,84/6,24 m² son hipótesis de presupuesto, no mínimos legales. [N41] [N46]
 
 ## Advertencia y forma de uso
 
 Este documento es una investigación técnico-documental para diseño y preparación. No es concepto jurídico, autorización, certificado de cumplimiento ni concepto predial. Las conclusiones marcadas como “condicionadas” requieren respuesta escrita de la autoridad o revisión jurídica del caso. Antes de abrir deben existir autorizaciones y evidencias efectivas; marcar una casilla en el sitio no las genera.
 
-El informe se complementa con anexos de actividades, permisos, viaje del cliente, calidad y fuentes. En el explorador, el configurador permite modificar el escenario y genera un briefing para validación profesional, nunca una decisión de viabilidad automática.
+El informe se complementa con anexos de actividades, permisos, viaje del cliente, calidad, fuentes, **67 controles dimensionales y 53 partidas de costeo arquitectónico**. En el explorador, el configurador permite modificar el escenario y genera un briefing para validación profesional; la vista “Dimensiones y costeo” permite filtrar cotas, abrir fuentes, medir requisitos, ajustar cantidades y cargar precios reales. Ninguna función produce una decisión automática de viabilidad o cumplimiento.
 
 
 # 1. Alcance, método y lectura de vigencia
@@ -312,7 +313,7 @@ El artículo 5 exige dependencias diferenciadas, iluminadas y sin barreras, adem
 - Cuarto cerrado y ventilado de aseo, poceta, lavandería y separación de ropa sucia y limpia, incluida tercerización.
 - Almacenamiento hermético transitorio de residuos y condiciones de higiene y sostenibilidad.
 
-Las dimensiones detalladas se verifican con el Decreto 1538 de 2005, normas técnicas y proyecto aprobado. Este informe no inventa anchos o pendientes universales a partir de la palabra “accesible”.
+Las dimensiones detalladas se verifican con el Decreto 1538 de 2005, normas técnicas y proyecto aprobado. Las secciones 7.5 a 7.8 y los anexos F/G incorporan 67 controles dimensionales, especificación de baños y llamados, costeo por 53 partidas y protocolo de visita. Ninguna cota aislada reemplaza la ruta accesible, la camilla, la evacuación o la medición de obra terminada.
 
 ## 7.2 Evacuación de personas con movilidad y cognición diversa
 
@@ -333,6 +334,233 @@ Los programas de plagas, limpieza, lavandería y residuos especifican sustancias
 Instaladores autorizados certifican electricidad y gas antes de la autorización. Se agregan inspección de protecciones, ventilación, válvulas, detección, generación o iluminación de contingencia, mantenimiento de ascensores, timbres, calentadores, cocina, lavandería y dispositivos.
 
 El plan de mantenimiento incluye activo, riesgo, frecuencia, responsable, repuestos, proveedor, registro y criterio de salida de servicio. El registro social no debe almacenarse solo en un computador sin respaldo; agua, electricidad, conectividad y acceso documental tienen continuidad probada.
+
+
+## 7.5 Matriz arquitectónica: fundamento, exactitud y forma de medición
+
+### Qué es obligatorio y qué es una decisión de diseño
+
+La Ley 1315, artículo 5, exige una planta sin barreras y remite al Título IV de la Ley 361 y sus desarrollos. Para edificios abiertos al público, el Decreto 1538 de 2005 reglamenta acceso, puertas, recepción, sanitario accesible y parqueos; su artículo 9, parágrafo, declara de obligatoria aplicación, en lo pertinente, las NTC 4140, 4143, 4145, 4201 y 4349. [N03] [N04] [N14]
+
+La NTC 5017 desarrolla dimensionalmente los servicios sanitarios accesibles y la NTC 4960 las puertas. El Decreto 1538 exige al menos un sanitario accesible, pero no enumera esas dos NTC en el parágrafo del artículo 9. Por rigor jurídico, se presentan como **especificaciones técnicas verificadas para materializar la accesibilidad**, no como si estuvieran textualmente incluidas en esa lista. El arquitecto debe cotejar la edición oficial vigente con ICONTEC y someter los detalles a curaduría y SDS. La exigencia de acceso, baño accesible, ducha para silla, agarraderas y timbre continuo sí nace directamente de las normas jurídicas citadas. [N46] [N47]
+
+Las etiquetas del explorador significan:
+
+- **Ley / Reglamento / Reglamento + NTC:** requisito jurídico directo o norma técnica incorporada en lo pertinente. “En lo pertinente” exige analizar el elemento real; no permite escoger solo las cotas convenientes.
+- **Técnica verificada:** medida leída en el documento técnico completo, con numeral y edición; debe confirmarse su versión oficial y aplicación al expediente.
+- **Recomendación de proyecto:** mejora de seguridad o reserva de prefactibilidad; no debe venderse como mínimo legal.
+
+Las copias de consulta no se publican en el repositorio. El arquitecto debe tener las normas ICONTEC oficiales vigentes, la NSR-10, las licencias y los lineamientos distritales aplicables. Ninguna tabla sustituye el proyecto firmado ni garantiza una visita favorable.
+
+### Reglas de medición que deben quedar en los planos
+
+1. **NPT:** todas las alturas se refieren al nivel de piso terminado, salvo que la norma indique otra referencia. En escaleras se toma la arista exterior/virtual y la tolerancia indicada.
+2. **Luz libre:** se mide entre acabados y con la puerta abierta, descontando hoja, marco, herraje, cierre, barandas, zócalos y equipos. El ancho nominal de una hoja no es la luz libre.
+3. **Proyección horizontal:** la longitud de rampa para la pendiente no es la longitud inclinada. Registrar cotas inicial/final, desnivel, proyección y porcentaje por tramo.
+4. **Peor punto:** no basta un promedio. Medir el punto más estrecho, más bajo, más empinado o más obstructivo de cada recorrido.
+5. **Zonas operativas:** dibujar silla, cuidador, cama, camilla, barrido de puerta, barra móvil y equipo. Las zonas no se superponen indiscriminadamente para reducir área.
+6. **Obra terminada:** repetir medición después de enchapes, mamparas, accesorios y mobiliario. Una aprobación de anteproyecto no prueba conformidad final.
+
+### Acceso, entorno y mediacañas
+
+Desde el andén hasta el interior debe existir una ruta continua. Los desniveles se resuelven con vados, rampas o soluciones equivalentes; la puerta principal abre al exterior o en ambos sentidos, sin invadir la circulación peatonal, y debe permitir apertura manual en emergencia. Las hojas de ventanas del primer piso no pueden abrir hacia el andén. Si hay torniquete o puerta giratoria se requiere acceso alterno. [N14]
+
+“Mediacaña”, “vado”, “rebaje” y “rampa” no son sinónimos de una pieza comercial de pendiente libre. NTC 4143, numeral 3.2.5, establece para circulaciones transversales que salven desniveles menores de 0,25 m planos laterales de acordamiento con pendiente máxima de 12 %. Si la solución funciona como rampa fija longitudinal, se aplican todos los criterios de rampa, no solamente ese 12 %. [N42]
+
+Cuando se intervenga andén, calzada, sardinel o espacio público, el diseño predial no basta: se debe conservar la franja peatonal, coordinar drenaje y textura y obtener el procedimiento distrital que corresponda. El Decreto 1538 prohíbe que rampas a sótanos comiencen sobre la franja peatonal y exige que vados peatonales conecten con la cebra. [N14]
+
+### Pasillos y circulación con camilla
+
+NTC 4140 fija 1,20 m libres para pasillos de uso público y 1,50 m donde se prevea circulación frecuente simultánea de dos sillas. El volumen debe permanecer libre hasta 2,05 m. Los cerramientos móviles bajo esa altura no pueden sobresalir más de 0,15 m; ciertos objetos entre 0,10 m y 2,05 m requieren detección para bastón y contraste. Los pisos son firmes, antideslizantes y sin accidentes. [N41]
+
+Estas cifras no sustituyen la prueba de camilla exigida por la Ley 1315. El arquitecto debe documentar el modelo y longitud de camilla, radio de giro, acompañantes, acceso a cada dormitorio y recorrido hasta salida. Si el predio no admite el giro o la circulación vertical segura, no se corrige con una declaración de “personal suficiente”.
+
+### Rampas fijas: valores máximos, no pendiente estándar
+
+NTC 4143 exige evaluar longitud y desnivel. Para tramos rectos entre descansos:
+
+- Máximo **6 %** cuando 10 m < longitud horizontal ≤ 15 m; también asocia 6 % a 0,80 m < desnivel ≤ 0,90 m.
+- Máximo **8 %** cuando 3 m < longitud ≤ 10 m; asociado a 0,30 m < desnivel ≤ 0,80 m.
+- Máximo **10 %** cuando 1,50 m < longitud ≤ 3 m; asociado a 0,18 m < desnivel ≤ 0,30 m.
+- Máximo **12 %** cuando longitud ≤ 1,50 m; asociado a desnivel ≤ 0,18 m.
+
+La pendiente transversal máxima es 2 %. El ancho libre mínimo es 0,90 m; con cambio de dirección es 1,20 m, pendiente longitudinal máxima 8 %, radio interior mínimo 3 m y transversal máxima 2 %. Descansos: largo libre mínimo 1,20 m, frente a accesos y giros. Al inicio y final debe poder inscribirse un círculo de 1,20 m sin obstáculos ni barrido de puerta. [N42]
+
+Con desnivel superior a 0,25 m se requieren pasamanos; superior a 0,10 m, bordillos. NTC 4201 exige bordillo continuo de más de 0,05 m donde el desnivel respecto de zonas adyacentes supere 0,10 m y no exista tránsito transversal. La altura libre de rampa es 2,05 m. [N42] [N44]
+
+### Escaleras y pasamanos
+
+En escaleras de uso público, NTC 4145 establece ancho mínimo 1,20 m; contrahuella ≤ 0,18 m; relación `2a + b = 60–64 cm`; máximo 18 escalones sin descanso; descansos con ancho y profundidad al menos iguales al ancho. Contrahuellas cerradas, ángulo de 90°, aristas redondeadas con radio máximo 1 cm, sin vuelo, superficie antideslizante y puntas visualmente diferenciadas. [N43]
+
+Para el centro, la Ley 1315 añade que no sean de caracol ni en abanico, permitan dos personas simultáneamente y tengan pasamanos a ambos lados. El ancho mínimo técnico no reemplaza el cálculo de evacuación ni la prueba de dos personas/camilla. [N03]
+
+NTC 4201 exige sección circunscrita de 35–50 mm, separación libre a pared u obstrucción ≥ 50 mm, pasamanos a 0,90 m y 0,70 m, continuidad inclusive en descansos y prolongaciones horizontales ≥ 0,30 m al comienzo y final. Los extremos son curvos. Las agarraderas soportan al menos 1,5 kN concentrados en la posición más desfavorable sin doblarse ni desprenderse. La memoria debe incluir muro, refuerzo, anclaje y prueba; las barras de succión no constituyen una solución permanente. [N44]
+
+### Circulación vertical
+
+En más de un piso, la Ley 1315 exige un sistema seguro que permita silla de ruedas o camilla. NTC 4349:2017 clasifica ascensores: Tipo 1, cabina 1,00 × 1,25 m y 450 kg para una silla; Tipo 2, 1,10 × 1,40 m y 630 kg para silla y acompañante, con entrada libre recomendada de 0,90 m; Tipo 3, 2,00 × 1,40 m y 1.275 kg para silla, otros usuarios y giro. La tabla no afirma que estos tipos admitan camilla. [N03] [N45]
+
+Por ello, no se recomienda ubicar residentes dependientes en pisos superiores hasta resolver cabina/plataforma, aproximaciones, transferencia, contingencia eléctrica, rescate y evacuación. La selección final exige fabricante, diseño estructural, licencia, pruebas y mantenimiento; una silla salvaescaleras no se acepta automáticamente como solución universal.
+
+### Puertas: regla general y regla sanitaria
+
+NTC 4960 fija para puerta accesible general luz libre mínima 0,80 m y altura 2,05 m. NTC 5017 exige para sanitario accesible **0,90 m libres**, apertura **hacia el exterior, de forma abatible**, y barra interior a 0,80 m. El texto consultado no admite expresamente una corrediza como equivalente; cualquier actualización o alternativa debe cotejarse con la edición oficial y la autoridad. Esta última cota se encuentra también dentro del rango general de herrajes de 0,75–1,05 m. [N47] [N46]
+
+Umbrales nuevos nivelados; si son indispensables en existentes, biselados/redondeados y ≤ 0,02 m. Rieles inferiores de corredizas no sobre el piso. Fuerza de manipulación < 22 N; cierre automático > 15 s; pulsador a 0,90–1,20 m; zócalo antiimpacto de 0,40 m; contraste y señalización en vidrio. Los espacios de aproximación se detallan según las figuras 2–9 de NTC 4960, el sentido de apertura y el lado de aproximación: no existe un rectángulo único para todas las puertas. [N47]
+
+La cerradura del baño debe permitir rescate exterior sin comprometer privacidad. El sentido de apertura no debe bloquearse por una persona caída; esta maniobra se prueba antes de la visita.
+
+### Parqueos, recepción y áreas sin cota universal
+
+Si hay parqueadero, el Decreto 1538 exige 2 % accesible y nunca menos de un cupo, señalizado, cercano y conectado a ruta accesible. Su parágrafo remite al POT una reserva no menor de dos por cada 100 según el caso; se revisa el concepto predial. El decreto remite a dimensiones internacionales sin escribirlas en ese artículo, por lo que este informe no inventa un ancho de cupo. [N14]
+
+En espera deben existir cupos de silla fuera de la circulación y recepción independiente del paso. Salas conjuntas para 100 % de residentes y comedor para al menos 50 % simultáneo son obligaciones de capacidad de la Ley 1315, no cotas de m² por persona. No se localizó una tarifa nacional general de m²/cama o m²/usuario en esa ley. El área se obtiene mediante programa, aforo, equipos, perfiles de dependencia, circulación y reglas prediales, y se valida con las autoridades. [N03]
+
+
+
+## 7.6 Baños, duchas y botones de llamado: especificación para arquitectura
+
+### No existe un baño mínimo rectangular único
+
+NTC 5017 exige un área libre que permita inscribir un círculo de **1,50 m de diámetro**, además de transferencias y aproximaciones a los aparatos. Por tanto, la frase comercial “baño de 1,50 × 1,50 m” no demuestra cumplimiento: inodoro, lavamanos, ducha, puerta, barras y cuidador pueden invadir ese círculo. [N46]
+
+Para costear antes de tener predio se pueden usar dos **hipótesis de área, no mínimos legales**: baño accesible sin ducha de 2,20 × 2,20 m = 4,84 m², y baño-ducha asistido de 2,40 × 2,60 m = 6,24 m². Estas reservas deben redibujarse a escala 1:25 o 1:20 con aparatos reales. Si el layout necesita más área, prevalece el layout; nunca se reducen las cotas para conservar el presupuesto.
+
+### Número, ubicación y señalización
+
+El Decreto 1538 exige al menos un servicio sanitario accesible; la Ley 1315 exige que estén cerca de dormitorios, iluminados, señalizados y de fácil acceso. NTC 5017, numeral 3.1, indica al menos una unidad por sexo en edificios de atención al público; si hay solo uno para hombres y uno para mujeres, ambos accesibles; en baterías, al menos una unidad accesible. Esto no determina por sí solo el número total necesario para capacidad, turnos, continencia y tiempos de asistencia. [N14] [N03] [N46]
+
+La ubicación se señaliza con símbolo de accesibilidad en alto relieve y pavimento de textura diferenciada frente al acceso, en un área de **1,20 × 1,20 m**. El piso interior es antideslizante en seco y mojado, al mismo nivel y sin inclinaciones, con contraste entre piso, paredes, aparatos, accesorios y barras. El desagüe debe resolverse sin crear umbrales o superficies resbalosas. [N46]
+
+### Inodoro: zonas y cotas que no se pueden omitir
+
+- **Transferencia lateral y frontal:** espacio mínimo de **1,60 × 1,20 m** (numeral 3.3.1.1 y figura 1).
+- **Asiento:** altura **0,43–0,50 m** sobre NPT (3.3.1.2).
+- **Descarga manual:** máximo **1,10 m** NPT, por presión, palanca o automática (3.3.1.3).
+- **Papel:** altura **0,70–0,90 m**, por debajo de las barras y dentro de un radio de acción de **0,60 m** desde la posición indicada por la norma (3.3.1.4).
+- **Apoyos:** una horizontal y una vertical, cada una de longitud mínima **0,75 m**. La horizontal se ubica lateralmente **0,30 m por encima del asiento** y a **0,45 m del eje del inodoro**. La vertical se instala en la franja de **0,60–0,70 m NPT** indicada por el texto/figura (3.3.1.5).
+- Si existe segunda barra horizontal lateral debe ser móvil y estar dentro del espacio de transferencia. Si hay aproximación por ambos lados, ambas son móviles, estables en horizontal y rebatibles sin dejar obstrucción lateral.
+- NTC 5017 recomienda ducha tipo teléfono accesible desde el inodoro y desagües próximos (3.3.1.6).
+
+Los apoyos deben cumplir NTC 4201: sección 35–50 mm, separación libre ≥ 50 mm y resistencia mínima 1,5 kN. NTC 5017 menciona también 150 kg para inodoro; no se mezclan kilogramos y kilonewtons como unidades equivalentes. Se especifica fuerza, memoria de anclaje, refuerzo y prueba documentada. [N44] [N46]
+
+### Lavamanos accesible
+
+Para aproximación frontal, área de **0,85 m de ancho × 1,20 m de largo** y espacio libre inferior de **0,25 m de profundidad** desde el borde frontal. Para aproximación lateral, **1,20 m de ancho × 0,85 m de fondo**. El lavamanos se instala a **0,80 m NPT**, con **0,75 m libres** desde piso al extremo inferior del borde. [N46]
+
+La grifería queda como máximo a **0,50 m** del borde frontal externo; monomando, palanca o sensor. Si es automática permanece abierta mínimo **10 s**. El desagüe se sitúa al menos a **0,25 m** del extremo frontal y tiene aislamiento/protección contra quemaduras o lesiones. Se instala al menos una barra horizontal o vertical de **0,75 m**, a **0,80 m NPT**; la vertical se dispone a **0,32 m** del extremo lateral según la figura. [N46]
+
+El espejo tiene borde inferior máximo **1,00 m**, borde superior entre **1,90–2,10 m** e inclinación de **10°** respecto de la pared. Se comprueba visión sentado y de pie, alcance, ausencia de pedestal invasivo y protección del sifón. [N46]
+
+### Ducha accesible y baño auxiliado
+
+La dimensión libre mínima de ducha es **0,85 × 1,20 m**. NTC 5017 recomienda asiento rebatible; cuando se instala, su altura es **0,40–0,46 m**, con material no lacerante, aristas muertas, lavabilidad y desagüe inmediato. La Ley 1315 exige entrada de silla, baño auxiliado, agua fría/caliente, agarraderas, inodoro y lavamanos en la unidad. [N46] [N03]
+
+El texto y las figuras de NTC 5017 sitúan la zona de controles entre **0,75 m y 1,00 m NPT**, con ducha tipo teléfono y preferencia por monomando/palanca. Debe poder operarse desde el asiento y por el cuidador sin exponerlo al chorro. Se recomienda válvula/limitación antiquemadura, pero no se fija aquí una temperatura universal sin soporte normativo y de fabricante. [N46]
+
+Se instala barra en **L**, longitud **0,75 m**, a **0,76 m NPT**, con la geometría de la figura 7 y anclaje NTC 4201. Mínimo una jabonera y tres percheros, uno para muletas/órtesis a **1,60 m**. Ningún accesorio invade transferencia, giro ni controles. El área del cuidador, la silla de ducha y la transferencia se representan además del rectángulo mínimo. [N46]
+
+### Bañera y orinal: solo si realmente se instalan
+
+La bañera no es obligatoria y no se recomienda como solución base sin análisis de transferencia. Si se instala: área lateral mínima **0,80 m de ancho × longitud de bañera**; banco móvil de **0,45 m de profundidad**; borde a **0,46–0,50 m**; grifería **0,30 m sobre el borde** y a máximo **0,30 m del borde exterior**. NTC 5017 exige cuatro barras: cabecera/pies de **0,60 m** a **0,84–0,92 m NPT**; dos laterales de **0,60 m**, una **0,20 m sobre el borde** y otra a **0,75–0,92 m NPT**. [N46]
+
+Si se instala orinal accesible: altura **0,43–0,50 m**, descarga manual máximo **1,00 m**, dos barras verticales de **0,80 m**, a **0,70 m NPT**, separadas **0,30 m** de pared posterior y a **0,40 m** a cada lado del eje. Esta regla no obliga a instalar orinales. [N46]
+
+### Botones y timbres: requisito normativo + diseño de seguridad
+
+La Ley 1315 exige **timbre de tipo continuo** en los baños, uno por habitación y, para residentes postrados, uno por cama. En dormitorios de postrados exige además lavamanos. La norma no define en esos literales una altura de botón de dormitorio ni un tiempo máximo de respuesta. [N03]
+
+Para sanitario accesible, NTC 5017, numeral 3.8, sitúa alarmas entre **0,85 m y 1,10 m NPT**. Se instala el pulsador en ese rango y, como recomendación de proyecto para una persona caída, un cordón/tirador adicional que llegue a **0,10 m sobre NPT**. Esta segunda cota no se presenta como un mandato textual independiente de la NTC: se valida como solución de riesgo con SDS, evitando atrapamiento y tropiezos. [N46]
+
+Cada punto debe producir señal audible y visible en un puesto efectivamente atendido, identificar habitación/cama/baño, conservar el evento hasta atención o reinicio controlado y registrar pruebas. Se debe probar alcance sentado, desde la cama y desde el piso, además de corte de energía. La autonomía del respaldo se define por análisis de riesgo; no se inventa una duración legal. El protocolo asigna responsable, acuse, atención, escalamiento y mantenimiento. “Timbre instalado” no equivale a “llamado atendido”.
+
+### Prueba de aceptación del módulo de baño
+
+Antes de replicar un baño, el arquitecto y el equipo de cuidado deben ejecutar un prototipo con: silla real, cuidador, transferencia por ambos lados cuando aplique, barras rebatibles, puerta/rescate, giro Ø 1,50 m, ducha, grifería, papel, espejo, llamado desde posición sentada y suelo, drenaje y piso mojado. Se levantan no conformidades con foto, cota, responsable, corrección y nueva medición. No se pasa a obra repetitiva con observaciones abiertas.
+
+
+
+## 7.7 Costeo estructural previo: cantidades, partidas y límites
+
+### Qué puede calcularse hoy y qué no
+
+Sin dirección, levantamiento, capacidad, número de pisos y perfiles de dependencia no es responsable emitir un presupuesto total en pesos. El sitio incorpora una calculadora de **53 partidas** con cantidades preliminares editables y precios unitarios en cero. No utiliza precios ficticios ni presenta el resultado como cotización. El usuario ingresa parámetros, revisa cantidades, carga cotizaciones en COP y exporta el presupuesto CSV.
+
+Las cantidades iniciales son solo una hipótesis de trabajo, no un predio tipo autorizado. El área no se multiplica indiscriminadamente por todas las partidas: demolición, pisos, diseños y redes pueden tener alcances diferentes. Las unidades “global” requieren desagregación del proveedor. Toda cantidad manual prevalece hasta que se restablezca la calculadora.
+
+### Paquetes que no deben quedar por fuera
+
+1. **Diagnóstico y diseño:** levantamiento, estructura/NSR-10, accesibilidad, arquitectura, redes, incendio, licencias, supervisión y planos finales.
+2. **Obra civil:** demoliciones, muros, impermeabilización, pisos, rampas, vados, escaleras, bordillos, pasamanos, puertas completas, protecciones y señalización.
+3. **Baños:** aparatos, barras fijas/móviles, refuerzos y pruebas, lavamanos, espejo, ducha, asiento, agua caliente/fría, antiquemadura, desagües y ventilación.
+4. **Llamado y emergencia:** puntos de baño/habitación/cama, central, respaldo, electricidad, gas, alarma audible/visual, iluminación, compartimentación y ayudas de evacuación.
+5. **Programa y apoyo:** ascensor condicionado, camillas según dependencia, cocina, lavandería, aseo, residuos, sala 100 %, comedor ≥50 %, dormitorios y exterior accesible.
+6. **Cierre:** pruebas con usuarios, simulacro, correcciones, capacitación, manuales, certificados, garantías, as-built y dossier para visitas.
+
+La partida de ducha completa y la de asiento/barra por separado pueden duplicarse: el explorador advierte poner en cero una si la otra ya las incluye. El lavamanos de dormitorio de postrados se calcula inicialmente por cama solo para no omitirlo, pero la Ley lo exige por dormitorio; debe ajustarse a la agrupación real. La cantidad de camillas comienza en cero porque depende del porcentaje que necesite protección física/clínica, no de una compra indiscriminada para todos.
+
+### Cotización comparable de proveedores
+
+Cada cotización debe incluir especificación, cantidad, unidad, suministro, instalación, consumibles, transporte, retiros, pruebas, capacitación, garantías, impuestos, vigencia, plazo y exclusiones. Para puertas se exige luz libre terminada, herrajes, cierre y aproximación; para barras, sustrato/anclaje/carga; para llamados, central, cableado, respaldo, pruebas y mantenimiento; para rampas, estructura, acabados, descansos, drenaje y protecciones.
+
+No adjudicar por el menor precio si el proveedor excluye exactamente los elementos que hacen accesible el sistema. Comparar alcance normalizado y total costo de propiedad: repuestos, baterías, certificaciones, mantenimiento, calibración, limpieza y disponibilidad de servicio en Bogotá.
+
+### Estructura y elementos no estructurales
+
+La Ley 400 y la NSR-10 aplican al sistema estructural y a elementos no estructurales. El diagnóstico debe revisar capacidad de losas/muros, cargas nuevas, anclajes, compartimentación, tanques, ascensor, equipos y modificaciones. No se perforan vigas, losas o muros portantes para pasar redes o instalar barras sin diseño. La mampostería liviana necesita refuerzo previsto antes del cerramiento. [N12]
+
+Una licencia de adecuación no certifica por sí sola desempeño estructural, incendio o Ley 1315. Cada responsable firma su alcance; el arquitecto integra interfaces y mantiene registro de decisiones. Si el costo de corregir estructura, vertical o evacuación vuelve inviable el inmueble, se activa la condición suspensiva y se descarta.
+
+### Contingencia y control de cambios
+
+La calculadora permite un porcentaje editable de imprevistos. No se recomienda un porcentaje “legal” ni uno universal: se define por calidad del diagnóstico, antigüedad, redes ocultas, patrimonio y riesgo de obra. La contingencia no financia requisitos conocidos omitidos ni sustituye partidas sin precio.
+
+Toda variación debe registrar causa, cota afectada, norma, plano, costo, plazo, aprobación y efecto en visita. No se acepta reducir ancho, pendiente, giro, resistencia o llamado como “ahorro” sin revisión formal. El presupuesto de apertura debe separar inversión, gastos preoperativos, autorizaciones, capital de trabajo y operación mensual.
+
+### Secuencia para congelar el costo
+
+1. Definir modalidad, aforo, dependencia, horarios, alimentación y red sanitaria.
+2. Obtener levantamiento, legalidad de obra y concepto urbanístico.
+3. Completar diagnóstico estructural, incendio y redes.
+4. Dibujar cada baño, puerta, rampa, escalera, dormitorio y recorrido de camilla.
+5. Aprobar prototipo de baño y matriz dimensional sin observaciones críticas.
+6. Obtener cantidades de obra y al menos cotizaciones comparables por alcance.
+7. Revisar licencia/modalidad, permisos y costos de cierre.
+8. Congelar línea base, contingencia justificada y condiciones suspensivas antes de arrendar/comprar o ejecutar.
+
+
+## 7.8 Preparación de visita y aceptación de la adecuación
+
+### Dossier físico y digital
+
+Antes de solicitar verificación se organiza una carpeta por predio con: concepto de uso y norma; licencias, reconocimientos y planos aprobados; propiedad horizontal/BIC cuando aplique; levantamiento y planos as-built; diagnóstico estructural; memoria de accesibilidad; cálculo de rampas y escaleras; detalles de puertas/baños; fichas y pruebas de agarraderas; certificados eléctricos/gas; diseño y concepto de Bomberos; concepto sanitario; autorización Ley 1315; mantenimiento, simulacros y capacitación. [N03] [N11] [N12] [N13] [N14]
+
+El croquis exigido por la Ley 1315 debe estar a escala e indicar dependencias, camas y dormitorios. Se recomienda agregar NPT, anchos libres, pendientes, radios, giros, cotas de aparatos, barras, llamados, rutas accesibles y de evacuación. Las versiones llevan fecha, autor, matrícula profesional cuando aplique y control de cambios.
+
+### Recorrido de verificación antes de la autoridad
+
+1. **Llegada:** andén, vado/mediacaña, parqueo si existe, señalización, ingreso sin cita especial y ausencia de invasiones.
+2. **Ruta accesible:** recepción, espera, pasillos, giros, obstáculos, pisos, iluminación y contraste.
+3. **Desniveles:** medir cada rampa por longitud/desnivel, transversal, descansos, aproximación, bordillo, pasamanos y altura libre.
+4. **Pisos:** escalera completa, pasos de dos personas, circulación vertical, cabina, equipos, contingencia y rescate.
+5. **Puertas:** luz y altura, umbral, esfuerzo, cierre, herraje, aproximación, vidrio, apertura manual y rescate.
+6. **Baños:** número, cercanía, señal, giro, transferencia, aparatos, barras/anclajes, ducha, agua, drenaje, piso mojado y baño auxiliado.
+7. **Llamados:** cada baño, habitación y cama postrada; señal continua, identificación, recepción, acuse, respaldo y prueba nocturna.
+8. **Programa:** dormitorios, salas 100 %, comedor ≥50 %, cocina, lavandería, aseo, residuos, exterior y almacenamiento.
+9. **Emergencia:** recorridos, salidas, compartimentación, alarma audible/visual, iluminación, ayudas, punto de encuentro y funciones por turno.
+10. **Operación:** personal, registros, mantenimiento, quejas, autorizaciones y nómina según corresponda.
+
+### Formato de no conformidad
+
+Cada hallazgo registra código, ambiente, elemento, requisito/numeral, unidad, valor medido, valor exigido o criterio, foto, plano, riesgo, acción, responsable, fecha y verificación de cierre. No se usa un porcentaje agregado para ocultar una falla crítica. Una ruta bloqueada, una barra sin anclaje o un llamado sin receptor impide aceptar el módulo aunque los demás puntos cumplan.
+
+Las observaciones se clasifican como bloqueantes de apertura, correcciones previas a admisión o mejoras posteriores autorizadas. Esta clasificación no sustituye el criterio de la autoridad. Ningún residente se instala en un área con evacuación, estructura, sanidad o llamado crítico sin resolver.
+
+### Responsabilidad profesional y evidencia
+
+El arquitecto no firma una declaración genérica de “cumple todo”. Firma la matriz de su alcance con planos y mediciones; ingenieros e instaladores certifican sus sistemas; el director técnico prueba funcionalidad de cuidado; el representante legal conserva actos y responde a la operación. Las contradicciones se elevan a curaduría, SDS, Bomberos o autoridad competente antes de obra o apertura.
+
+La visita favorable tampoco congela el cumplimiento: cambios de mobiliario, cerramientos, camas, equipos, ocupación o uso activan revisión. Se mantiene calendario de inspección, pruebas, certificados y renovaciones, con evidencia de correcciones y simulacros diurnos/nocturnos.
 
 
 # 8. Autorización de funcionamiento y secuencia de apertura
@@ -1179,6 +1407,35 @@ Información sobre participación, alimentación, actividades, pertenencias y no
 
 
 # Anexo B. Trámites, permisos y controles
+
+
+## P20 — Diseño y autorización de vado, mediacaña o intervención del espacio público
+
+
+**Estado:** condicionado. **Autoridad:** Secretaría Distrital de Movilidad, IDU y demás autoridades competentes según el elemento y localización.
+
+**Cuándo aplica:** Cuando el acceso, vado, rampa, sardinel, andén, drenaje o señalización intervenga espacio público. La obra exclusivamente interna sigue su propio análisis de licencia.
+
+**Paso a paso:**
+
+1. Levantar sección del frente, cotas, franja peatonal, sardinel, calzada, drenaje, redes y afectaciones.
+
+2. Definir si la solución es predial o toca espacio público y preparar planos con pendientes, texturas, continuidad y acceso universal.
+
+3. Consultar ante SDM/IDU y curaduría el procedimiento, permiso, especificaciones y conceptos previos aplicables; no asumir un trámite único para todo vado.
+
+4. Obtener autorización antes de intervenir, coordinar señalización y protección peatonal durante obra y ejecutar con personal competente.
+
+5. Recibir/cerrar la obra según el procedimiento, verificar pendientes y franja libre y archivar planos, permisos y evidencias.
+
+**Evidencia:** Levantamiento, planos, consulta y respuesta de autoridad, permiso cuando aplique, registro de obra, medición final y mantenimiento.
+
+**Página oficial:** [Abrir trámite o fuente](https://www.idu.gov.co/)
+
+**Fuentes:** [N14] [N09] [N11] [N42]
+
+**Nota:** No se afirma que toda mediacaña requiera el mismo permiso ni que IDU sea siempre el emisor. La autoridad y el trámite dependen del elemento, titularidad y localización; intervenir sin confirmar puede generar restablecimiento y sanciones.
+
 
 
 ## P10 — Seguridad social, SG-SST y preparación de emergencias laborales
@@ -2043,124 +2300,136 @@ Información sobre participación, alimentación, actividades, pertenencias y no
 # Anexo E. Fuentes normativas, trámites y modelos
 
 
-## N31 — Ley 1480 de 2011 — Estatuto del Consumidor
+## M01 — Documentos asociados — Subdirección para la Vejez
 
 
-**Emisor/año:** Congreso de la República, 2011. **Tipo:** Ley.
+**Emisor/año:** Secretaría Distrital de Integración Social, 2026. **Tipo:** Repositorio técnico.
 
-Información, publicidad, ofertas, contratos de adhesión, cláusulas abusivas, ventas a distancia, retracto, comercio electrónico, reversión y atención de PQR.
+Índice actualizado el 07-10-2026 de manuales, protocolos y formatos para servicios distritales de vejez; referencia de calidad, no licencia general para privados.
 
-**Vigencia/lectura:** Vigente con modificaciones; compilación Senado actualizada el 15-11-2026.
+**Vigencia/lectura:** Repositorio consultado al corte.
 
-**URL oficial:** [http://www.secretariasenado.gov.co/senado/basedoc/ley_1480_2011.html](http://www.secretariasenado.gov.co/senado/basedoc/ley_1480_2011.html)
+**URL oficial:** [https://sig.sdis.gov.co/index.php/es/prestacion-de-los-servicios-sociales-documentos-asociados/prestacion-de-los-servicios-sociales-documentos-asociados-vejez](https://sig.sdis.gov.co/index.php/es/prestacion-de-los-servicios-sociales-documentos-asociados/prestacion-de-los-servicios-sociales-documentos-asociados-vejez)
 
 
-## N32 — Ley Estatutaria 1581 de 2012
+## M02 — Manual modalidad Centro Día al Barrio MNL-PSS-028
 
 
-**Emisor/año:** Congreso de la República, 2012. **Tipo:** Ley.
+**Emisor/año:** Secretaría Distrital de Integración Social, 2025. **Tipo:** Modelo modular.
 
-Autorización, datos sensibles, privacidad, seguridad, encargados, derechos de titulares, transferencias y registro de bases de datos.
+Referente para activación comunitaria, promoción de autonomía, participación y operación diurna; sus requisitos contractuales no se trasladan automáticamente al mercado privado.
 
-**Vigencia/lectura:** Vigente; aplicar reglamentación y lineamientos SIC vigentes.
+**Vigencia/lectura:** Documento publicado 29-10-2025; índice SDIS activo en 2026.
 
-**URL oficial:** [http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html](http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html)
+**URL oficial:** [https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20251029_mnl_pss_028_v0_manual_modalidad_centro_dia_barrio.pdf](https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20251029_mnl_pss_028_v0_manual_modalidad_centro_dia_barrio.pdf)
 
 
-## N33 — Decreto 1074 de 2015 — reglas de comercio y datos personales
+## M03 — Manual servicio Centro Día Casa de la Sabiduría MNL-PSS-042
 
 
-**Emisor/año:** Gobierno Nacional, 2015. **Tipo:** Decreto.
+**Emisor/año:** Secretaría Distrital de Integración Social, 2026. **Tipo:** Modelo modular.
 
-Compila reglas sobre avisos de privacidad, autorización, videovigilancia, registro de bases de datos y obligaciones mercantiles pertinentes.
+Referente de centro día, rutas de atención, continuidad, talento humano y componentes de cuidado para diseñar módulos privados diferenciados.
 
-**Vigencia/lectura:** Verificar umbrales y modificaciones antes de decidir inscripción RNBD.
+**Vigencia/lectura:** Documento publicado 30-04-2026.
 
-**URL oficial:** [https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=62508](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=62508)
+**URL oficial:** [https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260430_mnl_pss_042_v0_manual_servicio_casa_sabiduria.pdf](https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260430_mnl_pss_042_v0_manual_servicio_casa_sabiduria.pdf)
 
 
-## N34 — Ley 527 de 1999 — comercio y firma electrónica
+## M04 — Manual servicio Comunidad de Cuidado MNL-PSS-048
 
 
-**Emisor/año:** Congreso de la República, 1999. **Tipo:** Ley.
+**Emisor/año:** Secretaría Distrital de Integración Social, 2026. **Tipo:** Modelo modular.
 
-Validez de mensajes de datos y firmas electrónicas para cotización, contratación, consentimientos y evidencia, sin sustituir requisitos especiales.
+Referente residencial/comunitario, valoración funcional, seguimiento individual, emergencias y protocolos de cuidado; no confundir con certificación privada.
 
-**Vigencia/lectura:** Vigente.
+**Vigencia/lectura:** Documento publicado 20-08-2026.
 
-**URL oficial:** [http://www.secretariasenado.gov.co/senado/basedoc/ley_0527_1999.html](http://www.secretariasenado.gov.co/senado/basedoc/ley_0527_1999.html)
+**URL oficial:** [https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260820_mnl_pss_048_v0_manual_servicio_comunidad_cuidado.pdf](https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260820_mnl_pss_048_v0_manual_servicio_comunidad_cuidado.pdf)
 
 
-## N35 — Decreto 1072 de 2015 — SG-SST
+## M05 — Manual servicio Bogotá te Acompaña en la Vejez MNL-PSS-038
 
 
-**Emisor/año:** Gobierno Nacional, 2015. **Tipo:** Decreto.
+**Emisor/año:** Secretaría Distrital de Integración Social, 2026. **Tipo:** Modelo modular.
 
-Afiliación y gestión de riesgos laborales, plan de trabajo, emergencias, capacitación, registros, indicadores y mejora del SG-SST.
+Referente para acompañamiento, articulación y seguimiento fuera de una residencia; ayuda a separar módulos domiciliarios sociales de atención sanitaria domiciliaria.
 
-**Vigencia/lectura:** Vigente con modificaciones.
+**Vigencia/lectura:** Documento publicado 27-02-2026.
 
-**URL oficial:** [https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=62506](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=62506)
+**URL oficial:** [https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260227_mnl_pss_038_v0_manual_servicio_bogota_te_acompana_vejez.pdf](https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260227_mnl_pss_038_v0_manual_servicio_bogota_te_acompana_vejez.pdf)
 
 
-## N36 — Resolución 0312 de 2019 — estándares mínimos SG-SST
+## M06 — Manual modalidad Centro Día Redes de Cuidado Comunitario MNL-PSS-027
 
 
-**Emisor/año:** Ministerio del Trabajo, 2019. **Tipo:** Resolución.
+**Emisor/año:** Secretaría Distrital de Integración Social, 2025. **Tipo:** Modelo modular.
 
-Estándares mínimos según tamaño y nivel de riesgo, autoevaluación y plan de mejora; no es un permiso de apertura.
+Referente para redes comunitarias, participación, cuidado y actividades sin medicalizar el acompañamiento social.
 
-**Vigencia/lectura:** Vigente.
+**Vigencia/lectura:** Documento publicado 29-10-2025; índice SDIS activo en 2026.
 
-**URL oficial:** [https://www.fondoriesgoslaborales.gov.co/sin-categoria/conozca-la-resolucion-0312-de-2019/](https://www.fondoriesgoslaborales.gov.co/sin-categoria/conozca-la-resolucion-0312-de-2019/)
+**URL oficial:** [https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20251029_mnl_pss_027_v0_modalidad_redes_cuidado_comunitario.pdf](https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20251029_mnl_pss_027_v0_modalidad_redes_cuidado_comunitario.pdf)
 
 
-## N37 — Decreto Distrital 352 de 2008 — rentas distritales compiladas
+## M07 — Política Nacional de Cuidado CONPES 4143
 
 
-**Emisor/año:** Alcaldía Mayor de Bogotá, 2008. **Tipo:** Decreto.
+**Emisor/año:** Departamento Nacional de Planeación, 2024. **Tipo:** Política pública.
 
-Régimen de industria y comercio y avisos y tableros en Bogotá; verificar estatuto tributario y tarifas de la vigencia fiscal correspondiente.
+Marco de política para diseño de servicios, corresponsabilidad y cuidado; orienta estrategia pero no reemplaza autorizaciones ni estándares sanitarios.
 
-**Vigencia/lectura:** Aplicar compilación SHD y reformas posteriores.
+**Vigencia/lectura:** Documento de política consultado al corte.
 
-**URL oficial:** [https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=33266](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=33266)
+**URL oficial:** [https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/4143.pdf](https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/4143.pdf)
 
 
-## N38 — Ley 23 de 1982 y Decisión Andina 351 de 1993
+## M08 — Lineamiento para la valoración integral en vejez
 
 
-**Emisor/año:** Congreso de la República / Comunidad Andina, 1982. **Tipo:** Régimen de derechos de autor.
+**Emisor/año:** Secretaría Distrital de Salud, 2026. **Tipo:** Referente técnico.
 
-Uso público de música y obras en actividades, televisión o eventos; analizar autorizaciones de titulares y sociedades de gestión colectiva.
+Referencia para coordinación con prestadores habilitados y comprensión de valoración integral; no autoriza al operador social a practicar diagnóstico clínico.
 
-**Vigencia/lectura:** Aplicar régimen nacional y andino vigente.
+**Vigencia/lectura:** Documento institucional; revisar versión y campo antes de aplicarlo.
 
-**URL oficial:** [https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=3431](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=3431)
+**URL oficial:** [https://www.saludcapital.gov.co/DDS/Lineam/Documentos/ln_val_int_vejez.pdf](https://www.saludcapital.gov.co/DDS/Lineam/Documentos/ln_val_int_vejez.pdf)
 
 
-## N39 — Ley 2155 de 2021 — transparencia societaria y beneficiarios finales
+## M09 — Manual servicio Cuidado Transitorio Día-Noche MNL-PSS-040
 
 
-**Emisor/año:** Congreso de la República, 2021. **Tipo:** Ley.
+**Emisor/año:** Secretaría Distrital de Integración Social, 2026. **Tipo:** Modelo modular.
 
-Crea el Registro Único de Beneficiarios Finales; su obligación y cronograma se determinan por tipo societario y reglas DIAN.
+Referente para estancias transitorias, continuidad, registros y respuesta operativa día/noche; no sustituye la autorización Ley 1315.
 
-**Vigencia/lectura:** Verificar resolución DIAN y plazos aplicables a la entidad constituida.
+**Vigencia/lectura:** Documento publicado 20-03-2026.
 
-**URL oficial:** [http://www.secretariasenado.gov.co/senado/basedoc/ley_2155_2021.html](http://www.secretariasenado.gov.co/senado/basedoc/ley_2155_2021.html)
+**URL oficial:** [https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260320_mnl_pss_040_v0_servicio_cuidado_transitorio_dia_noche_.pdf](https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260320_mnl_pss_040_v0_servicio_cuidado_transitorio_dia_noche_.pdf)
 
 
-## N40 — Ley 1801 de 2016 — Código Nacional de Policía y Convivencia
+## M10 — Manual servicio Atención Sociosanitaria Transitoria MNL-PSS-033
 
 
-**Emisor/año:** Congreso de la República, 2016. **Tipo:** Ley.
+**Emisor/año:** Secretaría Distrital de Integración Social, 2026. **Tipo:** Modelo modular.
 
-Convivencia, tranquilidad, seguridad y deberes de establecimientos; complementa controles de ruido y condiciones de operación.
+Referente de articulación social y sanitaria transitoria; útil para diseñar responsabilidades entre centro social e IPS, no para prestar salud sin habilitación.
 
-**Vigencia/lectura:** Vigente con modificaciones.
+**Vigencia/lectura:** Documento publicado 02-03-2026.
 
-**URL oficial:** [http://www.secretariasenado.gov.co/senado/basedoc/ley_1801_2016.html](http://www.secretariasenado.gov.co/senado/basedoc/ley_1801_2016.html)
+**URL oficial:** [https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260302_mnl_pss_033_v0_manual_Atencion_Sociosanitaria_Transitoria.pdf](https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260302_mnl_pss_033_v0_manual_Atencion_Sociosanitaria_Transitoria.pdf)
+
+
+## M11 — Manual servicio Centro Día a Tu Casa MNL-PSS-030
+
+
+**Emisor/año:** Secretaría Distrital de Integración Social, 2025. **Tipo:** Modelo modular.
+
+Referente de atención en el hogar, continuidad y componentes sociales; diferenciar de servicios de salud domiciliarios.
+
+**Vigencia/lectura:** Documento publicado 24-12-2025; índice SDIS activo en 2026.
+
+**URL oficial:** [https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20251224_mnl_pss_030_v0_manual_servicio_centro_da_a_tu_casa.pdf](https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20251224_mnl_pss_030_v0_manual_servicio_centro_da_a_tu_casa.pdf)
 
 
 ## N01 — Constitución Política de Colombia, artículos 13, 15, 46, 47 y 49
@@ -2523,136 +2792,208 @@ Lineamientos generales y definiciones de telesalud y telemedicina, desarrollados
 **URL oficial:** [http://www.secretariasenado.gov.co/senado/basedoc/ley_1419_2010.html](http://www.secretariasenado.gov.co/senado/basedoc/ley_1419_2010.html)
 
 
-## M01 — Documentos asociados — Subdirección para la Vejez
+## N31 — Ley 1480 de 2011 — Estatuto del Consumidor
 
 
-**Emisor/año:** Secretaría Distrital de Integración Social, 2026. **Tipo:** Repositorio técnico.
+**Emisor/año:** Congreso de la República, 2011. **Tipo:** Ley.
 
-Índice actualizado el 07-10-2026 de manuales, protocolos y formatos para servicios distritales de vejez; referencia de calidad, no licencia general para privados.
+Información, publicidad, ofertas, contratos de adhesión, cláusulas abusivas, ventas a distancia, retracto, comercio electrónico, reversión y atención de PQR.
 
-**Vigencia/lectura:** Repositorio consultado al corte.
+**Vigencia/lectura:** Vigente con modificaciones; compilación Senado actualizada el 15-11-2026.
 
-**URL oficial:** [https://sig.sdis.gov.co/index.php/es/prestacion-de-los-servicios-sociales-documentos-asociados/prestacion-de-los-servicios-sociales-documentos-asociados-vejez](https://sig.sdis.gov.co/index.php/es/prestacion-de-los-servicios-sociales-documentos-asociados/prestacion-de-los-servicios-sociales-documentos-asociados-vejez)
+**URL oficial:** [http://www.secretariasenado.gov.co/senado/basedoc/ley_1480_2011.html](http://www.secretariasenado.gov.co/senado/basedoc/ley_1480_2011.html)
 
 
-## M02 — Manual modalidad Centro Día al Barrio MNL-PSS-028
+## N32 — Ley Estatutaria 1581 de 2012
 
 
-**Emisor/año:** Secretaría Distrital de Integración Social, 2025. **Tipo:** Modelo modular.
+**Emisor/año:** Congreso de la República, 2012. **Tipo:** Ley.
 
-Referente para activación comunitaria, promoción de autonomía, participación y operación diurna; sus requisitos contractuales no se trasladan automáticamente al mercado privado.
+Autorización, datos sensibles, privacidad, seguridad, encargados, derechos de titulares, transferencias y registro de bases de datos.
 
-**Vigencia/lectura:** Documento publicado 29-10-2025; índice SDIS activo en 2026.
+**Vigencia/lectura:** Vigente; aplicar reglamentación y lineamientos SIC vigentes.
 
-**URL oficial:** [https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20251029_mnl_pss_028_v0_manual_modalidad_centro_dia_barrio.pdf](https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20251029_mnl_pss_028_v0_manual_modalidad_centro_dia_barrio.pdf)
+**URL oficial:** [http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html](http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html)
 
 
-## M03 — Manual servicio Centro Día Casa de la Sabiduría MNL-PSS-042
+## N33 — Decreto 1074 de 2015 — reglas de comercio y datos personales
 
 
-**Emisor/año:** Secretaría Distrital de Integración Social, 2026. **Tipo:** Modelo modular.
+**Emisor/año:** Gobierno Nacional, 2015. **Tipo:** Decreto.
 
-Referente de centro día, rutas de atención, continuidad, talento humano y componentes de cuidado para diseñar módulos privados diferenciados.
+Compila reglas sobre avisos de privacidad, autorización, videovigilancia, registro de bases de datos y obligaciones mercantiles pertinentes.
 
-**Vigencia/lectura:** Documento publicado 30-04-2026.
+**Vigencia/lectura:** Verificar umbrales y modificaciones antes de decidir inscripción RNBD.
 
-**URL oficial:** [https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260430_mnl_pss_042_v0_manual_servicio_casa_sabiduria.pdf](https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260430_mnl_pss_042_v0_manual_servicio_casa_sabiduria.pdf)
+**URL oficial:** [https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=62508](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=62508)
 
 
-## M04 — Manual servicio Comunidad de Cuidado MNL-PSS-048
+## N34 — Ley 527 de 1999 — comercio y firma electrónica
 
 
-**Emisor/año:** Secretaría Distrital de Integración Social, 2026. **Tipo:** Modelo modular.
+**Emisor/año:** Congreso de la República, 1999. **Tipo:** Ley.
 
-Referente residencial/comunitario, valoración funcional, seguimiento individual, emergencias y protocolos de cuidado; no confundir con certificación privada.
+Validez de mensajes de datos y firmas electrónicas para cotización, contratación, consentimientos y evidencia, sin sustituir requisitos especiales.
 
-**Vigencia/lectura:** Documento publicado 20-08-2026.
+**Vigencia/lectura:** Vigente.
 
-**URL oficial:** [https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260820_mnl_pss_048_v0_manual_servicio_comunidad_cuidado.pdf](https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260820_mnl_pss_048_v0_manual_servicio_comunidad_cuidado.pdf)
+**URL oficial:** [http://www.secretariasenado.gov.co/senado/basedoc/ley_0527_1999.html](http://www.secretariasenado.gov.co/senado/basedoc/ley_0527_1999.html)
 
 
-## M05 — Manual servicio Bogotá te Acompaña en la Vejez MNL-PSS-038
+## N35 — Decreto 1072 de 2015 — SG-SST
 
 
-**Emisor/año:** Secretaría Distrital de Integración Social, 2026. **Tipo:** Modelo modular.
+**Emisor/año:** Gobierno Nacional, 2015. **Tipo:** Decreto.
 
-Referente para acompañamiento, articulación y seguimiento fuera de una residencia; ayuda a separar módulos domiciliarios sociales de atención sanitaria domiciliaria.
+Afiliación y gestión de riesgos laborales, plan de trabajo, emergencias, capacitación, registros, indicadores y mejora del SG-SST.
 
-**Vigencia/lectura:** Documento publicado 27-02-2026.
+**Vigencia/lectura:** Vigente con modificaciones.
 
-**URL oficial:** [https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260227_mnl_pss_038_v0_manual_servicio_bogota_te_acompana_vejez.pdf](https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260227_mnl_pss_038_v0_manual_servicio_bogota_te_acompana_vejez.pdf)
+**URL oficial:** [https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=62506](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=62506)
 
 
-## M06 — Manual modalidad Centro Día Redes de Cuidado Comunitario MNL-PSS-027
+## N36 — Resolución 0312 de 2019 — estándares mínimos SG-SST
 
 
-**Emisor/año:** Secretaría Distrital de Integración Social, 2025. **Tipo:** Modelo modular.
+**Emisor/año:** Ministerio del Trabajo, 2019. **Tipo:** Resolución.
 
-Referente para redes comunitarias, participación, cuidado y actividades sin medicalizar el acompañamiento social.
+Estándares mínimos según tamaño y nivel de riesgo, autoevaluación y plan de mejora; no es un permiso de apertura.
 
-**Vigencia/lectura:** Documento publicado 29-10-2025; índice SDIS activo en 2026.
+**Vigencia/lectura:** Vigente.
 
-**URL oficial:** [https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20251029_mnl_pss_027_v0_modalidad_redes_cuidado_comunitario.pdf](https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20251029_mnl_pss_027_v0_modalidad_redes_cuidado_comunitario.pdf)
+**URL oficial:** [https://www.fondoriesgoslaborales.gov.co/sin-categoria/conozca-la-resolucion-0312-de-2019/](https://www.fondoriesgoslaborales.gov.co/sin-categoria/conozca-la-resolucion-0312-de-2019/)
 
 
-## M07 — Política Nacional de Cuidado CONPES 4143
+## N37 — Decreto Distrital 352 de 2008 — rentas distritales compiladas
 
 
-**Emisor/año:** Departamento Nacional de Planeación, 2024. **Tipo:** Política pública.
+**Emisor/año:** Alcaldía Mayor de Bogotá, 2008. **Tipo:** Decreto.
 
-Marco de política para diseño de servicios, corresponsabilidad y cuidado; orienta estrategia pero no reemplaza autorizaciones ni estándares sanitarios.
+Régimen de industria y comercio y avisos y tableros en Bogotá; verificar estatuto tributario y tarifas de la vigencia fiscal correspondiente.
 
-**Vigencia/lectura:** Documento de política consultado al corte.
+**Vigencia/lectura:** Aplicar compilación SHD y reformas posteriores.
 
-**URL oficial:** [https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/4143.pdf](https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/4143.pdf)
+**URL oficial:** [https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=33266](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=33266)
 
 
-## M08 — Lineamiento para la valoración integral en vejez
+## N38 — Ley 23 de 1982 y Decisión Andina 351 de 1993
 
 
-**Emisor/año:** Secretaría Distrital de Salud, 2026. **Tipo:** Referente técnico.
+**Emisor/año:** Congreso de la República / Comunidad Andina, 1982. **Tipo:** Régimen de derechos de autor.
 
-Referencia para coordinación con prestadores habilitados y comprensión de valoración integral; no autoriza al operador social a practicar diagnóstico clínico.
+Uso público de música y obras en actividades, televisión o eventos; analizar autorizaciones de titulares y sociedades de gestión colectiva.
 
-**Vigencia/lectura:** Documento institucional; revisar versión y campo antes de aplicarlo.
+**Vigencia/lectura:** Aplicar régimen nacional y andino vigente.
 
-**URL oficial:** [https://www.saludcapital.gov.co/DDS/Lineam/Documentos/ln_val_int_vejez.pdf](https://www.saludcapital.gov.co/DDS/Lineam/Documentos/ln_val_int_vejez.pdf)
+**URL oficial:** [https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=3431](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=3431)
 
 
-## M09 — Manual servicio Cuidado Transitorio Día-Noche MNL-PSS-040
+## N39 — Ley 2155 de 2021 — transparencia societaria y beneficiarios finales
 
 
-**Emisor/año:** Secretaría Distrital de Integración Social, 2026. **Tipo:** Modelo modular.
+**Emisor/año:** Congreso de la República, 2021. **Tipo:** Ley.
 
-Referente para estancias transitorias, continuidad, registros y respuesta operativa día/noche; no sustituye la autorización Ley 1315.
+Crea el Registro Único de Beneficiarios Finales; su obligación y cronograma se determinan por tipo societario y reglas DIAN.
 
-**Vigencia/lectura:** Documento publicado 20-03-2026.
+**Vigencia/lectura:** Verificar resolución DIAN y plazos aplicables a la entidad constituida.
 
-**URL oficial:** [https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260320_mnl_pss_040_v0_servicio_cuidado_transitorio_dia_noche_.pdf](https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260320_mnl_pss_040_v0_servicio_cuidado_transitorio_dia_noche_.pdf)
+**URL oficial:** [http://www.secretariasenado.gov.co/senado/basedoc/ley_2155_2021.html](http://www.secretariasenado.gov.co/senado/basedoc/ley_2155_2021.html)
 
 
-## M10 — Manual servicio Atención Sociosanitaria Transitoria MNL-PSS-033
+## N40 — Ley 1801 de 2016 — Código Nacional de Policía y Convivencia
 
 
-**Emisor/año:** Secretaría Distrital de Integración Social, 2026. **Tipo:** Modelo modular.
+**Emisor/año:** Congreso de la República, 2016. **Tipo:** Ley.
 
-Referente de articulación social y sanitaria transitoria; útil para diseñar responsabilidades entre centro social e IPS, no para prestar salud sin habilitación.
+Convivencia, tranquilidad, seguridad y deberes de establecimientos; complementa controles de ruido y condiciones de operación.
 
-**Vigencia/lectura:** Documento publicado 02-03-2026.
+**Vigencia/lectura:** Vigente con modificaciones.
 
-**URL oficial:** [https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260302_mnl_pss_033_v0_manual_Atencion_Sociosanitaria_Transitoria.pdf](https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20260302_mnl_pss_033_v0_manual_Atencion_Sociosanitaria_Transitoria.pdf)
+**URL oficial:** [http://www.secretariasenado.gov.co/senado/basedoc/ley_1801_2016.html](http://www.secretariasenado.gov.co/senado/basedoc/ley_1801_2016.html)
 
 
-## M11 — Manual servicio Centro Día a Tu Casa MNL-PSS-030
+## N41 — NTC 4140 (2005) — pasillos y corredores
 
 
-**Emisor/año:** Secretaría Distrital de Integración Social, 2025. **Tipo:** Modelo modular.
+**Emisor/año:** ICONTEC, 2005. **Tipo:** Norma técnica.
 
-Referente de atención en el hogar, continuidad y componentes sociales; diferenciar de servicios de salud domiciliarios.
+Dimensiones mínimas, volumen libre, obstáculos, pavimentos y señalización de pasillos y corredores. Numeral 3.1: 1,20 m en uso público y 1,50 m para circulación frecuente simultánea de dos sillas.
 
-**Vigencia/lectura:** Documento publicado 24-12-2025; índice SDIS activo en 2026.
+**Vigencia/lectura:** Primera actualización 2005; incorporada en lo pertinente por Decreto 1538 de 2005, artículo 9, parágrafo. Confirmar edición vigente con ICONTEC al proyectar.
 
-**URL oficial:** [https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20251224_mnl_pss_030_v0_manual_servicio_centro_da_a_tu_casa.pdf](https://sig.sdis.gov.co/images/documentos_sig/procesos/prestacion_de_servicios_sociales_para_la_inclusion_social/doc_aso/7.vejez/20251224_mnl_pss_030_v0_manual_servicio_centro_da_a_tu_casa.pdf)
+**URL oficial:** [https://curaduria1soacha.com/wp-content/uploads/2022/08/cu1soa-ntc-4140-pasillo-corrd.pdf](https://curaduria1soacha.com/wp-content/uploads/2022/08/cu1soa-ntc-4140-pasillo-corrd.pdf)
+
+
+## N42 — NTC 4143 (2004) — rampas fijas
+
+
+**Emisor/año:** ICONTEC, 2004. **Tipo:** Norma técnica.
+
+Pendientes por longitud y desnivel, ancho, descansos, aproximación, bordillos, pasamanos, superficie y cambios de dirección.
+
+**Vigencia/lectura:** Segunda actualización 2004; incorporada en lo pertinente por Decreto 1538 de 2005, artículo 9, parágrafo. Confirmar edición vigente con ICONTEC.
+
+**URL oficial:** [https://curaduria1soacha.com/wp-content/uploads/2022/08/cu1soa-ntc-4143-ed-rampas-fijas.pdf](https://curaduria1soacha.com/wp-content/uploads/2022/08/cu1soa-ntc-4143-ed-rampas-fijas.pdf)
+
+
+## N43 — NTC 4145 (2012) — escaleras
+
+
+**Emisor/año:** ICONTEC, 2012. **Tipo:** Norma técnica.
+
+Escaleras principales: ancho, contrahuella, relación huella/contrahuella, tramos, descansos, acabados y pasamanos. La escalera no sustituye la ruta accesible.
+
+**Vigencia/lectura:** Tercera actualización consultada; norma relacionada por Decreto 1538 de 2005, artículo 9. El enlace es copia de consulta, no publicación del emisor: cotejar original ICONTEC antes de construir.
+
+**URL oficial:** [https://es.scribd.com/document/353169851/NTC-4145](https://es.scribd.com/document/353169851/NTC-4145)
+
+
+## N44 — NTC 4201 (2005) — bordillos, pasamanos y agarraderas
+
+
+**Emisor/año:** ICONTEC, 2005. **Tipo:** Norma técnica.
+
+Sección de 35–50 mm, separación a pared, doble altura, prolongaciones, bordillos y resistencia mínima de agarraderas de 1,5 kN.
+
+**Vigencia/lectura:** Primera actualización 2005; incorporada en lo pertinente por Decreto 1538 de 2005, artículo 9, parágrafo. Confirmar edición vigente con ICONTEC.
+
+**URL oficial:** [https://curaduria1soacha.com/wp-content/uploads/2022/08/cu1soa-ntc-4201.pdf](https://curaduria1soacha.com/wp-content/uploads/2022/08/cu1soa-ntc-4201.pdf)
+
+
+## N45 — NTC 4349 (2017) — accesibilidad a ascensores
+
+
+**Emisor/año:** ICONTEC, 2017. **Tipo:** Norma técnica.
+
+Tipos de cabina, entradas, controles y señales. Tipo 2: cabina mínima 1,10 × 1,40 m para silla de ruedas y acompañante; no demuestra por sí misma cabida de camilla.
+
+**Vigencia/lectura:** Primera actualización 2017 consultada; relacionada por Decreto 1538 de 2005. Enlace al emisor para adquirir/confirmar la edición oficial vigente antes de especificar equipos.
+
+**URL oficial:** [https://www.icontec.org/](https://www.icontec.org/)
+
+
+## N46 — NTC 5017 (2001) — servicios sanitarios accesibles
+
+
+**Emisor/año:** ICONTEC, 2001. **Tipo:** Norma técnica.
+
+Localización, señalización, inodoro, lavamanos, ducha, bañera, accesorios, puerta, giro de 1,50 m y pavimentos. Se verificaron los numerales 3.1 a 3.12 en copia completa de 12 páginas.
+
+**Vigencia/lectura:** Edición 2001 consultada. Es especificación técnica para objetivar el sanitario accesible exigido por Decreto 1538 artículo 9 C.7 y Ley 1315; no aparece nominada en la lista del parágrafo del artículo 9. Cotejar edición oficial y criterio de curaduría/SDS.
+
+**URL oficial:** [https://es.scribd.com/document/687724008/NTC5017-Edificios-Servicios-sanitarios-accesibles](https://es.scribd.com/document/687724008/NTC5017-Edificios-Servicios-sanitarios-accesibles)
+
+
+## N47 — NTC 4960 (2001) — puertas accesibles
+
+
+**Emisor/año:** ICONTEC, 2001. **Tipo:** Norma técnica.
+
+Luz libre, altura, aproximación, umbrales, esfuerzo, cierre, herrajes, protección y contraste. La puerta sanitaria tiene además regla específica en NTC 5017.
+
+**Vigencia/lectura:** Texto consultado en copia de consulta; NTC 5017 remite a esta norma. No está nominada en la lista del Decreto 1538 artículo 9. Cotejar original ICONTEC y aplicación con el profesional y la autoridad.
+
+**URL oficial:** [https://es.scribd.com/document/654739883/NTC-4960-Compendio-Accesibilidad-104-113](https://es.scribd.com/document/654739883/NTC-4960-Compendio-Accesibilidad-104-113)
 
 
 ## R01 — Resolución Conjunta 1989 de 2026
@@ -2881,3 +3222,1559 @@ Desde 08-08-2023 las solicitudes se radican directamente en las cinco curaduría
 **Vigencia/lectura:** Instrucción publicada 25-08-2023; verificar curaduría y requisitos al radicar.
 
 **URL oficial:** [https://www.sdp.gov.co/noticias/conceptos-de-uso-del-suelo-y-norma-urbanistica-ahora-se-radican-directamente-las-curadurias-urbanas-0](https://www.sdp.gov.co/noticias/conceptos-de-uso-del-suelo-y-norma-urbanistica-ahora-se-radican-directamente-las-curadurias-urbanas-0)
+
+
+# Anexo F. Matriz de dimensiones y verificación arquitectónica
+
+
+## D01 — Ruta desde andén al ingreso
+
+
+**Categoría:** Acceso. **Estatus:** Reglamento. **Aplica:** Todos.
+
+**Cota / exigencia:** Sin desnivel incompatible; resolver con vado, rampa o similar
+
+Al menos un acceso debe permitir silla de ruedas y ayudas, con recorrido continuo.
+
+**Referencia:** Decreto 1538/2005 arts. 7 y 9 B.2 y C.1; Ley 1315/2009 art. 5
+
+**Verificación:** Recorrido real con silla, bastón y camilla según plan; medir pendientes, resaltes y ancho libre.
+
+**Fuentes:** [N14] [N03]
+
+
+## D02 — Puerta principal
+
+
+**Categoría:** Acceso. **Estatus:** Reglamento. **Aplica:** Todos.
+
+**Cota / exigencia:** Apertura al exterior o en ambos sentidos; no invadir circulación peatonal
+
+Apertura manual fácil y segura en emergencia, incluso con motor o sensor; acceso alterno si hay torniquete o puerta giratoria.
+
+**Referencia:** Decreto 1538/2005 art. 9 C.3, C.5 y C.6
+
+**Verificación:** Probar sin energía y en evacuación; medir barrido y comprobar que no ocupa andén.
+
+**Fuentes:** [N14]
+
+
+## D03 — Ventanas de primer piso
+
+
+**Categoría:** Acceso. **Estatus:** Reglamento. **Aplica:** Predios con ventanas al frente.
+
+**Cota / exigencia:** No abrir hacia afuera sobre andenes o sendas
+
+Evitar invasión y golpes en el recorrido peatonal.
+
+**Referencia:** Decreto 1538/2005 art. 9 B.1
+
+**Verificación:** Abrir todas las hojas y fotografiar plano de circulación libre.
+
+**Fuentes:** [N14]
+
+
+## D04 — Pasillo de uso público
+
+
+**Categoría:** Circulación. **Estatus:** Reglamento + NTC. **Aplica:** Todos.
+
+**Cota / exigencia:** Ancho libre mínimo 1,20 m
+
+Es luz terminada libre, no distancia entre ejes ni ancho bruto antes de zócalos, barras o mobiliario.
+
+**Referencia:** NTC 4140/2005 numeral 3.1; Decreto 1538/2005 art. 9 parágrafo
+
+**Verificación:** Medición entre superficies terminadas en el punto más desfavorable y plano acotado.
+
+**Fuentes:** [N41] [N14]
+
+
+## D05 — Cruce frecuente de dos sillas
+
+
+**Categoría:** Circulación. **Estatus:** Reglamento + NTC. **Aplica:** Todos; especialmente residencia y usuarios dependientes.
+
+**Cota / exigencia:** Ancho libre mínimo 1,50 m
+
+Aplicar donde se prevea circulación frecuente simultánea de dos sillas; la Ley 1315 exige además que el pasillo permita camilla.
+
+**Referencia:** NTC 4140/2005 numeral 3.1; Ley 1315/2009 art. 5 a.2
+
+**Verificación:** Simular cruce y giro con equipos reales; verificar que camilla y acompañamiento no queden bloqueados.
+
+**Fuentes:** [N41] [N03]
+
+
+## D06 — Volumen libre de pasillos
+
+
+**Categoría:** Circulación. **Estatus:** Reglamento + NTC. **Aplica:** Todos.
+
+**Cota / exigencia:** Altura libre 2,05 m sobre todo el ancho mínimo
+
+Luminarias, carteles, equipos y partes del edificio no pueden invadirlo.
+
+**Referencia:** NTC 4140/2005 numeral 3.1
+
+**Verificación:** Medir bajo el elemento más bajo y levantar registro de interferencias.
+
+**Fuentes:** [N41]
+
+
+## D07 — Cerramientos y objetos salientes
+
+
+**Categoría:** Circulación. **Estatus:** Reglamento + NTC. **Aplica:** Todos.
+
+**Cota / exigencia:** Proyección máxima 0,15 m bajo 2,05 m; detectar objetos sobre 0,10 m
+
+Los objetos separados más de 0,15 m de un elemento vertical requieren indicio detectable con bastón y contraste.
+
+**Referencia:** NTC 4140/2005 numerales 3.2.3 y 3.2.4
+
+**Verificación:** Medir proyecciones y revisar zócalo/elemento detectable desde piso terminado.
+
+**Fuentes:** [N41]
+
+
+## D08 — Pavimento de pasillos
+
+
+**Categoría:** Circulación. **Estatus:** Reglamento + NTC. **Aplica:** Todos.
+
+**Cota / exigencia:** Firme, antideslizante y sin accidentes; no encerado que anule la condición
+
+Debe facilitar acceso y evacuación, no solo tener buena apariencia.
+
+**Referencia:** NTC 4140/2005 numerales 3.2.1 y 3.2.2
+
+**Verificación:** Ensayo/ficha del acabado, inspección seco y mojado, juntas y transiciones.
+
+**Fuentes:** [N41]
+
+
+## D09 — Parqueo accesible si existe parqueadero
+
+
+**Categoría:** Acceso. **Estatus:** Reglamento. **Aplica:** Solo si hay estacionamientos.
+
+**Cota / exigencia:** Mínimo 2 % del total y nunca menos de 1; revisar reserva POT adicional
+
+Ubicación próxima al acceso y contigua a ruta peatonal; desnivel con vado o rampa. El POT puede exigir reserva no menor de 2 por cada 100 según el caso.
+
+**Referencia:** Decreto 1538/2005 arts. 11 y 12
+
+**Verificación:** Tabla de cupos, señalización, ruta y concepto predial; las dimensiones del cupo requieren norma aplicable y diseño específico.
+
+**Fuentes:** [N14] [N09]
+
+
+## D10 — Espera y recepción
+
+
+**Categoría:** Acceso. **Estatus:** Reglamento. **Aplica:** Todos.
+
+**Cota / exigencia:** Cupos de silla de ruedas fuera de la circulación; recepción independiente del paso
+
+No se fija una cota universal en este artículo; dibujar el cupo sin reducir rutas.
+
+**Referencia:** Decreto 1538/2005 art. 9 D.1 y D.2
+
+**Verificación:** Planta con mobiliario y ocupación máxima; prueba de silla sin bloquear evacuación.
+
+**Fuentes:** [N14]
+
+
+## D11 — Rampa recta larga
+
+
+**Categoría:** Rampas y mediacañas. **Estatus:** Reglamento + NTC. **Aplica:** Toda rampa fija.
+
+**Cota / exigencia:** Pendiente máxima 6 % si 10 m < longitud horizontal ≤ 15 m; también para desnivel 0,80 m < d ≤ 0,90 m
+
+Aplicar conjuntamente los límites de longitud y desnivel; elegir la solución que cumpla ambos.
+
+**Referencia:** NTC 4143/2004 numeral 3.1.1 y figuras 1–2
+
+**Verificación:** Nivelación, longitud en proyección horizontal, desnivel y pendiente por tramo.
+
+**Fuentes:** [N42] [N14]
+
+
+## D12 — Rampa recta media
+
+
+**Categoría:** Rampas y mediacañas. **Estatus:** Reglamento + NTC. **Aplica:** Toda rampa fija.
+
+**Cota / exigencia:** Pendiente máxima 8 % si 3 m < longitud ≤ 10 m; también para desnivel 0,30 m < d ≤ 0,80 m
+
+No usar 12 % como pendiente general de proyecto.
+
+**Referencia:** NTC 4143/2004 numeral 3.1.1
+
+**Verificación:** Memoria con longitud, desnivel y porcentaje; medición de obra terminada.
+
+**Fuentes:** [N42]
+
+
+## D13 — Rampa recta corta
+
+
+**Categoría:** Rampas y mediacañas. **Estatus:** Reglamento + NTC. **Aplica:** Toda rampa fija.
+
+**Cota / exigencia:** Máximo 10 % si 1,5 m < longitud ≤ 3 m o desnivel 0,18 m < d ≤ 0,30 m; máximo 12 % si longitud ≤ 1,5 m o d ≤ 0,18 m
+
+Los rangos no autorizan combinar libremente una longitud y un desnivel incompatibles.
+
+**Referencia:** NTC 4143/2004 numeral 3.1.1
+
+**Verificación:** Verificar simultáneamente d y longitud; registrar cotas NPT inicial/final.
+
+**Fuentes:** [N42]
+
+
+## D14 — Pendiente transversal
+
+
+**Categoría:** Rampas y mediacañas. **Estatus:** Reglamento + NTC. **Aplica:** Toda rampa fija.
+
+**Cota / exigencia:** Máximo 2 %
+
+Una rampa con pendiente longitudinal ≤ 2 % se asimila a circulación plana y no limita su longitud por ese numeral.
+
+**Referencia:** NTC 4143/2004 numerales 3.1.1 y 3.1.2
+
+**Verificación:** Medición transversal en varios puntos, incluidos descansos y cambios de dirección.
+
+**Fuentes:** [N42]
+
+
+## D15 — Ancho y altura libre
+
+
+**Categoría:** Rampas y mediacañas. **Estatus:** Reglamento + NTC. **Aplica:** Toda rampa fija.
+
+**Cota / exigencia:** Ancho mínimo libre 0,90 m; altura libre 2,05 m
+
+Con cambio de dirección el ancho mínimo es 1,20 m. Mobiliario y equipos no pueden reducir estas luces.
+
+**Referencia:** NTC 4143/2004 numerales 3.1.3, 3.2.7 y 3.4.1
+
+**Verificación:** Medición libre terminada y recorrido con silla; revisar barrido de puertas.
+
+**Fuentes:** [N42]
+
+
+## D16 — Descansos y aproximación
+
+
+**Categoría:** Rampas y mediacañas. **Estatus:** Reglamento + NTC. **Aplica:** Toda rampa fija.
+
+**Cota / exigencia:** Descanso largo libre ≥ 1,20 m; círculo de aproximación ≥ 1,20 m al inicio y final
+
+Descansos entre tramos, ante giro y frente a accesos. El barrido de puerta no invade la rampa y exige ampliar el descanso.
+
+**Referencia:** NTC 4143/2004 numerales 3.1.4 y 3.1.5
+
+**Verificación:** Planta acotada sin solapes indebidos con puertas, mobiliario u obstáculos.
+
+**Fuentes:** [N42]
+
+
+## D17 — Protección lateral
+
+
+**Categoría:** Rampas y mediacañas. **Estatus:** Reglamento + NTC. **Aplica:** Rampas y circulaciones con desnivel.
+
+**Cota / exigencia:** Pasamanos si desnivel > 0,25 m; bordillo si desnivel > 0,10 m
+
+Bordillo continuo de material resistente y altura superior a 0,05 m cuando el desnivel respecto de zonas adyacentes supere 0,10 m y no haya tránsito transversal.
+
+**Referencia:** NTC 4143/2004 numerales 3.2.1 y 3.2.4; NTC 4201/2005 numeral 3.1
+
+**Verificación:** Continuidad, altura y anclaje; no confundir bordillo de contención con pasamanos.
+
+**Fuentes:** [N42] [N44]
+
+
+## D18 — Mediacaña, vado o rebaje transversal
+
+
+**Categoría:** Rampas y mediacañas. **Estatus:** Reglamento + NTC. **Aplica:** Accesos vehiculares/peatonales y rebajes.
+
+**Cota / exigencia:** En circulación transversal con desnivel < 0,25 m: planos laterales de acordamiento con pendiente máxima 12 %
+
+“Mediacaña” no es una medida única. Si la intervención toca andén o calzada se requiere diseño y permiso distrital aplicable; no sacrificar la franja peatonal.
+
+**Referencia:** NTC 4143/2004 numeral 3.2.5; Decreto 1538/2005 art. 7
+
+**Verificación:** Sección transversal, drenaje, textura, franja libre y licencia/permiso del espacio público cuando aplique.
+
+**Fuentes:** [N42] [N14]
+
+
+## D19 — Rampa con cambio de dirección
+
+
+**Categoría:** Rampas y mediacañas. **Estatus:** Reglamento + NTC. **Aplica:** Rampas curvas o con cambio de dirección.
+
+**Cota / exigencia:** Ancho ≥ 1,20 m; pendiente longitudinal ≤ 8 %; radio interior ≥ 3 m; transversal ≤ 2 %
+
+El largo de descansos se mide en el borde interno.
+
+**Referencia:** NTC 4143/2004 numeral 3.4
+
+**Verificación:** Eje, radio interior, pendientes y descansos en plano y obra.
+
+**Fuentes:** [N42]
+
+
+## D20 — Ancho de escalera pública
+
+
+**Categoría:** Escaleras. **Estatus:** Reglamento + NTC. **Aplica:** Escaleras existentes o nuevas.
+
+**Cota / exigencia:** Mínimo 1,20 m; vivienda interior 0,90 m solo donde esa categoría realmente aplique
+
+Si pasamanos se separa de pared más de 50 mm, incrementar el ancho en igual magnitud. La Ley 1315 exige paso simultáneo de dos personas.
+
+**Referencia:** NTC 4145/2012 numeral 3.1.1; Ley 1315/2009 art. 5 a.2
+
+**Verificación:** Medición libre entre terminaciones/pasamanos y análisis de evacuación; el mínimo puede resultar insuficiente.
+
+**Fuentes:** [N43] [N03] [N14]
+
+
+## D21 — Huella y contrahuella
+
+
+**Categoría:** Escaleras. **Estatus:** Reglamento + NTC. **Aplica:** Escaleras.
+
+**Cota / exigencia:** Contrahuella ≤ 0,18 m; 2a + b = 0,60–0,64 m (a contrahuella, b huella)
+
+Contrahuella cerrada, ángulo de 90°, arista redondeada con radio máximo 0,01 m y sin vuelo sobre su plano.
+
+**Referencia:** NTC 4145/2012 numerales 3.1.2, 3.1.3 y 3.2
+
+**Verificación:** Tabla escalón por escalón; no aceptar cambios de huella o contrahuella sin corrección.
+
+**Fuentes:** [N43]
+
+
+## D22 — Tramos y descansos
+
+
+**Categoría:** Escaleras. **Estatus:** Reglamento + NTC. **Aplica:** Escaleras.
+
+**Cota / exigencia:** Máximo 18 escalones sin descanso; descanso con ancho y profundidad ≥ ancho de escalera
+
+Pisos antideslizantes, puntas visualmente diferenciadas y escalones aislados contrastados en textura, color e iluminación.
+
+**Referencia:** NTC 4145/2012 numerales 3.1.4, 3.1.5 y 3.2
+
+**Verificación:** Conteo, cota de descanso, contraste y revisión nocturna/con luz de emergencia.
+
+**Fuentes:** [N43]
+
+
+## D23 — Configuración prohibida para el centro
+
+
+**Categoría:** Escaleras. **Estatus:** Ley. **Aplica:** Todos los establecimientos con escaleras.
+
+**Cota / exigencia:** No caracol ni peldaños en abanico; pasamanos a ambos lados
+
+La escalera no constituye por sí sola accesibilidad plena ni prueba de evacuación de residentes dependientes.
+
+**Referencia:** Ley 1315/2009 art. 5 a.2; NTC 4145/2012 objeto y numeral 3.3
+
+**Verificación:** Planos, visita y plan de evacuación asistida por dependencia y turno.
+
+**Fuentes:** [N03] [N43]
+
+
+## D24 — Sección y separación
+
+
+**Categoría:** Pasamanos y agarraderas. **Estatus:** Reglamento + NTC. **Aplica:** Rampas, escaleras y apoyos.
+
+**Cota / exigencia:** Diámetro circunscrito 35–50 mm; separación libre a pared/obstrucción ≥ 50 mm
+
+Sección circular o ergonómica, material rígido e inalterable, fijación firme y superficie segura.
+
+**Referencia:** NTC 4201/2005 numerales 3.2 y 3.3
+
+**Verificación:** Calibrar diámetro y luz; revisar continuidad, temperatura y anclaje al sustrato.
+
+**Fuentes:** [N44]
+
+
+## D25 — Doble altura y prolongación
+
+
+**Categoría:** Pasamanos y agarraderas. **Estatus:** Reglamento + NTC. **Aplica:** Rampas y escaleras.
+
+**Cota / exigencia:** Ejes a 0,90 m y 0,70 m; prolongación horizontal ≥ 0,30 m al inicio y final
+
+Continuos inclusive en descansos; extremos curvos. En escaleras, tolerancia de altura ± 0,05 m según la norma.
+
+**Referencia:** NTC 4201/2005 numeral 3.2; NTC 4145/2012 numeral 3.3
+
+**Verificación:** Cota al eje y NPT/arista de escalón; medir prolongaciones sin invadir circulación.
+
+**Fuentes:** [N44] [N43]
+
+
+## D26 — Resistencia de agarraderas
+
+
+**Categoría:** Pasamanos y agarraderas. **Estatus:** Reglamento + NTC. **Aplica:** Todas las agarraderas.
+
+**Cota / exigencia:** Carga concentrada mínima 1,5 kN en posición más desfavorable, sin doblarse ni desprenderse
+
+El anclaje y el muro forman parte del sistema. NTC 5017 menciona 150 kg para apoyos de inodoro; especificar el requisito de fuerza y memoria, sin convertir kg y kN como si fueran la misma unidad.
+
+**Referencia:** NTC 4201/2005 numeral 3.3; NTC 5017/2001 numeral 3.3.1.5
+
+**Verificación:** Ficha, memoria de anclaje, refuerzo y prueba de carga documentada por responsable competente.
+
+**Fuentes:** [N44] [N46]
+
+
+## D27 — Circulación vertical en más de un piso
+
+
+**Categoría:** Ascensores. **Estatus:** Ley. **Aplica:** Edificio de más de un piso.
+
+**Cota / exigencia:** Sistema seguro con cabida de silla de ruedas o camilla
+
+No basta instalar una silla salvaescaleras sin evaluar transferencia, evacuación, acompañante y dependencia.
+
+**Referencia:** Ley 1315/2009 art. 5 a.1
+
+**Verificación:** Matriz de equipos reales, cabina/plataforma, aproximaciones y contingencia por falla eléctrica.
+
+**Fuentes:** [N03]
+
+
+## D28 — Ascensor para silla y acompañante
+
+
+**Categoría:** Ascensores. **Estatus:** Reglamento + NTC. **Aplica:** Si se instala o usa ascensor.
+
+**Cota / exigencia:** Tipo 2: cabina mínima 1,10 × 1,40 m; entrada libre recomendada 0,90 m; carga nominal 630 kg
+
+Tipo 1 admite una silla (1,00 × 1,25 m, 450 kg) pero no asegura acompañante; Tipo 3 es 2,00 × 1,40 m, 1.275 kg. Ninguno prueba automáticamente cabida de camilla.
+
+**Referencia:** NTC 4349/2017 numerales 5.2.1 y 5.3.1, tabla 1
+
+**Verificación:** Placa, plano del fabricante, luces terminadas, maniobra con usuarios y estudio de camilla si aplica.
+
+**Fuentes:** [N45] [N14]
+
+
+## D29 — Controles accesibles
+
+
+**Categoría:** Ascensores. **Estatus:** Reglamento + NTC. **Aplica:** Ascensores.
+
+**Cota / exigencia:** Piso: mínimo 0,90 m y máximo 1,20 m; cabina: mínimo 0,90 m y máximo 1,20 m (preferible 1,10 m)
+
+Revisar tabla 2 completa, Braille/relieve, señales audibles y visuales y distancia a esquinas con el proveedor.
+
+**Referencia:** NTC 4349/2017 numeral 5.4.2 y tabla 2
+
+**Verificación:** Protocolo de puesta en servicio y medición desde piso terminado de piso/cabina.
+
+**Fuentes:** [N45]
+
+
+## D30 — Puerta accesible general
+
+
+**Categoría:** Puertas. **Estatus:** Técnica verificada. **Aplica:** Rutas y espacios accesibles.
+
+**Cota / exigencia:** Ancho libre mínimo 0,80 m; altura libre mínima 2,05 m
+
+Medir el vano utilizable con puerta abierta, no el tamaño nominal de la hoja. En sanitario accesible gobierna la exigencia específica de 0,90 m.
+
+**Referencia:** NTC 4960/2001 numeral 3.1; NTC 5017/2001 numeral 3.9
+
+**Verificación:** Luz entre hoja abierta, marco, herrajes y cierre; altura bajo marco o sensor.
+
+**Fuentes:** [N47] [N46]
+
+
+## D31 — Umbrales y guías
+
+
+**Categoría:** Puertas. **Estatus:** Técnica verificada. **Aplica:** Puertas accesibles.
+
+**Cota / exigencia:** Nuevos: nivelados; existentes necesarios: biselados/redondeados, altura máxima 0,02 m
+
+Rieles inferiores de corredizas no superan el nivel del piso.
+
+**Referencia:** NTC 4960/2001 numerales 3.3 y 3.4
+
+**Verificación:** Medición con NPT y paso de rueda pequeña; revisar drenaje sin crear resalte.
+
+**Fuentes:** [N47]
+
+
+## D32 — Esfuerzo y cierre
+
+
+**Categoría:** Puertas. **Estatus:** Técnica verificada. **Aplica:** Puertas accesibles.
+
+**Cota / exigencia:** Fuerza de manipulación < 22 N; cierre automático > 15 s
+
+Evitar puertas entreabiertas; emergencia batiente a 180° según el texto. Coordinar con estrategia contra incendios.
+
+**Referencia:** NTC 4960/2001 numeral 3.4
+
+**Verificación:** Dinamómetro y cronómetro; probar usuario con poca fuerza y apertura de emergencia.
+
+**Fuentes:** [N47]
+
+
+## D33 — Herrajes y pulsadores
+
+
+**Categoría:** Puertas. **Estatus:** Técnica verificada. **Aplica:** Puertas accesibles.
+
+**Cota / exigencia:** Manija palanca a 0,75–1,05 m; pulsador automático a 0,90–1,20 m NPT
+
+Apertura con un único movimiento y herraje que evite deslizamiento de la mano.
+
+**Referencia:** NTC 4960/2001 numerales 3.4 y 3.5
+
+**Verificación:** Cota NPT, prueba con una mano sin pinza fina ni doble acción.
+
+**Fuentes:** [N47]
+
+
+## D34 — Protección y visibilidad
+
+
+**Categoría:** Puertas. **Estatus:** Técnica verificada + reglamento. **Aplica:** Puertas de la ruta accesible.
+
+**Cota / exigencia:** Zócalo antiimpacto 0,40 m en toda la hoja y marcos; visor inferior 0,90 m y superior > 1,80 m en vaivén/batientes públicas
+
+Contraste hoja/marco/pared y señal visual en vidrio; el Decreto 1538 exige franjas anaranjadas o blanco fluorescente a la altura indicada.
+
+**Referencia:** NTC 4960/2001 numerales 3.4, 3.6 y 3.7; Decreto 1538/2005 art. 9 C.4
+
+**Verificación:** Inspección visual y dimensional, incluidas dos caras de puertas de vidrio.
+
+**Fuentes:** [N47] [N14]
+
+
+## D35 — Puerta de sanitario accesible
+
+
+**Categoría:** Puertas. **Estatus:** Técnica verificada. **Aplica:** Todo sanitario accesible.
+
+**Cota / exigencia:** Luz libre mínima 0,90 m; abrir hacia el exterior, de forma abatible; barra horizontal interior a 0,80 m
+
+La barra de NTC 5017 a 0,80 m queda dentro del rango 0,75–1,05 m de NTC 4960. Debe permitir rescate sin quedar bloqueada por una persona caída.
+
+**Referencia:** NTC 5017/2001 numeral 3.9; NTC 4960/2001 numeral 3.5
+
+**Verificación:** Luz libre, apertura abatible hacia el exterior, barra, cerradura con apertura exterior de emergencia y prueba de rescate. No sustituir por corrediza sin revisar la edición oficial y obtener validación.
+
+**Fuentes:** [N46] [N47]
+
+
+## D36 — Espacio de aproximación
+
+
+**Categoría:** Puertas. **Estatus:** Técnica verificada. **Aplica:** Puertas manuales en áreas confinadas o circulación.
+
+**Cota / exigencia:** Según figuras 2–9 de NTC 4960; sin barrido incompatible en descansos
+
+La cota cambia con aproximación frontal/lateral y sentido de apertura; no asignar un rectángulo universal sin dibujar el caso. La automática tiene la excepción prevista por la norma.
+
+**Referencia:** NTC 4960/2001 numeral 3.2 y figuras 2–9; NTC 4143 numeral 3.1.4
+
+**Verificación:** Detalle de cada puerta con lado de aproximación, hoja, tirador, desplazamiento lateral y espacio libre.
+
+**Fuentes:** [N47] [N42]
+
+
+## D37 — Número y localización
+
+
+**Categoría:** Baños · general. **Estatus:** Reglamento + técnica. **Aplica:** Todos; revisar número total según ocupación y norma sanitaria.
+
+**Cota / exigencia:** Al menos un sanitario accesible; NTC 5017 pide al menos una unidad por sexo en atención al público
+
+Si solo hay uno para hombres y uno para mujeres, ambos deben ser accesibles; en baterías, al menos una unidad accesible. Cercanos a dormitorios y circulaciones principales.
+
+**Referencia:** Decreto 1538/2005 art. 9 C.7; Ley 1315/2009 art. 5 a.4; NTC 5017/2001 numeral 3.1
+
+**Verificación:** Censo de aparatos, distancia y ruta desde cada dormitorio; no interpretar un baño accesible como cupo suficiente para toda la población.
+
+**Fuentes:** [N14] [N03] [N46]
+
+
+## D38 — Señalización de acceso
+
+
+**Categoría:** Baños · general. **Estatus:** Técnica verificada. **Aplica:** Sanitarios de uso público accesibles.
+
+**Cota / exigencia:** Símbolo en alto relieve y pavimento contrastado frente al acceso, área 1,20 × 1,20 m
+
+Aplicar NTC 4139 y NTC 4144; la señal no reemplaza el acceso físico.
+
+**Referencia:** NTC 5017/2001 numeral 3.2; Decreto 1538/2005 art. 4
+
+**Verificación:** Contraste, relieve, ubicación y medición del área sin obstáculos.
+
+**Fuentes:** [N46] [N14]
+
+
+## D39 — Giro y aproximación interior
+
+
+**Categoría:** Baños · general. **Estatus:** Técnica verificada. **Aplica:** Todo sanitario accesible.
+
+**Cota / exigencia:** Círculo libre de circulación mínimo Ø 1,50 m
+
+Debe permitir giro de silla y aproximación a los aparatos. No equivale a afirmar que un baño de 1,50 × 1,50 m ya cumple: se suman transferencia, ducha, puerta y asistencia.
+
+**Referencia:** NTC 5017/2001 numeral 3.10
+
+**Verificación:** Plantilla Ø 1,50 m en planta y obra; revisar solapes permitidos, aparatos, hoja y espacio del cuidador.
+
+**Fuentes:** [N46]
+
+
+## D40 — Transferencia lateral y frontal
+
+
+**Categoría:** Baños · inodoro. **Estatus:** Técnica verificada. **Aplica:** Inodoro accesible.
+
+**Cota / exigencia:** Espacio mínimo 1,60 × 1,20 m
+
+Disponer espacio lateral y frontal que posibilite transferencia de la persona al aparato; representarlo con la posición real del inodoro.
+
+**Referencia:** NTC 5017/2001 numeral 3.3.1.1 y figura 1
+
+**Verificación:** Planta con zonas de transferencia, barras móviles y recorrido; prueba con silla y cuidador.
+
+**Fuentes:** [N46]
+
+
+## D41 — Asiento y descarga
+
+
+**Categoría:** Baños · inodoro. **Estatus:** Técnica verificada. **Aplica:** Inodoro accesible.
+
+**Cota / exigencia:** Asiento 0,43–0,50 m NPT; descarga manual máximo 1,10 m NPT
+
+Descarga por presión, palanca o automática.
+
+**Referencia:** NTC 5017/2001 numerales 3.3.1.2 y 3.3.1.3
+
+**Verificación:** Cota superior del asiento con el modelo instalado y acceso al mecanismo sentado.
+
+**Fuentes:** [N46]
+
+
+## D42 — Dispensador de papel
+
+
+**Categoría:** Baños · inodoro. **Estatus:** Técnica verificada. **Aplica:** Inodoro accesible.
+
+**Cota / exigencia:** Altura 0,70–0,90 m; bajo barras; radio de acción 0,60 m desde posición perpendicular al extremo del sanitario
+
+Ubicación alcanzable sin obligar a torsión insegura ni interferir transferencia.
+
+**Referencia:** NTC 5017/2001 numeral 3.3.1.4
+
+**Verificación:** Cotas y prueba de alcance desde asiento, con barras en posición de uso.
+
+**Fuentes:** [N46]
+
+
+## D43 — Barras horizontal y vertical
+
+
+**Categoría:** Baños · inodoro. **Estatus:** Técnica verificada. **Aplica:** Inodoro accesible.
+
+**Cota / exigencia:** Cada una ≥ 0,75 m; horizontal 0,30 m sobre asiento y a 0,45 m del eje; vertical entre 0,60–0,70 m NPT
+
+Una horizontal y una vertical. Segunda lateral debe ser móvil y quedar dentro de transferencia; si hay aproximación por ambos lados, ambas móviles. Deben liberar completamente el espacio lateral al rebatir.
+
+**Referencia:** NTC 5017/2001 numeral 3.3.1.5 y figura 2; resistencia según NTC 4201
+
+**Verificación:** Longitudes, cotas, eje, rebatible, estabilidad y memoria de anclaje/carga; no usar ventosas como solución permanente.
+
+**Fuentes:** [N46] [N44]
+
+
+## D44 — Ducha tipo teléfono junto al inodoro
+
+
+**Categoría:** Baños · inodoro. **Estatus:** Recomendación norma técnica. **Aplica:** Baño accesible según protocolo de higiene.
+
+**Cota / exigencia:** Accesible desde el inodoro; prever desagües próximos
+
+NTC 5017 lo recomienda como accesorio de higiene; coordinar riesgo eléctrico, agua caliente y limpieza.
+
+**Referencia:** NTC 5017/2001 numeral 3.3.1.6
+
+**Verificación:** Alcance, válvula, temperatura, drenaje y procedimiento de uso.
+
+**Fuentes:** [N46]
+
+
+## D45 — Aproximación frontal
+
+
+**Categoría:** Baños · lavamanos. **Estatus:** Técnica verificada. **Aplica:** Lavamanos accesible.
+
+**Cota / exigencia:** 0,85 m de ancho × 1,20 m de largo; espacio libre inferior de 0,25 m de profundidad desde borde frontal
+
+En aproximación lateral: 1,20 m de ancho × 0,85 m de fondo. Dibujar la alternativa seleccionada.
+
+**Referencia:** NTC 5017/2001 numeral 3.4.1 y figura 3
+
+**Verificación:** Cotas libres, pedestal/gabinete y rodillas; no suponer que un lavamanos pequeño basta.
+
+**Fuentes:** [N46]
+
+
+## D46 — Altura y espacio inferior
+
+
+**Categoría:** Baños · lavamanos. **Estatus:** Técnica verificada. **Aplica:** Lavamanos accesible.
+
+**Cota / exigencia:** Borde/lavamanos a 0,80 m NPT; altura libre inferior 0,75 m hasta borde inferior
+
+Coordinar modelo, sifón y grifería para no perder espacio de rodillas.
+
+**Referencia:** NTC 5017/2001 numeral 3.4.2 y figura 4
+
+**Verificación:** Medir modelo terminado, no solo punto de suministro.
+
+**Fuentes:** [N46]
+
+
+## D47 — Grifería
+
+
+**Categoría:** Baños · lavamanos. **Estatus:** Técnica verificada. **Aplica:** Lavamanos accesible.
+
+**Cota / exigencia:** Máximo 0,50 m desde borde frontal externo; automática abierta mínimo 10 s
+
+Monomando, palanca, célula fotoeléctrica o similar; cumplir NTC 4959 y caudales referenciados por la norma.
+
+**Referencia:** NTC 5017/2001 numeral 3.4.3
+
+**Verificación:** Alcance sentado, operación con una mano, temporización y temperatura segura.
+
+**Fuentes:** [N46]
+
+
+## D48 — Desagüe y protección
+
+
+**Categoría:** Baños · lavamanos. **Estatus:** Técnica verificada. **Aplica:** Lavamanos accesible.
+
+**Cota / exigencia:** Tubería mínimo 0,25 m desde extremo frontal; aislamiento/protección contra quemaduras y lesiones
+
+El sifón no puede reducir el espacio inferior ni quedar como superficie caliente o cortante.
+
+**Referencia:** NTC 5017/2001 numeral 3.4.4
+
+**Verificación:** Planta/corte, aislamiento, inspección táctil y prueba de agua caliente.
+
+**Fuentes:** [N46]
+
+
+## D49 — Barra de apoyo
+
+
+**Categoría:** Baños · lavamanos. **Estatus:** Técnica verificada. **Aplica:** Lavamanos accesible.
+
+**Cota / exigencia:** Al menos una horizontal o vertical de 0,75 m, a 0,80 m NPT; vertical a 0,32 m del borde lateral
+
+Paralela al extremo lateral en el caso indicado; anclaje conforme NTC 4201.
+
+**Referencia:** NTC 5017/2001 numeral 3.4.5 y figura 3
+
+**Verificación:** Cota, longitud, posición, alcance y anclaje.
+
+**Fuentes:** [N46] [N44]
+
+
+## D50 — Espejo
+
+
+**Categoría:** Baños · lavamanos. **Estatus:** Técnica verificada. **Aplica:** Lavamanos accesible.
+
+**Cota / exigencia:** Borde inferior ≤ 1,00 m; borde superior 1,90–2,10 m; inclinación 10° respecto de pared
+
+Verificar visión de persona sentada y de pie, sin bloquear barra o grifería.
+
+**Referencia:** NTC 5017/2001 numeral 3.4.6 y figura 4
+
+**Verificación:** Cotas y ángulo instalados, contraste de iluminación y ausencia de deslumbramiento.
+
+**Fuentes:** [N46]
+
+
+## D51 — Ducha accesible
+
+
+**Categoría:** Baños · ducha. **Estatus:** Ley + técnica verificada. **Aplica:** Toda ducha del establecimiento destinada a usuarios.
+
+**Cota / exigencia:** Dimensión libre mínima 0,85 × 1,20 m; entrada de silla y espacio de baño auxiliado
+
+La ducha debe tener inodoro y lavamanos en la unidad según Ley 1315. El rectángulo de ducha no incluye automáticamente toda el área del cuidador.
+
+**Referencia:** NTC 5017/2001 numeral 3.5.1 y figura 5; Ley 1315/2009 art. 5 a.5–a.6
+
+**Verificación:** Luz libre sin mampara/umbral obstructivo, giro, transferencia y prueba con cuidador y silla de ducha.
+
+**Fuentes:** [N46] [N03]
+
+
+## D52 — Asiento de ducha
+
+
+**Categoría:** Baños · ducha. **Estatus:** Técnica verificada. **Aplica:** Ducha accesible.
+
+**Cota / exigencia:** Altura 0,40–0,46 m NPT; NTC recomienda asiento rebatible
+
+Material no lacerante, aristas muertas, lavable y de desagüe inmediato. Si se instala, verificar estabilidad y carga con ficha y anclaje.
+
+**Referencia:** NTC 5017/2001 numerales 3.5.1 y 3.5.2
+
+**Verificación:** Altura, rebatible, estabilidad, drenaje y compatibilidad con transferencia.
+
+**Fuentes:** [N46]
+
+
+## D53 — Controles y ducha teléfono
+
+
+**Categoría:** Baños · ducha. **Estatus:** Técnica verificada. **Aplica:** Ducha accesible.
+
+**Cota / exigencia:** Zona de controles entre 0,75 m y 1,00 m NPT según figura/texto; incluir ducha teléfono
+
+Monomando o palanca recomendado; control alcanzable desde asiento y por cuidador sin entrar bajo el chorro. Añadir limitación antiquemadura como decisión de proyecto.
+
+**Referencia:** NTC 5017/2001 numeral 3.5.3 y figuras 6–7
+
+**Verificación:** Cotas reales, alcance, manguera, válvula, temperatura máxima y prueba funcional.
+
+**Fuentes:** [N46]
+
+
+## D54 — Barra en L
+
+
+**Categoría:** Baños · ducha. **Estatus:** Técnica verificada. **Aplica:** Ducha accesible.
+
+**Cota / exigencia:** Barra en L de 0,75 m de longitud, a 0,76 m NPT
+
+Cumplir además sección, separación y resistencia de NTC 4201; cotejar la geometría de la figura 7 al detallar.
+
+**Referencia:** NTC 5017/2001 numeral 3.5.5 y figura 7; NTC 4201/2005 numeral 3.3
+
+**Verificación:** Cota, geometría, anclaje y prueba; no instalar solo una barra decorativa de succión.
+
+**Fuentes:** [N46] [N44]
+
+
+## D55 — Accesorios
+
+
+**Categoría:** Baños · ducha. **Estatus:** Técnica verificada. **Aplica:** Ducha accesible.
+
+**Cota / exigencia:** Mínimo una jabonera y tres percheros; uno para muletas/órtesis a 1,60 m
+
+Ningún accesorio puede invadir transferencia, giro o controles.
+
+**Referencia:** NTC 5017/2001 numeral 3.5.4
+
+**Verificación:** Inventario, alturas, aristas y revisión de interferencias.
+
+**Fuentes:** [N46]
+
+
+## D56 — Piso y contrastes
+
+
+**Categoría:** Baños · general. **Estatus:** Ley + técnica verificada. **Aplica:** Baños y duchas.
+
+**Cota / exigencia:** Antideslizante en seco y mojado, mismo nivel y sin inclinaciones; contraste piso/pared/aparatos/barras
+
+Gestionar drenaje sin resaltes ni superficie resbalosa. La Ley 1315 exige agua fría y caliente y pisos antideslizantes.
+
+**Referencia:** NTC 5017/2001 numeral 3.11; Ley 1315/2009 art. 5 a.6
+
+**Verificación:** Ficha/ensayo, inspección en mojado, pendientes de drenaje compatibles con acceso, juntas y contraste.
+
+**Fuentes:** [N46] [N03]
+
+
+## D57 — Transferencia y asiento de bañera
+
+
+**Categoría:** Baños · bañera opcional. **Estatus:** Técnica verificada. **Aplica:** Solo si se instala bañera.
+
+**Cota / exigencia:** Área lateral 0,80 m de ancho × longitud de bañera; banco móvil 0,45 m de profundidad; borde 0,46–0,50 m
+
+Asiento antideslizante y rebatible, sin rugosidades/aristas que lesionen. Se recomienda evitar bañera en el paquete base si una ducha accesible resuelve con menor riesgo.
+
+**Referencia:** NTC 5017/2001 numerales 3.6.1–3.6.3
+
+**Verificación:** Transferencia real, estabilidad y espacio del auxiliar; análisis de riesgo antes de comprar.
+
+**Fuentes:** [N46]
+
+
+## D58 — Grifería y apoyos de bañera
+
+
+**Categoría:** Baños · bañera opcional. **Estatus:** Técnica verificada. **Aplica:** Solo si se instala bañera.
+
+**Cota / exigencia:** Grifería a 0,30 m sobre borde y ≤ 0,30 m del borde exterior; cuatro barras según numeral 3.6.6
+
+Barras de cabecera/pies de 0,60 m a 0,84–0,92 m NPT; dos laterales de 0,60 m, una 0,20 m sobre borde y otra 0,75–0,92 m NPT.
+
+**Referencia:** NTC 5017/2001 numerales 3.6.4–3.6.6 y figuras 8–9
+
+**Verificación:** Detalle de cada barra, accesorios sin obstrucción, anclajes y prueba de transferencia.
+
+**Fuentes:** [N46] [N44]
+
+
+## D59 — Orinal accesible
+
+
+**Categoría:** Baños · orinal opcional. **Estatus:** Técnica verificada. **Aplica:** Solo si se instala orinal accesible.
+
+**Cota / exigencia:** Altura 0,43–0,50 m; descarga manual ≤ 1,00 m; dos barras verticales de 0,80 m a 0,70 m NPT, a 0,40 m del eje
+
+Barras separadas 0,30 m de pared posterior, material liso/antioxidante y fácil limpieza. No es obligatorio instalar orinal por esta disposición.
+
+**Referencia:** NTC 5017/2001 numeral 3.7 y figuras 10–11
+
+**Verificación:** Cotas, alcance, barras y anclajes.
+
+**Fuentes:** [N46]
+
+
+## D60 — Alarma de sanitario accesible
+
+
+**Categoría:** Llamado y alarmas. **Estatus:** Técnica verificada. **Aplica:** Cada baño/ducha de usuarios.
+
+**Cota / exigencia:** Pulsador/alarma entre 0,85 m y 1,10 m NPT
+
+NTC 5017 agrupa accesorios eléctricos y alarmas en ese rango; para este proyecto se usa específicamente como cota del llamado. La Ley 1315 exige timbre continuo en baño.
+
+**Referencia:** NTC 5017/2001 numeral 3.8; Ley 1315/2009 art. 5 a.6
+
+**Verificación:** Cota NPT, alcance sentado, activación continua, identificación de habitación y prueba en puesto atendido.
+
+**Fuentes:** [N46] [N03]
+
+
+## D61 — Cobertura del llamado de baño
+
+
+**Categoría:** Llamado y alarmas. **Estatus:** Ley. **Aplica:** Baños y duchas.
+
+**Cota / exigencia:** Timbre de tipo continuo; no solo aviso momentáneo
+
+Debe seguir sonando/mostrando evento hasta atención o reinicio controlado, con señal audible y visible en punto ocupado 24/7 según operación. La señal visual y respaldo son diseño recomendado para asegurar la función.
+
+**Referencia:** Ley 1315/2009 art. 5 a.6
+
+**Verificación:** Prueba de cada punto, recepción, identificación, acuse, reinicio, falla de energía y registro de mantenimiento.
+
+**Fuentes:** [N03]
+
+
+## D62 — Dormitorio y residente postrado
+
+
+**Categoría:** Llamado y alarmas. **Estatus:** Ley. **Aplica:** Pernocta o dormitorios de cuidado.
+
+**Cota / exigencia:** Un timbre continuo por habitación; en postrados, uno por cama
+
+En dormitorios de postrados también lavamanos adicional. El botón debe quedar alcanzable desde cada cama sin suponer que el usuario puede desplazarse.
+
+**Referencia:** Ley 1315/2009 art. 5 a.5 y b.4
+
+**Verificación:** Matriz cama–botón–receptor, alcance real, señal continua, prueba nocturna y trazabilidad de respuesta.
+
+**Fuentes:** [N03]
+
+
+## D63 — Alcance desde el suelo tras una caída
+
+
+**Categoría:** Llamado y alarmas. **Estatus:** Recomendación de proyecto. **Aplica:** Baño, ducha y zonas de transferencia de alto riesgo.
+
+**Cota / exigencia:** Añadir cordón/tirador que llegue hasta 0,10 m sobre NPT, además del pulsador 0,85–1,10 m
+
+No se presenta como cota textual independiente de NTC 5017: es decisión de seguridad para una persona caída. Debe quedar accesible sin ahorcamiento ni tropiezo y validarse con SDS.
+
+**Referencia:** Derivado de Ley 1315 art. 5 y análisis de riesgo; NTC 5017 numeral 3.8
+
+**Verificación:** Simulación de llamado desde piso, corte/antiatrapamiento, accesibilidad y protocolo de respuesta.
+
+**Fuentes:** [N03] [N46]
+
+
+## D64 — Continuidad eléctrica y mantenimiento
+
+
+**Categoría:** Llamado y alarmas. **Estatus:** Recomendación de proyecto. **Aplica:** Todos los sistemas de llamado.
+
+**Cota / exigencia:** Alimentación de emergencia/respaldo según análisis; prueba periódica documentada
+
+No se fija aquí una autonomía universal. Definirla por riesgo, sistema de alarma, turnos y continuidad; incluir aviso de falla y protocolo manual temporal.
+
+**Referencia:** Ley 1315/2009 arts. 4 f y 5; certificación eléctrica y plan de emergencia
+
+**Verificación:** Prueba sin red, inventario, fecha, resultado, falla, corrección y firma responsable.
+
+**Fuentes:** [N03] [N13]
+
+
+## D65 — Área de baño para anteproyecto
+
+
+**Categoría:** Área y programa. **Estatus:** Recomendación de proyecto. **Aplica:** Solo presupuesto temprano.
+
+**Cota / exigencia:** Reserva presupuestal inicial: baño accesible sin ducha 2,20 × 2,20 m = 4,84 m²; baño-ducha asistido 2,40 × 2,60 m = 6,24 m²
+
+No son mínimos legales. Son módulos de prefactibilidad que deben redibujarse con Ø1,50 m, transferencia 1,60 × 1,20 m, ducha 0,85 × 1,20 m, puerta, aparatos y cuidador; prevalece el diseño resultante.
+
+**Referencia:** Síntesis geométrica de NTC 5017 y Ley 1315; no existe cita que fije esos módulos
+
+**Verificación:** Planta y cortes 1:25/1:20, mobiliario, barridos, zonas de asistencia y aprobación del arquitecto antes de congelar área.
+
+**Fuentes:** [N46] [N03]
+
+
+## D66 — Dormitorios, salas y comedor
+
+
+**Categoría:** Área y programa. **Estatus:** Ley; sin m² universal localizado. **Aplica:** Según modalidad; comedor/salas en establecimiento.
+
+**Cota / exigencia:** Salas conjuntas para 100 % de residentes; comedor para ≥ 50 % simultáneo; dormitorio según autonomía
+
+Luz/ventilación natural, guardarropa por residente, nochero por cama y circulación según autonomía. No se localizó en Ley 1315 una tarifa nacional general de m²/cama o m²/usuario.
+
+**Referencia:** Ley 1315/2009 art. 5 b.2–b.4
+
+**Verificación:** Programa arquitectónico con puestos, sillas, camas, ayudas, acompañamiento, rutas y aforo; validar requisitos distritales adicionales.
+
+**Fuentes:** [N03]
+
+
+## D67 — Camillas y ayudas de evacuación
+
+
+**Categoría:** Área y programa. **Estatus:** Ley + análisis de riesgo. **Aplica:** Según condición de usuarios.
+
+**Cota / exigencia:** Camillas clínicas o similares para 100 % de quienes necesiten protección física o clínica
+
+No significa una camilla por cada residente indiscriminadamente. Dimensionar por evaluación individual; pasillos y circulación vertical deben ser coherentes con el equipo seleccionado.
+
+**Referencia:** Ley 1315/2009 art. 5 a.1–a.2 y b.4
+
+**Verificación:** Matriz de dependencia, ficha del equipo, prueba de giro/traslado y simulacro asistido seguro.
+
+**Fuentes:** [N03] [N13]
+
+
+# Anexo G. Partidas para costeo de adecuación
+
+
+## C01 — Levantamiento arquitectónico y de redes existentes
+
+
+**Capítulo:** 1. Estudios y diseño. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Planta, cortes, NPT, vanos libres, estructura aparente, redes, humedad y legalidad física; base para cantidades.
+
+## C02 — Diagnóstico estructural y revisión NSR-10
+
+
+**Capítulo:** 1. Estudios y diseño. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Capacidad de muros/losas para barras, equipos, tanques y ascensor; definir si requiere ensayos o refuerzo.
+
+## C03 — Anteproyecto de accesibilidad y programa por dependencia
+
+
+**Capítulo:** 1. Estudios y diseño. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Rutas, giros, transferencias, camilla, perfiles de usuarios y prototipos de baño/habitación.
+
+## C04 — Proyecto arquitectónico, detalles y especificaciones
+
+
+**Capítulo:** 1. Estudios y diseño. **Unidad:** m² intervenidos. **Condición:** todos.
+
+**Regla inicial:** base area × factor 1; la cantidad se ajusta al proyecto.
+
+Planos acotados, detalles 1:20/1:5, acabados, mobiliario y cantidades de obra; alcance y fee por cotizar.
+
+## C05 — Diseños eléctrico, hidrosanitario, gas, ventilación y datos
+
+
+**Capítulo:** 1. Estudios y diseño. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Incluir llamado continuo, respaldo, agua caliente, antiquemadura, drenaje y certificaciones.
+
+## C06 — Diseño de seguridad humana y evacuación asistida
+
+
+**Capítulo:** 1. Estudios y diseño. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Ocupación, riesgo, detección/alarma, compartimentación, salidas, recorridos, apoyos y simulación.
+
+## C07 — Diseño/certificación de ascensor o plataforma
+
+
+**Capítulo:** 1. Estudios y diseño. **Unidad:** equipo. **Condición:** ascensor.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Solo si aplica; cabina, hueco, fosos, estructura, energía, rescate y cabida de silla/camilla según análisis.
+
+## C08 — Interventoría, supervisión técnica y pruebas
+
+
+**Capítulo:** 1. Estudios y diseño. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Control dimensional, anclajes/cargas, redes, recepción y trazabilidad de no conformidades.
+
+## C09 — Licencias, conceptos, derechos y tasas aplicables
+
+
+**Capítulo:** 1. Estudios y diseño. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+No asumir valor ni licencia automática; cotizar tras definir modalidad, área, uso, patrimonio y espacio público.
+
+## C10 — Planos finales, manual de operación y dossier de visita
+
+
+**Capítulo:** 1. Estudios y diseño. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+As-built, fichas, certificados, garantías, matriz firmada, pruebas, mantenimiento y capacitación.
+
+## C11 — Demoliciones, retiros y disposición de escombros
+
+
+**Capítulo:** 2. Obra civil y accesibilidad. **Unidad:** m² intervenidos. **Condición:** todos.
+
+**Regla inicial:** base area × factor 1; la cantidad se ajusta al proyecto.
+
+Cantidad real por ajustar; incluir protección, escombro y elementos peligrosos, no todo el área necesariamente se demuele.
+
+## C12 — Corrección de pisos y transiciones antideslizantes
+
+
+**Capítulo:** 2. Obra civil y accesibilidad. **Unidad:** m². **Condición:** todos.
+
+**Regla inicial:** base area × factor 1; la cantidad se ajusta al proyecto.
+
+Levantar necesidades por ambiente; baños en seco/mojado, juntas, resaltes y drenaje.
+
+## C13 — Mampostería, enchapes, impermeabilización y áreas húmedas
+
+
+**Capítulo:** 2. Obra civil y accesibilidad. **Unidad:** m² de intervención. **Condición:** todos.
+
+**Regla inicial:** base area × factor 1; la cantidad se ajusta al proyecto.
+
+Ajustar a muros/pisos reales; prever refuerzos antes de cerrar muros.
+
+## C14 — Rampa fija completa: estructura, piso, descansos y drenaje
+
+
+**Capítulo:** 2. Obra civil y accesibilidad. **Unidad:** m lineal. **Condición:** rampas.
+
+**Regla inicial:** base mlRampas × factor 1; la cantidad se ajusta al proyecto.
+
+No incluye automáticamente pasamanos (C18) ni espacio público; diseñar por desnivel/longitud NTC 4143.
+
+## C15 — Mediacaña/vado predial y acabados asociados
+
+
+**Capítulo:** 2. Obra civil y accesibilidad. **Unidad:** unidad. **Condición:** rampas.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Cotizar sección y drenaje; si toca espacio público agregar permiso y especificación distrital.
+
+## C16 — Corrección de escalera, huellas, contrahuellas y descansos
+
+
+**Capítulo:** 2. Obra civil y accesibilidad. **Unidad:** tramo. **Condición:** multipiso.
+
+**Regla inicial:** base tramosEscalera × factor 1; la cantidad se ajusta al proyecto.
+
+Incluye nariz redondeada, contraste y superficie; verificar fórmula y ancho antes de intervenir.
+
+## C17 — Bordillos de contención
+
+
+**Capítulo:** 2. Obra civil y accesibilidad. **Unidad:** m lineal. **Condición:** rampas.
+
+**Regla inicial:** base mlRampas × factor 2; la cantidad se ajusta al proyecto.
+
+Cantidad preliminar a dos lados; eliminar donde haya tránsito transversal y ajustar al diseño.
+
+## C18 — Pasamanos doble altura, continuos, prolongados y anclados
+
+
+**Capítulo:** 2. Obra civil y accesibilidad. **Unidad:** m lineal total. **Condición:** todos.
+
+**Regla inicial:** base mlPasamanos × factor 1; la cantidad se ajusta al proyecto.
+
+La cantidad ya debe sumar todos los lados/niveles; incluir retornos y soportes. Sección 35–50 mm y luz a pared ≥50 mm.
+
+## C19 — Puerta accesible general con herrajes, cierre y zócalo
+
+
+**Capítulo:** 2. Obra civil y accesibilidad. **Unidad:** unidad. **Condición:** todos.
+
+**Regla inicial:** base puertas × factor 1; la cantidad se ajusta al proyecto.
+
+Medir luz libre de 0,80 m, altura 2,05 m, fuerza <22 N, herrajes y aproximación; no cotizar solo hoja.
+
+## C20 — Puerta sanitaria de 0,90 m libres, rescate y barra interior
+
+
+**Capítulo:** 2. Obra civil y accesibilidad. **Unidad:** unidad. **Condición:** todos.
+
+**Regla inicial:** base banios × factor 1; la cantidad se ajusta al proyecto.
+
+Abatible hacia el exterior según NTC 5017, cerradura de emergencia, barra a 0,80 m, marcos y modificación de vano.
+
+## C21 — Refuerzos y anclajes para agarraderas/asientos
+
+
+**Capítulo:** 2. Obra civil y accesibilidad. **Unidad:** unidad de baño. **Condición:** todos.
+
+**Regla inicial:** base banios × factor 1; la cantidad se ajusta al proyecto.
+
+Diseño estructural del soporte y prueba a 1,5 kN; incluir duchas ubicadas en estas unidades.
+
+## C22 — Señalización accesible, táctil, contraste y rutas
+
+
+**Capítulo:** 2. Obra civil y accesibilidad. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Símbolo, relieve, vidrio, escalones, orientación, emergencia y área frontal de baño 1,20 × 1,20 m.
+
+## C23 — Protecciones en vacíos, terrazas, patios y ventanas
+
+
+**Capítulo:** 2. Obra civil y accesibilidad. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Barandas/muros, apertura de hojas y riesgo de caída; dimensionar según levantamiento y norma aplicable.
+
+## C24 — Cupos accesibles de espera y ajuste de mobiliario
+
+
+**Capítulo:** 2. Obra civil y accesibilidad. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Sin bloquear circulación; incluir recepción, sillas, apoyos y almacenamiento de ayudas.
+
+## C25 — Inodoro accesible, descarga, dispensador y accesorios
+
+
+**Capítulo:** 3. Baños y redes. **Unidad:** unidad. **Condición:** todos.
+
+**Regla inicial:** base banios × factor 1; la cantidad se ajusta al proyecto.
+
+Asiento 0,43–0,50 m, descarga ≤1,10 m, transferencia 1,60 × 1,20 m; incluir aparato e instalación.
+
+## C26 — Barras fijas/móviles de inodoro
+
+
+**Capítulo:** 3. Baños y redes. **Unidad:** juego por baño. **Condición:** todos.
+
+**Regla inicial:** base banios × factor 1; la cantidad se ajusta al proyecto.
+
+Horizontal y vertical ≥0,75 m; móviles según aproximación; separación, cotas, resistencia y rebatible.
+
+## C27 — Lavamanos accesible, grifería, sifón protegido y espejo
+
+
+**Capítulo:** 3. Baños y redes. **Unidad:** unidad. **Condición:** todos.
+
+**Regla inicial:** base banios × factor 1; la cantidad se ajusta al proyecto.
+
+Altura 0,80 m, luz inferior 0,75 m, aproximación, grifería ≤0,50 m, barra y espejo inclinado.
+
+## C28 — Ducha accesible completa
+
+
+**Capítulo:** 3. Baños y redes. **Unidad:** unidad. **Condición:** todos.
+
+**Regla inicial:** base duchas × factor 1; la cantidad se ajusta al proyecto.
+
+Mínimo 0,85 × 1,20 m, entrada a nivel, asiento rebatible, teléfono, controles, barra L, jabonera/percheros y drenaje.
+
+## C29 — Asiento rebatible y barra L de ducha
+
+
+**Capítulo:** 3. Baños y redes. **Unidad:** juego. **Condición:** todos.
+
+**Regla inicial:** base duchas × factor 1; la cantidad se ajusta al proyecto.
+
+Se lista por separado para evitar omisión; si C28 los incluye, poner esta cantidad/precio en cero para no duplicar.
+
+## C30 — Redes hidrosanitarias, desagües e impermeabilización de baño
+
+
+**Capítulo:** 3. Baños y redes. **Unidad:** unidad. **Condición:** todos.
+
+**Regla inicial:** base banios × factor 1; la cantidad se ajusta al proyecto.
+
+Ajustar por distancia a bajantes, pendientes, pruebas de estanquidad y acceso sin umbrales.
+
+## C31 — Agua caliente/fría y control antiquemadura
+
+
+**Capítulo:** 3. Baños y redes. **Unidad:** punto húmedo. **Condición:** todos.
+
+**Regla inicial:** base humedos × factor 1; la cantidad se ajusta al proyecto.
+
+Cantidad inicial baño + ducha; ajustar por puntos reales. Ley exige agua caliente/fría; límite de temperatura se define en diseño.
+
+## C32 — Ventilación/extracción de baños, cocina, lavandería y aseo
+
+
+**Capítulo:** 3. Baños y redes. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Natural o mecánica según diseño; incluir conductos, equipos, ruido, energía y mantenimiento.
+
+## C33 — Lavamanos adicional para dormitorio de postrados
+
+
+**Capítulo:** 3. Baños y redes. **Unidad:** unidad. **Condición:** pernocta.
+
+**Regla inicial:** base camasPostradas × factor 1; la cantidad se ajusta al proyecto.
+
+La Ley lo pide en dormitorios de postrados; la cantidad debe ser por dormitorio con postrados, no necesariamente por cama. Ajustar manualmente.
+
+## C34 — Bañera accesible y sus cuatro apoyos
+
+
+**Capítulo:** 3. Baños y redes. **Unidad:** unidad. **Condición:** opcional.
+
+**Regla inicial:** base fijo × factor 0; la cantidad se ajusta al proyecto.
+
+Cantidad cero inicial: no recomendada en el paquete base sin análisis. Activar solo con transferencia, grifería y barras NTC 5017.
+
+## C35 — Llamado continuo de baño con pulsador y cordón al suelo
+
+
+**Capítulo:** 4. Llamado, electricidad y emergencia. **Unidad:** punto. **Condición:** todos.
+
+**Regla inicial:** base banios × factor 1; la cantidad se ajusta al proyecto.
+
+Pulsador 0,85–1,10 m; cordón a 0,10 m es recomendación. Incluir receptor, identificación, acuse, cableado y prueba.
+
+## C36 — Llamado continuo por dormitorio
+
+
+**Capítulo:** 4. Llamado, electricidad y emergencia. **Unidad:** habitación. **Condición:** pernocta.
+
+**Regla inicial:** base dormitorios × factor 1; la cantidad se ajusta al proyecto.
+
+Uno por habitación según Ley 1315, integrado al puesto atendido.
+
+## C37 — Llamado continuo adicional por cama de postrado
+
+
+**Capítulo:** 4. Llamado, electricidad y emergencia. **Unidad:** cama. **Condición:** pernocta.
+
+**Regla inicial:** base camasPostradas × factor 1; la cantidad se ajusta al proyecto.
+
+Alcanzable desde cada cama, identificación individual y prueba nocturna.
+
+## C38 — Central/puesto de recepción, registro y respaldo de llamados
+
+
+**Capítulo:** 4. Llamado, electricidad y emergencia. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Visible/audible, eventos, fallas, respaldo según riesgo, protocolo manual y capacitación.
+
+## C39 — Adecuación eléctrica, tableros, puesta a tierra y certificación
+
+
+**Capítulo:** 4. Llamado, electricidad y emergencia. **Unidad:** m². **Condición:** todos.
+
+**Regla inicial:** base area × factor 1; la cantidad se ajusta al proyecto.
+
+Cantidad por alcance real; instalador autorizado, protecciones, circuitos húmedos, continuidad y certificado.
+
+## C40 — Detección/alarma audible y visual e iluminación de emergencia
+
+
+**Capítulo:** 4. Llamado, electricidad y emergencia. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Diseño por riesgo; no asumir que extintores bastan. Integrar usuarios con discapacidad sensorial.
+
+## C41 — Compartimentación, puertas cortafuego y sellos según diseño
+
+
+**Capítulo:** 4. Llamado, electricidad y emergencia. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Activar cantidad/precio tras ingeniería de incendio; compatible con accesibilidad y cierre seguro.
+
+## C42 — Gas, detección, válvulas, ventilación y certificación
+
+
+**Capítulo:** 4. Llamado, electricidad y emergencia. **Unidad:** global. **Condición:** alimentos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Según existencia de gas y cocina; incluir correcciones, pruebas y certificado autorizado.
+
+## C43 — Ayudas de evacuación y señalización de apoyo
+
+
+**Capítulo:** 4. Llamado, electricidad y emergencia. **Unidad:** unidad. **Condición:** multipiso.
+
+**Regla inicial:** base pisos × factor 1; la cantidad se ajusta al proyecto.
+
+Cantidad inicial por piso, ajustar a usuarios/zonas; no improvisar maniobras ni usar ascensor cuando esté prohibido.
+
+## C44 — Ascensor/plataforma accesible instalado
+
+
+**Capítulo:** 5. Equipos y áreas de apoyo. **Unidad:** equipo. **Condición:** ascensor.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Condicionado. Tipo 2 mínimo 1,10 × 1,40 m para silla + acompañante; camilla exige análisis adicional. Incluir obra, mantenimiento y rescate.
+
+## C45 — Camillas o ayudas según dependencia
+
+
+**Capítulo:** 5. Equipos y áreas de apoyo. **Unidad:** unidad. **Condición:** opcional.
+
+**Regla inicial:** base capacidad × factor 0; la cantidad se ajusta al proyecto.
+
+Cantidad cero inicial para evitar supuestos: calcular porcentaje que necesita protección física/clínica; Ley exige cobertura de ese subgrupo.
+
+## C46 — Cocina sanitaria, almacenamiento, preparación y servicio
+
+
+**Capítulo:** 5. Equipos y áreas de apoyo. **Unidad:** global. **Condición:** alimentos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Raciones, pisos/paredes lavables, ventilación, equipos, temperaturas y Resolución 2674; si se terceriza, ajustar alcance.
+
+## C47 — Cuarto de aseo, poceta, lavandería y separación ropa
+
+
+**Capítulo:** 5. Equipos y áreas de apoyo. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Incluye ventilación, almacenamiento cerrado, flujo limpio/sucio y equipo según operación propia o tercerizada.
+
+## C48 — Almacenamiento hermético transitorio de residuos
+
+
+**Capítulo:** 5. Equipos y áreas de apoyo. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Lavable, ventilado, acceso controlado, código de colores y separación de residuos especiales si se generan.
+
+## C49 — Sala de estar/usos múltiples para 100 % y comedor para ≥50 %
+
+
+**Capítulo:** 5. Equipos y áreas de apoyo. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Cotizar área, mobiliario y adecuación por aforo real; no existe m²/persona universal en esta matriz.
+
+## C50 — Dormitorios: camas, nocheros, guardarropas, circulación y luz/ventilación
+
+
+**Capítulo:** 5. Equipos y áreas de apoyo. **Unidad:** habitación. **Condición:** pernocta.
+
+**Regla inicial:** base dormitorios × factor 1; la cantidad se ajusta al proyecto.
+
+Ajustar camas por habitación y autonomía; comprobar transferencia y llamado antes de comprar mobiliario.
+
+## C51 — Zona exterior recreativa accesible
+
+
+**Capítulo:** 5. Equipos y áreas de apoyo. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Patio, terraza o jardín; ruta, sombra, drenaje, protección y mobiliario sin reducir evacuación.
+
+## C52 — Pruebas funcionales con usuarios, simulacro y correcciones
+
+
+**Capítulo:** 6. Cierre. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Silla/camilla, transferencia, puertas, alarmas, corte eléctrico, baño asistido y evacuación segura.
+
+## C53 — Capacitación de personal y entrega de manuales
+
+
+**Capítulo:** 6. Cierre. **Unidad:** global. **Condición:** todos.
+
+**Regla inicial:** base fijo × factor 1; la cantidad se ajusta al proyecto.
+
+Uso de llamados, equipos, rescate, limpieza compatible con acabados y mantenimiento.

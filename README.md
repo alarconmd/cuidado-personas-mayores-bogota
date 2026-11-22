@@ -6,10 +6,12 @@ Informe normativo, estructural, comercial y operativo para un centro social de c
 
 - **Explorador interactivo:** https://alarconmd.github.io/cuidado-personas-mayores-bogota/
 - **Informe de lectura:** https://alarconmd.github.io/cuidado-personas-mayores-bogota/documento.html
-- **Informe PDF:** `Informe_Cuidado_Personas_Mayores_Bogota_21NOV2026.pdf`
+- **Informe PDF — 125 páginas:** `Informe_Cuidado_Personas_Mayores_Bogota_21NOV2026.pdf`
 - **Fuente editable:** `INFORME_NORMATIVO.md`
-- **Matrices:** `matriz_actividades.csv`, `ruta_cumplimiento.csv` y `fuentes.csv`
+- **Módulo arquitectónico:** https://alarconmd.github.io/cuidado-personas-mayores-bogota/#dimensiones
+- **Matrices:** `matriz_actividades.csv`, `ruta_cumplimiento.csv`, `fuentes.csv`, `matriz_dimensiones.csv` y `presupuesto_adecuacion.csv`
 - **Repositorio:** https://github.com/alarconmd/cuidado-personas-mayores-bogota
+- **Verificación técnica:** `VALIDACION_ARQUITECTURA.md` y `VERIFICACION_ENLACES.md`
 
 **Corte normativo:** 21 de noviembre de 2026.
 
@@ -21,7 +23,9 @@ La enfermera puede dirigir y supervisar el cuidado social. Diagnóstico, tratami
 
 ## Funciones del sitio
 
-Once vistas, cuatro presets, configuración en vivo, bloqueadores y condiciones, briefing copiable, 30 actividades, 19 controles con paso a paso, 16 fases del cliente, ocho etapas de apertura, análisis POT/estructura, 11 modelos técnicos, 12 indicadores, informe íntegro y 70 fuentes enlazadas.
+Doce vistas, cuatro presets, configuración en vivo, bloqueadores y condiciones, briefing copiable, 30 actividades, 20 controles con paso a paso, 16 fases del cliente, ocho etapas de apertura, análisis POT/estructura, 11 modelos técnicos, 12 indicadores, informe íntegro y 77 fuentes enlazadas.
+
+La vista **Dimensiones y costeo** incorpora 67 controles con cota, estatus jurídico/técnico, numeral, aplicación y método de verificación. Cubre acceso, pasillos, rampas y mediacañas, escaleras, ascensores, puertas, baños, duchas, barras, llamados y programa. Su calculadora contiene 53 partidas, parámetros y cantidades editables, precios COP ingresados por el usuario, imprevistos opcionales y exportación CSV. No incluye precios de mercado ficticios ni declara cumplimiento.
 
 El sitio no calcula un porcentaje de cumplimiento ni declara viabilidad. No usa analítica, cookies de seguimiento, fuentes externas de JavaScript/CSS ni servicios de terceros para renderizar. Solo guarda localmente la preferencia de tema.
 
@@ -67,6 +71,7 @@ Los textos completos se guardan en `research/fuentes/`, excluidos de Git. El man
 - `data/`: contenido estructurado, una sola fuente para sitio y anexos.
 - `reporte/`: análisis narrativo por capítulos.
 - `research/plantilla.html`, `estilos.css`, `aplicacion.js`: fuentes del explorador.
+- `research/arquitectura.js`, `arquitectura.css`: matriz dimensional y calculadora, integradas al HTML autocontenido por el generador.
 - `research/generar.py`: compilación.
 - `research/validar.py`: referencias, conteos, marcadores y archivos.
 - `research/capturar_fuentes.py`: evidencia local opcional.

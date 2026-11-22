@@ -22,6 +22,10 @@ def slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", plain.lower()).strip("-")[:80]
 
 
+def by_id(items: list) -> list:
+    return sorted(items, key=lambda x: (x["id"][0], int(x["id"][1:]) if x["id"][1:].isdigit() else 0))
+
+
 def inline(text: str) -> str:
     value = html.escape(text)
     value = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", r'<a href="\2" target="_blank" rel="noopener">\1</a>', value)
@@ -50,7 +54,9 @@ def md_to_html(markdown: str) -> str:
         if heading:
             flush_paragraph(); flush_list()
             level, title = len(heading.group(1)), heading.group(2)
-            out.append(f'<h{level} id="{slug(title)}">{inline(title)}</h{level}>'); continue
+            source_heading = re.match(r"^([NRM]\d{2})\s+—", title)
+            anchor = f"fuente-{source_heading.group(1)}" if source_heading else slug(title)
+            out.append(f'<h{level} id="{anchor}">{inline(title)}</h{level}>'); continue
         bullet, number = re.match(r"^[-*]\s+(.+)$", line), re.match(r"^\d+\.\s+(.+)$", line)
         if bullet or number:
             flush_paragraph()
@@ -83,23 +89,31 @@ def appendix_md(ctx: dict) -> str:
     parts.append("# Anexo E. Fuentes normativas, trámites y modelos\n")
     for x in ctx["sources"]:
         parts += [f'## {x["id"]} — {x["titulo"]}\n', f'**Emisor/año:** {x["emisor"]}, {x["anio"]}. **Tipo:** {x["tipo"]}.', x["alcance"], f'**Vigencia/lectura:** {x["vigencia"]}', f'**URL oficial:** [{x["url"]}]({x["url"]})\n']
+    parts.append("# Anexo F. Matriz de dimensiones y verificación arquitectónica\n")
+    for x in ctx["dimensions"]:
+        parts += [f'## {x["id"]} — {x["elemento"]}\n', f'**Categoría:** {x["categoria"]}. **Estatus:** {x["estatus"]}. **Aplica:** {x["aplica"]}.', f'**Cota / exigencia:** {x["valor"]}', x["requisito"], f'**Referencia:** {x["referencia"]}', f'**Verificación:** {x["verificacion"]}', f'**Fuentes:** {" ".join("[" + i + "]" for i in x["fuentes"])}\n']
+    parts.append("# Anexo G. Partidas para costeo de adecuación\n")
+    for x in ctx["costs"]:
+        parts += [f'## {x["id"]} — {x["partida"]}\n', f'**Capítulo:** {x["capitulo"]}. **Unidad:** {x["unidad"]}. **Condición:** {x["condicion"]}.', f'**Regla inicial:** base {x["base"]} × factor {x["factor"]}; la cantidad se ajusta al proyecto.', x["nota"]]
     return "\n\n".join(parts)
 
 
 def main() -> None:
-    ctx = {"meta": json.loads((DATA / "meta.json").read_text(encoding="utf-8")), "activities": load("actividades_"), "permits": load("permisos_"), "journey": load("viaje_"), "route": load("ruta.json"), "quality": load("calidad.json"), "presets": load("escenarios.json"), "sources": load("fuentes_") + load("referentes_")}
+    ctx = {"meta": json.loads((DATA / "meta.json").read_text(encoding="utf-8")), "activities": load("actividades_"), "permits": load("permisos_"), "journey": load("viaje_"), "route": load("ruta.json"), "quality": load("calidad.json"), "presets": load("escenarios.json"), "dimensions": by_id(load("dimensiones_")), "costs": by_id(load("costos_")), "sources": by_id(load("fuentes_") + load("referentes_"))}
     narrative = "\n\n".join(p.read_text(encoding="utf-8") for p in sorted((ROOT / "reporte").glob("*.md")))
     full_md = narrative + "\n\n" + appendix_md(ctx)
     (ROOT / "INFORME_NORMATIVO.md").write_text(full_md, encoding="utf-8")
     report_html = md_to_html(full_md)
     data_json = json.dumps(ctx, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     page = (RESEARCH / "plantilla.html").read_text(encoding="utf-8")
-    page = page.replace("/*__ESTILOS__*/", (RESEARCH / "estilos.css").read_text(encoding="utf-8")).replace("/*__DATOS__*/", data_json).replace("/*__INFORME__*/", report_html).replace("/*__APLICACION__*/", (RESEARCH / "aplicacion.js").read_text(encoding="utf-8"))
+    app = (RESEARCH / "aplicacion.js").read_text(encoding="utf-8").replace("/*__ARQUITECTURA__*/", (RESEARCH / "arquitectura.js").read_text(encoding="utf-8"))
+    styles = (RESEARCH / "estilos.css").read_text(encoding="utf-8") + "\n" + (RESEARCH / "arquitectura.css").read_text(encoding="utf-8")
+    page = page.replace("/*__ESTILOS__*/", styles).replace("/*__DATOS__*/", data_json).replace("/*__INFORME__*/", report_html).replace("/*__APLICACION__*/", app)
     (ROOT / "index.html").write_text(page, encoding="utf-8")
     doc_css = (RESEARCH / "documento.css").read_text(encoding="utf-8")
-    doc = f'<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Informe normativo — Cuidado mayor Bogotá</title><style>{doc_css}</style></head><body><main>{report_html}</main></body></html>'
+    doc = f'<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Informe normativo — Cuidado mayor Bogotá</title><link rel="icon" href="data:,"><style>{doc_css}</style></head><body><main>{report_html}</main></body></html>'
     (ROOT / "documento.html").write_text(doc, encoding="utf-8")
-    exports = [("matriz_actividades.csv", ctx["activities"], ["id", "nombre", "categoria", "nivel", "resumen", "limite", "diseno"]), ("ruta_cumplimiento.csv", ctx["permits"], ["id", "nombre", "estado", "autoridad", "cuando", "evidencia", "pagina"]), ("fuentes.csv", ctx["sources"], ["id", "titulo", "emisor", "anio", "tipo", "vigencia", "url"])]
+    exports = [("matriz_actividades.csv", ctx["activities"], ["id", "nombre", "categoria", "nivel", "resumen", "limite", "diseno"]), ("ruta_cumplimiento.csv", ctx["permits"], ["id", "nombre", "estado", "autoridad", "cuando", "evidencia", "pagina"]), ("fuentes.csv", ctx["sources"], ["id", "titulo", "emisor", "anio", "tipo", "vigencia", "url"]), ("matriz_dimensiones.csv", ctx["dimensions"], ["id", "categoria", "elemento", "estatus", "valor", "requisito", "referencia", "aplica", "verificacion"]), ("presupuesto_adecuacion.csv", ctx["costs"], ["id", "capitulo", "partida", "unidad", "base", "factor", "condicion", "nota"])]
     for name, rows, fields in exports:
         with (ROOT / name).open("w", encoding="utf-8-sig", newline="") as handle:
             writer = csv.DictWriter(handle, fieldnames=fields, extrasaction="ignore"); writer.writeheader(); writer.writerows(rows)
