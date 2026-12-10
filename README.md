@@ -7,12 +7,14 @@ Informe normativo, estructural, comercial y operativo para un centro social de c
 - **Explorador interactivo:** https://alarconmd.github.io/cuidado-personas-mayores-bogota/
 - **Informe de lectura:** https://alarconmd.github.io/cuidado-personas-mayores-bogota/documento.html
 - **Informe PDF — 148 páginas:** `Informe_Cuidado_Personas_Mayores_Bogota_21NOV2026.pdf`
+- **Presentación ejecutiva — 18 diapositivas:** `Presentacion_Modelo_Negocio_Cuidado_Mayor_Bogota.pptx`
+- **Business Model Canvas — PNG 4K:** `Business_Model_Canvas_Cuidado_Mayor_Bogota.png`
 - **Fuente editable:** `INFORME_NORMATIVO.md`
 - **Módulo arquitectónico:** https://alarconmd.github.io/cuidado-personas-mayores-bogota/#dimensiones
 - **Diferenciación y viaje digital:** https://alarconmd.github.io/cuidado-personas-mayores-bogota/#trazabilidad
 - **Matrices:** `matriz_actividades.csv`, `ruta_cumplimiento.csv`, `fuentes.csv`, `matriz_dimensiones.csv`, `presupuesto_adecuacion.csv`, `viaje_trazabilidad.csv`, `modulos_trazabilidad.csv` y `perfiles_privacidad.csv`
 - **Repositorio:** https://github.com/alarconmd/cuidado-personas-mayores-bogota
-- **Verificación técnica:** `VALIDACION_ARQUITECTURA.md`, `VALIDACION_TRAZABILIDAD.md` y `VERIFICACION_ENLACES.md`
+- **Verificación técnica:** `VALIDACION_ARQUITECTURA.md`, `VALIDACION_TRAZABILIDAD.md`, `VALIDACION_PRESENTACION.md` y `VERIFICACION_ENLACES.md`
 
 **Corte normativo:** 21 de noviembre de 2026.
 
@@ -31,6 +33,22 @@ La vista **Trazabilidad y familia** formula la diferenciación “cuidado verifi
 La vista **Dimensiones y costeo** incorpora 67 controles con cota, estatus jurídico/técnico, numeral, aplicación y método de verificación. Cubre acceso, pasillos, rampas y mediacañas, escaleras, ascensores, puertas, baños, duchas, barras, llamados y programa. Su calculadora contiene 65 partidas —incluidas 12 digitales—, parámetros y cantidades editables, precios COP ingresados por el usuario, imprevistos opcionales y exportación CSV. No incluye precios de mercado ficticios ni declara cumplimiento.
 
 El sitio no calcula un porcentaje de cumplimiento ni declara viabilidad. No usa analítica, cookies de seguimiento, fuentes externas de JavaScript/CSS ni servicios de terceros para renderizar. Solo guarda localmente la preferencia de tema.
+
+## Presentación ejecutiva y canvas
+
+La presentación `Presentacion_Modelo_Negocio_Cuidado_Mayor_Bogota.pptx` resume el modelo en 18 diapositivas: propuesta de valor, Business Model Canvas, portafolio e ingresos, admisión, interdependencias, viaje del cliente, trazabilidad y privacidad, habilitación, planta por fases y escala, economía unitaria, ruta H01–H09, indicadores y plan de 90 días. El archivo `Business_Model_Canvas_Cuidado_Mayor_Bogota.png` es la versión autónoma en 3840 × 2160 píxeles.
+
+El escenario de planta —no un mínimo legal ni una dotación aprobada por SDS— parte de 42 horas semanales, 15 % de reserva para ausencias y redondeo hacia arriba. Propone 3 personas en diseño, 5 en obra/autorización, 12 para un piloto diurno de 12 usuarios y 14 para centro día de 20 cupos; la residencia de 20 cupos requeriría 23 bajo los mismos supuestos. Para 20/35/50 cupos, los totales son 14/20/30 en centro día y 23/36/49 en residencia. Deben recalcularse con dependencia, minutos de tarea, distribución física, turnos, pausas, suplencias y evacuación reales.
+
+Regeneración y validación local:
+
+```bash
+python -m pip install -r requirements-presentacion.txt
+python research/generar_presentacion.py
+python research/validar_presentacion.py
+```
+
+`research/generar_presentacion.py` contiene el contenido, las fórmulas y el diseño; `research/validar_presentacion.py` comprueba estructura, conteos, contenido crítico, límites de las formas, integridad del PPTX y correspondencia del canvas incrustado con el PNG.
 
 ## Uso local
 
